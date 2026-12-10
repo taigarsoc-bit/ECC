@@ -52,7 +52,7 @@ Calendarul pornește cu circa 15 luni înainte de vot (T − 15) și se aliniaz�
 1. **Să inventeze sau să umfle biografia.** Presa o verifică, iar autenticitatea este singurul capital care nu se poate cumpăra. ⛔ în varianta falsă.
 2. **Să folosească actori sau mărturii fabricate.** Inclusiv chipuri și voci generate artificial prezentate drept oameni reali. ⛔
 3. **Să construiască mișcări „cetățenești” false.** Lecția firmei ASK: când sponsorul iese la iveală, mesajul se întoarce împotriva lui. ⛔
-4. **Să ascundă o convingere reală pe o temă sensibilă.** Dezvăluirea despre poziția din 2008 a lui Obama arată cât costă, ani mai târziu. ⚠️
+4. **Să ascundă o convingere reală pe o temă sensibilă.** Propria lui mărturisire din *Believer* despre poziția din 2008 a lui Obama arată cât costă, ani mai târziu. ⚠️
 5. **Să atace familia sau viața privată a adversarului.** Câștigul e mic, reculul e mare, iar riscul juridic e real. ⚠️ sau ⛔, după mijloace.
 6. **Să schimbe mesajul după fiecare sondaj.** Un mesaj bun abia începe să fie observat când echipa s-a săturat de el.
 7. **Să copieze un model străin fără orașul lui.** Laburiștii din 2015: ce a mers la Chicago nu a mers la Londra.
@@ -117,10 +117,10 @@ Difuzare: premieră anunțată online, proiecții în cartiere sau în căminele
 - **Comună (câteva mii de alegători).** Toată lumea îl cunoaște pe candidat, așa că biografia nu se „produce”, se confirmă: întâlniri pe sate, pliantul cu povestea și cu trei angajamente, un video simplu, filmat cu telefonul. Remediul tipic: „primarul care nu mai vine prin sat”. Producția lustruită strică: autenticitatea se judecă de la poartă la poartă. Validatorii sunt oameni respectați din fiecare sat, nu instituții (școala și biserica rămân neutre).
 - **Oraș (până la câteva zeci de mii de alegători).** Grupurile de Facebook ale orașului, presa și radioul local, întâlniri pe cartiere. Filmul de 6–8 minute, cu 5–10 povești reale. Coaliția se face între cartierul vechi și cel nou, între oraș și satele aparținătoare.
 - **Municipiu (reședință de județ, zeci până la sute de mii de alegători).** Trusa completă: cercetare cu grupuri de discuție și sondaj, teste de mesaje, film de 12 minute, spoturi pentru televiziunea locală (după regulile CNA), media câștigată, dezbateri. Coalițiile devin mai complexe: comunități etnice, cartiere de blocuri și de case, pensionari și navetiști.
-- **Sector al Capitalei.** Povestea trebuie să fie hiperlocală (blocuri, parcări, termoficare, școli), dar circulă și prin media națională, iar brandurile de partid contează mai mult. Marjele sunt mici într-un singur tur: în 2024, Sectorul 2 s-a decis la 402 voturi, deci fiecare procent de notorietate contează.
-- **Primăria Generală a Capitalei.** Campanie de scară națională: televiziuni naționale, dezbateri, valul politic național. Remediul se raportează la ultimul primar general și la starea orașului; în 2025, peste o treime dintre votanții din București au decis în ultima săptămână, așa că povestea trebuie să ajungă la final într-o alegere simplă între doi.
+- **Sector al Capitalei.** Povestea trebuie să fie hiperlocală (blocuri, parcări, termoficare, școli), dar circulă și prin media națională, iar brandurile de partid contează mai mult. Marjele sunt mici într-un singur tur: în 2024, Sectorul 2 s-a decis, potrivit modulului echipei cu rezultatele din București, la 402 voturi [cifra se reconfirmă în datele BEC], deci fiecare procent de notorietate contează.
+- **Primăria Generală a Capitalei.** Campanie de scară națională: televiziuni naționale, dezbateri, valul politic național. Remediul se raportează la ultimul primar general și la starea orașului; potrivit modulului echipei, în 2025 peste o treime dintre votanții din București au decis în ultima săptămână [de reconfirmat cu sursa sondajului], așa că povestea trebuie să ajungă la final într-o alegere simplă între doi.
 
-## Brief pentru persona agentului
+## Agent persona brief
 
 ### Ton și voce
 

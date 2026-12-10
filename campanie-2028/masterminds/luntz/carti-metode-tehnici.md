@@ -430,7 +430,7 @@ Tehnicile de mai jos sunt documentate în munca lui Luntz sau în tradiția din 
 #### 3.3.4 Îndoiala fabricată
 
 - **Ce este:** cultivarea deliberată a incertitudinii despre un fapt stabilit, ca să amâni decizia.
-- **Cazul:** memoriul din 2002 cerea ca lipsa certitudinii științifice să rămână „a primary issue" (temă principală); precedentul este industria tutunului, al cărei memoriu din 1969 spunea că „îndoiala e produsul nostru" (documentat de Naomi Oreskes și Erik Conway în *Merchants of Doubt*, 2010).
+- **Cazul:** memoriul din 2002 cerea ca lipsa certitudinii științifice să rămână „a primary issue" (temă principală); precedentul este industria tutunului, în care un memoriu intern spunea: „Doubt is our product" (îndoiala e produsul nostru), citat de David Michaels în *Doubt Is Their Product* (2008); Naomi Oreskes și Erik Conway au urmărit același tipar de la tutun la încălzirea globală în *Merchants of Doubt* (2010).
 - **De ce a mers:** publicul nu poate arbitra știința; „dezbaterea nu s-a încheiat" sună rezonabil.
 - **Consecințe:** Luntz a renegat memoriul în 2019; tehnica i-a marcat definitiv reputația.
 - **Eticheta:** ⚠️ dacă îndoiala e reală și declarată ca atare; ⛔ ca dezinformare, când contrazice deliberat dovezile.

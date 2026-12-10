@@ -479,10 +479,10 @@ Puncte cheie:
 
 **Cazul AUR, 2025–2026.** În campania prezidențială din 2025, AUR a trimis prin poștă plicuri personalizate cu mesaje ale lui George Simion către pensionari. Simion a declarat (G4Media, 30 aprilie 2025) că datele provin din Registrul electoral, la care partidele au acces prin lege, că a trimis scrisori celor de peste 65 de ani, „în jur de 2 sau 3 milioane”, și că partidul ar avea inclusiv CNP-urile; presa a citat cifre între 1 și 3 milioane de scrisori. AEP a anunțat pe 25 aprilie 2025 că înaintează plângerile cetățenilor către ANSPDCP și a amintit că oamenii își pot exercita drepturile de acces și ștergere direct față de partid; ANSPDCP a deschis o investigație (HotNews, 29 aprilie 2025), precizând că fiecare operator trebuie să-și analizeze temeiul legal. Ce a urmat, din comunicatele ANSPDCP:
 
-- **Iunie 2025 (comunicat din 7 iulie 2025):** AUR a fost amendat cu echivalentul a 10.000 de euro pentru securitate insuficientă (art. 32 și 25 GDPR): o greșeală de configurare a aplicației de membri aur.mobi a permis unor terți să vadă datele susținătorilor, inclusiv CNP, adresă, religie și experiență politică. A primit încă 15.000 de euro pentru că a colectat prin site-urile semnezsivotez.ro și semnezsivotez.org date (inclusiv seria actului de identitate și semnătura) fără temei legal și peste ce era necesar scopului declarat (art. 5 alin. 1 lit. c, art. 6); plângerile fuseseră trimise de AEP, iar partidul a închis site-urile în timpul investigației.
-- **Ianuarie 2026 (comunicat din 3 februarie 2026):** AUR a fost amendat cu 5.089 de lei (circa 1.000 de euro) pentru că nu a răspuns cererii de acces, ștergere și opoziție a unei persoane care primise o scrisoare electorală personalizată în 2025 (art. 12 alin. 3–4, raportat la art. 15, 17 și 21 GDPR), cu obligația de a răspunde și de a-și instrui personalul.
+- **Iunie 2025 (comunicat din 7 iulie 2025):** amendă de 10.000 de euro pentru securitate insuficientă (art. 25 și 32 GDPR), după ce o greșeală de configurare a aplicației de membri aur.mobi a lăsat terții să vadă datele susținătorilor, inclusiv CNP, religie și experiență politică; încă 15.000 de euro pentru colectarea fără temei legal și peste necesar, prin site-urile semnezsivotez.ro și .org, a unor date precum seria actului de identitate și semnătura (art. 5 alin. 1 lit. c, art. 6; plângeri trimise de AEP).
+- **Ianuarie 2026 (comunicat din 3 februarie 2026):** amendă de 5.089 de lei (circa 1.000 de euro) pentru că partidul nu a răspuns cererii de acces, ștergere și opoziție a unei persoane care primise o scrisoare electorală în 2025 (art. 12 alin. 3–4, raportat la art. 15, 17 și 21 GDPR).
 
-Nu am găsit o decizie publică a ANSPDCP care să se pronunțe pe fond asupra folosirii extrasului din Registrul electoral pentru scrisori. Lecțiile practice sunt însă clare: aplicațiile și formularele campaniei trebuie securizate, se colectează doar datele necesare, iar fiecare cerere de acces, ștergere sau opoziție primește răspuns în cel mult o lună.
+Nu am găsit o decizie publică a ANSPDCP pe fondul folosirii extrasului pentru scrisori. Lecțiile practice: securizați aplicațiile și formularele, colectați doar datele necesare și răspundeți la fiecare cerere de acces, ștergere sau opoziție în cel mult o lună.
 
 **Utilizarea legală a extrasului (doar pentru partide) ⚠️:**
 
@@ -529,13 +529,13 @@ Nu am găsit o decizie publică a ANSPDCP care să se pronunțe pe fond asupra f
 
 **Alte reguli UE de știut:**
 
-- **DSA (Regulamentul 2022/2065):** platformele foarte mari trebuie să reducă riscurile pentru procesele electorale; Comisia a deschis în decembrie 2024 o procedură formală împotriva TikTok legată de alegerile din România. Pentru campanie contează canalele de raportare a conținutului ilegal.
+- **DSA (Regulamentul 2022/2065):** platformele foarte mari trebuie să reducă riscurile pentru procesele electorale; Comisia a deschis la 17 decembrie 2024 o procedură formală împotriva TikTok privind riscurile pentru integritatea alegerilor, în contextul prezidențialelor românești din 24 noiembrie. Pentru campanie contează canalele de raportare a conținutului ilegal.
 - **AI Act (Regulamentul 2024/1689):** sistemele de IA concepute pentru a influența alegerile sau votul sunt cu risc ridicat (anexa III), cu excepția instrumentelor logistice de campanie; conținutul deepfake trebuie marcat (art. 50). Verificați calendarul în 2028 (au existat propuneri de amânare).
 
 ### 6.7 ePrivacy: SMS, email și apeluri
 
 - **Legea 506/2004, art. 12:** interzice comunicările comerciale prin sisteme automate de apelare, fax, email sau alte metode care folosesc servicii de comunicații electronice, fără consimțământul expres prealabil al destinatarului. Mesajele politice nu sunt strict „comerciale”, dar GDPR cere oricum un temei legal pentru folosirea numărului sau a adresei, iar multe autorități de protecție a datelor tratează mesajele politice ca marketing direct.
-- **Regula sigură pentru 2028:** SMS, email, mesaje WhatsApp și apeluri automate doar către persoane care și-au dat consimțământul ✅. Liste de telefoane cumpărate sau extrase din grupuri de Facebook ⛔. Adăugarea oamenilor în grupuri WhatsApp fără acord ⛔ (expune numerele tuturor membrilor). Apeluri făcute de voluntari către numere obținute legal, cu oprirea imediată la cerere ✅.
+- **Regula sigură pentru 2028:** SMS, email, mesaje WhatsApp și apeluri automate doar către persoane care și-au dat consimțământul ✅. Liste de telefoane cumpărate sau extrase din grupuri de Facebook ⛔. Adăugarea oamenilor în grupuri WhatsApp fără acord ⛔ (expune numerele tuturor membrilor). Apeluri făcute de voluntari doar către persoane care și-au dat numărul campaniei și au acceptat să fie sunate, cu oprirea imediată la cerere ✅.
 - **Corespondența poștală nominală:** doar cu date obținute legal (CRM consimțit sau extrasul din Registrul electoral, pentru partide) și cu informarea de la art. 14 ⚠️.
 - **Ușă-la-ușă:** nu necesită date personale ✅.
 

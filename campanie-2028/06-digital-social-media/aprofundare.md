@@ -514,4 +514,109 @@ Model de marcaj pentru o postare plătită (adaptat la hotărârea AEP din 2028)
 
 Fluxul de etichetare ✅: text pe ecran („Generat cu IA”), mențiune în descriere, eticheta nativă a platformei, păstrarea fișierului original și a metadatelor de proveniență.
 
+## 8. Monitorizare și apărare
+
+### 8.1 Ce se monitorizează
+
+Numele candidatului și ale adversarilor (cu variante și greșeli de scriere), temele locale (străzi, cartiere, „apă”, „gunoi”, „parcări”), grupurile locale de Facebook (prin membri reali ai echipei, fără colectarea datelor despre persoane), site-urile de știri locale, hashtagurile și sunetele locale de pe TikTok, canalele Telegram locale, biblioteca de reclame Meta (arhiva istorică), raportările AEP.
+
+### 8.2 Instrumente și costuri
+
+| Instrument | Ce face | Cost |
+| --- | --- | --- |
+| Google Alerts, Google Trends | alerte pe știri și tendințe de căutare | gratuit |
+| Căutarea nativă pe Facebook, TikTok, YouTube | verificare manuală zilnică | gratuit |
+| Meta Ad Library | arhiva reclamelor și plătitorii | gratuit |
+| InVID-WeVerify (extensie de browser) | verificarea imaginilor și clipurilor | gratuit |
+| Wayback Machine, archive.today | arhivarea probelor | gratuit |
+| Brand24 | monitorizare pe Facebook, Instagram, TikTok, YouTube, X, știri, podcasturi | 199–599 de dolari pe lună la plata anuală (249–699 lunar), Enterprise de la 1.499 [verificat: pagina de prețuri, decembrie 2026] |
+| Zelist Monitor (românesc), Determ, Talkwalker, Meltwater, Brandwatch | monitorizare profesională | ofertă la cerere [neverificat] |
+
+CrowdTangle a fost închis de Meta în august 2024; înlocuitorul, Meta Content Library, este destinat cercetătorilor calificați, nu campaniilor [neverificat acum: din memorie]. Recomandare pe mărimi: comuna și orașul se descurcă manual (30 de minute pe zi); municipiul și sectorul merită un abonament de bază; Bucureștiul are nevoie de un instrument profesional și de un om dedicat [consens practicieni].
+
+### 8.3 Semnalele comportamentului neautentic coordonat
+
+1. Pagini noi sau redenumite recent, mai ales mai multe în aceeași zi (cazul EFOR, 27 martie 2025).
+2. Aceleași date de plătitor (email, telefon) la pagini „independente”.
+3. Conturi fără istoric, cu fotografii generice, create sau reactivate în ultimele săptămâni.
+4. Comentarii identice sau aproape identice, postate în rafală.
+5. Hashtaguri care apar brusc la conturi fără legătură cu politica (cazul „echilibru și verticalitate”).
+6. Conținut politic brusc la conturi de divertisment, fără marcaj.
+7. Pagini de „știri” fără redacție, fără adresă, fără nume de autori.
+8. Interacțiuni nepotrivite cu audiența (sute de mii de aprecieri la un cont mic).
+9. Instrucțiuni de postare care circulă pe Telegram sau Discord.
+
+### 8.4 Unde sesizezi
+
+| Problema | Primul pas | Pasul doi |
+| --- | --- | --- |
+| Conținut ilegal (amenințări, date personale publicate, material electoral nemarcat) | sesizare pe platformă (DSA, art. 16), cu capturi și link | biroul electoral de circumscripție; ANCOM dacă platforma nu reacționează |
+| Rețele de conturi false, impersonare | raport pe platformă pentru comportament neautentic | ANCOM; Comisia Europeană prin instrumentul pentru avertizori DSA |
+| Finanțare ascunsă, influenceri plătiți nedeclarați | AEP și biroul electoral | parchetul, dacă există indicii de infracțiune |
+| Folosirea ilegală a datelor personale | cerere de acces către operator (art. 15 GDPR) | plângere la ANSPDCP |
+| Radio și TV | CNA | biroul electoral |
+| Cumpărare de voturi, amenințări, atacuri informatice | poliția și parchetul | DNSC pentru incidente cibernetice |
+| Decizie de moderare nedreaptă împotriva voastră | contestare internă (art. 20) | organism extrajudiciar certificat (art. 21) [de verificat lista] |
+
+Lucrați cu un partener din societatea civilă care are statut de semnalizator de încredere sau cu verificatorii de fapte (de exemplu Factual.ro, proiect Funky Citizens) [lista semnalizatorilor desemnați de ANCOM: de verificat].
+
+### 8.5 Răspunsul rapid
+
+- **0–15 minute:** detectare; capturi cu dată și link; arhivare.
+- **15–60 de minute:** verificare (este fals, înșelător, adevărat dar scos din context, adevărat?); evaluarea răspândirii (unde, câți, cine distribuie).
+- **1–3 ore:** răspuns, dacă răspândirea o justifică: clip de 30 de secunde al candidatului, cu dovada; postare fixată; mesaj pe canalul WhatsApp; un singur link de referință pentru voluntari.
+- **3–24 de ore:** sesizări formale (secțiunea 8.4); informarea presei locale cu dovezi.
+- **24–72 de ore:** urmărire; nu repetați falsul în titlu, spuneți adevărul înaintea falsului.
+
+Trei scenarii:
+
+- **Deepfake cu candidatul:** „Clipul care circulă nu sunt eu. Uitați-vă la [detaliul tehnic]. Am sesizat platforma și biroul electoral. Aici e ce am spus de fapt.”
+- **Fals despre program:** fragmentul real din program, pe ecran, în 20 de secunde.
+- **Gafă reală:** recunoașterea rapidă, scurtă, fără justificări lungi; apoi revenirea la tema voastră.
+
+Prebunking ✅: avertizați publicul din timp asupra tehnicilor probabile („în ultima săptămână vor apărea clipuri false; iată cum le recunoașteți”). Videoclipurile de inoculare difuzate pe YouTube au îmbunătățit recunoașterea tehnicilor de manipulare (Roozenbeek și colegii, 2022) [dovedit experimental].
+
+### 8.6 Catalogul tehnicilor întunecate (cunoaștere și apărare) ⛔
+
+| Tehnică | Caz | Cum funcționa | Cum o detectezi | Contramăsura |
+| --- | --- | --- | --- | --- |
+| Rețele de conturi false | România 2024, TikTok | volum artificial de vizualizări și comentarii | semnalele 3–4 și 8 | raport, sesizări, prebunking |
+| Influenceri plătiți nedeclarați | România 2024 | conținut politic ascuns în conturi de divertisment | semnalele 5–6 | AEP, biroul electoral, platforma |
+| Hashtag deturnat | „echilibru și verticalitate” | campanie legitimă redirecționată | hashtag la conturi nepotrivite | hashtag propriu, unic |
+| Pagini-publicație paravan | EFOR 2025 | atac fără responsabil asumat | semnalele 1–2 și 7 | Meta Ad Library, presa |
+| Mesagerie în masă | Brazilia 2018 | conținut invizibil, în grupuri de încredere | capturi primite de la susținători | canal oficial, răspunsuri calme |
+| Cumpărare de voturi coordonată online | Moldova 2024 | plăți și instrucțiuni prin Telegram | oferte de „plată pentru activitate” | poliție și parchet |
+| Deepfake de ultim moment | Slovacia 2023 | fals lansat când nu mai e timp de răspuns | clip fără sursă, apărut brusc | răspuns pregătit, sesizare |
+| „Dark posts” de demobilizare | Trump 2016 | descurajarea unor grupuri să voteze | imposibil de văzut fără arhive | prebunking, mobilizare proprie |
+| Doxare și hărțuire | rețelele de troli (India, El Salvador) | intimidarea criticilor și jurnaliștilor | atacuri coordonate pe o persoană | sesizare la platformă și la poliție |
+
+## 9. Metrici, teste și conversie
+
+### 9.1 Metricile care contează
+
+- **Steaua polară:** numărul de oameni din localitate care au ales să primească mesajele voastre (canal WhatsApp, newsletter, SMS cu acord) și numărul de voluntari activi.
+- **Video:** vizualizări din localitate (nu totale), rata de vizionare la 3 secunde și finalizarea, distribuiri, salvări, comentarii cu întrebări reale.
+- **Pagină:** creșterea urmăritorilor din localitate (statisticile Meta arată orașul), mesaje private primite.
+- **Conversie:** clicuri spre site, înscrieri, voluntari prezenți la prima acțiune.
+- Indicatori de vanitate: aprecierile totale, urmăritorii din alte orașe, vizualizările dintr-un clip viral fără legătură cu localitatea.
+
+Ținte orientative pentru T−30 de zile [consens practicieni, de calibrat]: 5–10% dintre alegătorii probabili din localitate abonați la un canal propriu; un voluntar activ la 100–200 de voturi necesare.
+
+### 9.2 Testarea conținutului organic
+
+- Același mesaj cu două hook-uri diferite, publicat în zile comparabile; comparați rata de vizionare la 3 secunde și distribuirile.
+- Subiecte de newsletter testate A/B în aplicația de email (funcție nativă).
+- Variante de pagină de înscriere (titlu, buton, fotografie), după modelul experimentului Siroker.
+- Jurnal de experimente: ipoteza, varianta, rezultatul, decizia. Diferențele mici pe eșantioane mici sunt zgomot [consens practicieni].
+
+### 9.3 De la urmăritor la votant
+
+Scara: privitor → urmăritor → abonat → participant (live, întâlnire) → voluntar → recrutor → votant mobilizat.
+
+- Un îndemn concret la fiecare a treia postare; coduri QR la toate evenimentele.
+- Cereri mici întâi (un comentariu cu strada ta), apoi mai mari (o oră de voluntariat).
+- Contact în 48 de ore cu fiecare voluntar nou: un apel scurt și o primă sarcină cu dată.
+- Organizare relațională ✅: voluntarul își invită singur prietenii; campania nu le colectează datele fără acord.
+- Ce arată cercetarea: mesajul Facebook de tip „am votat”, cu fețele prietenilor, a crescut prezența într-un experiment pe 61 de milioane de oameni, estimat la circa 340.000 de voturi în plus (Bond și colegii, 2012) [dovedit experimental]; în schimb, o campanie de reclame digitale de 2 milioane de oameni nu a crescut prezența în medie (Aggarwal și colegii, 2023) [dovedit experimental]. Presiunea socială dintre prieteni bate reclama.
+
 <!-- CONTINUARE -->

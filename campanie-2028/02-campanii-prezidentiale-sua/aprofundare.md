@@ -4,7 +4,7 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 ## Cum se folosește acest document
 
-- **Structura fiecărui caz:** context și fundamente → strategi → mesaj → coaliție → tactici → momente decisive → greșelile învinsului → rezultat (vot popular, voturi electorale) → lecții pentru o primărie din România.
+- **Structura fiecărui caz:** context și fundamente, strategi, mesaj, coaliție, tactici, momente decisive, greșelile învinsului, rezultat (vot popular, voturi electorale), lecții pentru o primărie din România.
 - **Etichete de dovezi:** [dovedit experimental] (experimente, meta-analize), [consens practicieni], [consens istoric], [anecdotic], [contestat], [de verificat] (sursă primară neconfirmată).
 - **Etichete legale (pentru România/UE, 2028):** ✅ legal și etic · ⚠️ legal dar riscant / zonă gri · ⛔ ilegal în România/UE (doar cunoaștere și apărare).
 
@@ -19,23 +19,22 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 1. **Ce spun fundamentele?** La nivel local: facturi, taxe, investiții vizibile, popularitatea puterii, cât timp a condus aceeași tabără.
 2. **Ești candidat „clarificator” sau „insurgent”** (Lynn Vavreck, mai jos)? Dacă fundamentele sunt cu tine, vorbești despre ele; dacă nu, muți discuția pe o temă unde ești mai aproape de alegători.
-3. **Pe cine mobilizezi și pe cine convingi?** Cele două strategii cer resurse diferite.
-4. **Cine spune primul povestea despre adversar?** Aproape fiecare câștigător din ultimii 60 de ani și-a definit adversarul primul.
+3. **Pe cine mobilizezi și pe cine convingi?**
+4. **Cine spune primul povestea despre adversar?**
 5. **Ce poate rupe campania** (dezbatere, gafă, scandal, „surpriza din octombrie”) și ce plan ai pentru fiecare scenariu?
 
 ## Studiile de caz 1960–2024
 
-### 1960 — John F. Kennedy vs. Richard Nixon
+### 1960: John F. Kennedy vs. Richard Nixon
 
 - **Context și fundamente:** republicanii erau la putere de opt ani (Eisenhower, încă popular), dar economia intrase în recesiune în 1960. Kennedy, senator de 43 de ani și catolic, avea o vulnerabilitate majoră: niciun catolic nu câștigase președinția.
 - **Strategi:** Robert F. Kennedy (manager), Ted Sorensen (discursuri), Lou Harris (primul sondaj privat folosit sistematic într-o campanie prezidențială). La Nixon, candidatul însuși centraliza deciziile.
-- **Mesaj:** „Let’s get this country moving again” („Să pornim din nou țara”) – vigoare și generație nouă, contra continuității („Experience counts”).
+- **Mesaj:** „Let’s get this country moving again” („Să pornim din nou țara”): vigoare și generație nouă, contra continuității („Experience counts”).
 - **Coaliția:** coaliția New Deal, catolicii, alegătorii de culoare din marile orașe din Nord, plus Sudul democrat.
 - **Tactici cheie:**
   - Primare câștigate ca **test de electabilitate**: Virginia de Vest (stat protestant) a demonstrat că un catolic poate câștiga.
   - Discursul de la **Houston, 12 septembrie 1960**, în fața Asociației Pastorilor din Houston: Kennedy a abordat frontal obiecția religioasă („nu vorbesc în numele Bisericii în chestiuni publice, iar Biserica nu vorbește în numele meu”). Unii istorici îl consideră decisiv [contestat].
   - **Apelul către Coretta Scott King** (octombrie 1960), după arestarea lui Martin Luther King Jr., și intervenția lui Robert Kennedy pentru eliberarea pe cauțiune. Oamenii campaniei au distribuit în bisericile afro-americane un pliant pe hârtie albastră („the blue bomb”), circa 2 milioane de exemplare, fără semnătura oficială a campaniei [consens istoric pentru apel; detaliile pliantului diferă între surse].
-  - Primele dezbateri televizate (patru, prima pe 26 septembrie).
 - **Momentul decisiv și mitul lui:** prima dezbatere. Nixon, palid după o infecție la genunchi și fără machiaj, a arătat rău. Povestea „ascultătorii de la radio au crezut că a câștigat Nixon, telespectatorii – Kennedy” este **[contestat]**: se bazează pe un sondaj Sindlinger cu doar 178 de ascultători radio care și-au dat cu părerea; Vancil și Pendell (1987) au arătat că datele nu susțin mitul, iar un Gallup din săptămâna următoare arăta 43% pentru Kennedy, 23% pentru Nixon. Experimentul lui James Druckman (2003) sugerează că imaginea poate favoriza verdictul pentru Kennedy: mecanismul e plauzibil, „dovada” din 1960 e slabă. Erikson și Wlezien: media sondajelor pentru Kennedy era 50,5% cu o săptămână înaintea primei dezbateri și 50,6% cu o săptămână după ultima.
 - **Greșelile învinsului:** promisiunea lui Nixon de a face campanie în toate cele 50 de state, care l-a trimis în Alaska în ultimul weekend, în timp ce Kennedy lucra statele mari [consens istoric, relatat de Theodore White]; folosirea slabă a lui Eisenhower (întrebat la 24 august 1960 ce idee importantă a lui Nixon adoptase, Eisenhower a răspuns: „Dacă îmi dați o săptămână, poate îmi vine una”).
 - **Rezultat:** Kennedy 49,7%, Nixon 49,5% (diferență de circa 112.000 de voturi); voturi electorale 303–219 (15 pentru Harry Byrd).
@@ -44,12 +43,12 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Un gest personal cu valoare simbolică, multiplicat prin rețelele comunității (biserici, asociații, cluburi), poate muta un segment întreg. ⚠️ În România, orice material electoral trebuie să poarte identificarea legală; un pliant „anonim” ca „blue bomb” ar fi ⛔.
   - Nu-ți asuma angajamente logistice care îți mănâncă ultimele zile („trec prin toate cele 120 de străzi”); ultima săptămână se alocă după date.
 
-### 1964 — Lyndon B. Johnson vs. Barry Goldwater
+### 1964: Lyndon B. Johnson vs. Barry Goldwater
 
 - **Context și fundamente:** Johnson, președinte după asasinarea lui Kennedy (22 noiembrie 1963), economie puternică, Legea drepturilor civile semnată la 2 iulie 1964. Goldwater a câștigat nominalizarea pe un val conservator și a spus în discursul de acceptare (16 iulie 1964): „Extremismul în apărarea libertății nu este un viciu.”
 - **Strategi:** agenția Doyle Dane Bernbach. Rolul designerului de sunet Tony Schwartz în spotul „Daisy” este revendicat de el și contestat de echipa DDB [contestat].
-- **Mesaj:** „All the way with LBJ” – continuitate și siguranță. Goldwater: „In your heart, you know he’s right” („În inima ta știi că are dreptate”), parodiat de democrați: „In your guts, you know he’s nuts” („În stomac știi că e nebun”).
-- **Tactici cheie:** spotul **„Daisy”** – o fetiță numără petalele unei margarete, iar numărătoarea se transformă într-o numărătoare inversă nucleară. A fost difuzat ca reclamă plătită **o singură dată, la 7 septembrie 1964**, pe NBC, în emisiunea „Monday Night at the Movies”, apoi reluat gratuit de știrile televiziunilor.
+- **Mesaj:** „All the way with LBJ”: continuitate și siguranță. Goldwater: „In your heart, you know he’s right” („În inima ta știi că are dreptate”).
+- **Tactici cheie:** spotul **„Daisy”**: o fetiță numără petalele unei margarete, iar numărătoarea se transformă într-o numărătoare inversă nucleară. A fost difuzat ca reclamă plătită **o singură dată, la 7 septembrie 1964**, pe NBC, în emisiunea „Monday Night at the Movies”, apoi reluat gratuit de știrile televiziunilor.
 - **De ce a funcționat:** spotul nu-l numea pe Goldwater; confirma o îndoială pe care adversarul o alimentase singur prin declarații despre arma nucleară. Efectul electoral măsurabil e necunoscut (Johnson conducea oricum detașat) [anecdotic].
 - **Rezultat:** Johnson 61,1%, Goldwater 38,5%; 486–52.
 - **Lecții pentru primărie:**
@@ -58,13 +57,13 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Apelul la frică (fear appeal) e ⚠️: legal când descrie un risc real (de exemplu, „închiderea spitalului dacă…”), contraproductiv când pare manipulare.
   - Când fundamentele sunt de partea ta, joacă sigur și lasă adversarul să vorbească.
 
-### 1968 — Richard Nixon vs. Hubert Humphrey vs. George Wallace
+### 1968: Richard Nixon vs. Hubert Humphrey vs. George Wallace
 
 - **Context și fundamente:** Vietnam, revolte urbane, asasinarea lui Martin Luther King Jr. (4 aprilie) și a lui Robert Kennedy (iunie), retragerea lui Johnson din cursă (31 martie), violențe la convenția democrată de la Chicago (august). Țara voia ordine.
 - **Strategi:** John Mitchell (manager), H.R. Haldeman, **Roger Ailes** (formatele TV), Kevin Phillips (analist electoral), Pat Buchanan și William Safire (discursuri).
-- **Mesaj:** „law and order” (lege și ordine) și „americanii uitați” – cei care nu demonstrează și nu strigă. Slogan: „Nixon’s the One”.
+- **Mesaj:** „law and order” (lege și ordine) și „americanii uitați”, cei care nu demonstrează și nu strigă. Slogan: „Nixon’s the One”.
 - **Coaliția:** suburbiile, Vestul Mijlociu și o parte a Sudului. Kevin Phillips a popularizat (nu a inventat) termenul „Southern strategy” și a teoretizat-o în „The Emerging Republican Majority” (1969). Istoricii dezbat dacă transformarea Sudului a fost „de sus în jos” (o strategie rasială codată) sau „de jos în sus”, din politica suburbiilor [contestat].
-- **Tactici cheie:** Nixon a evitat presa ostilă și a folosit **formate TV controlate** – panelurile „Man in the Arena”: cetățeni aleși puneau întrebări în studio, în fața unui public favorabil; Ailes le-a produs în zece piețe media. Joe McGinniss a documentat totul în „The Selling of the President 1968” (1969). Scena celebră: în 1967, Nixon spune că un om trebuie să folosească trucuri ca să fie ales, iar Ailes, producătorul unui talk-show, îi răspunde: „Televiziunea nu e un truc.”
+- **Tactici cheie:** Nixon a evitat presa ostilă și a folosit **formate TV controlate**: panelurile „Man in the Arena”: cetățeni aleși puneau întrebări în studio, în fața unui public favorabil; Ailes le-a produs în zece piețe media. Scena celebră: în 1967, Nixon spune că un om trebuie să folosească trucuri ca să fie ales, iar Ailes, producătorul unui talk-show, îi răspunde: „Televiziunea nu e un truc.”
 - **Momente decisive:** discursul lui Humphrey de la Salt Lake City (30 septembrie), distanțarea parțială de Johnson, i-a adus o revenire târzie; Johnson a anunțat oprirea bombardamentelor la 31 octombrie. **Afacerea Chennault:** notițele lui Haldeman din 22 octombrie 1968 („Keep Anna Chennault working on SVN” – „Ține-o pe Anna Chennault să lucreze pe Vietnamul de Sud”), făcute publice de biograful John A. Farrell (2016–2017), sugerează că Nixon a încercat să saboteze negocierile de pace; interpretarea este disputată de apărătorii lui Nixon [contestat] ⛔.
 - **Greșelile învinsului:** Humphrey a rămas prea mult legat de un președinte impopular; s-a desprins prea târziu; campanie dezorganizată și fără bani după Chicago.
 - **Rezultat:** Nixon 43,4%, Humphrey 42,7%, Wallace 13,5%; 301–191–46.
@@ -74,24 +73,23 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Despărțirea de un patron sau predecesor impopular se face devreme și clar, nu în ultima lună.
   - Un al treilea candidat puternic schimbă aritmetica într-un sistem cu un singur tur: calculează pragul real de victorie (poate fi 30–35%).
 
-### 1972 — Richard Nixon vs. George McGovern
+### 1972: Richard Nixon vs. George McGovern
 
 - **Context și fundamente:** Nixon în funcție, cu succese externe (vizita în China, februarie 1972; destinderea cu URSS), retragere treptată din Vietnam, economie susținută de controlul prețurilor.
 - **Strategi:** Comitetul pentru Realegerea Președintelui (CRP, poreclit ironic „CREEP”), condus de John Mitchell și Jeb Magruder; operațiunile de „trucuri murdare” coordonate de Donald Segretti.
 - **Mesaj:** „Nixon Now” și „Four More Years”. McGovern: „Come Home, America”.
 - **Tactici cheie (inclusiv ilegale):** sabotarea favoritului democrat, Edmund Muskie. **„Scrisoarea Canuck”** (Manchester Union Leader, 24 februarie 1972) îl prezenta fals ca disprețuind canadienii francofoni; FBI a legat-o ulterior de trucurile murdare ale CRP. Reacția emoționată a lui Muskie în fața redacției l-a rănit. Spargerea de la sediul democraților din complexul **Watergate** a avut loc la 17 iunie 1972.
-- **Greșelile învinsului:** McGovern și-a ales colegul de tichet, Thomas Eagleton, fără verificare serioasă; după dezvăluirea tratamentelor cu electroșocuri pentru depresie, l-a susținut public („1000%”) și apoi l-a înlocuit (31 iulie 1972, după circa 18 zile) – lovitură dublă: pentru judecată și pentru credibilitate. Platforma a fost percepută ca prea stângistă pentru centrul electoral.
+- **Greșelile învinsului:** McGovern și-a ales colegul de tichet, Thomas Eagleton, fără verificare serioasă; după dezvăluirea tratamentelor cu electroșocuri pentru depresie, l-a susținut public („1000%”) și apoi l-a înlocuit (31 iulie 1972, după circa 18 zile): lovitură dublă: pentru judecată și pentru credibilitate. Platforma a fost percepută ca prea stângistă pentru centrul electoral.
 - **Rezultat:** Nixon 60,7%, McGovern 37,5%; 520–17 (49 de state).
 - **Consecințe:** Nixon a demisionat la 9 august 1974; zeci de colaboratori au fost condamnați (inclusiv Mitchell, Haldeman, Ehrlichman). Nixon ar fi câștigat oricum detașat: trucurile murdare nu i-au adus nimic esențial și i-au distrus președinția.
 - **Lecții pentru primărie:**
   - ⛔ Spionajul, documentele false, accesul ilegal la e-mailuri sau telefoane sunt infracțiuni în România (Codul penal) și transformă o victorie sigură într-un dosar penal.
   - Verifică-ți echipa (viceprimarul propus, capul de listă la consiliu, purtătorul de cuvânt) ca și cum ar fi candidatul: trecut penal, datorii, conflicte de interese, postări vechi.
-  - Pregătește apărarea împotriva sabotajului: parole puternice și autentificare în doi pași, cine are acces la documente, protocol pentru materiale false atribuite campaniei tale.
 
-### 1976 — Jimmy Carter vs. Gerald Ford
+### 1976: Jimmy Carter vs. Gerald Ford
 
 - **Context și fundamente:** după Watergate; grațierea lui Nixon de către Ford (8 septembrie 1974) a devenit povara principală a lui Ford; stagflație; Ford a trecut greu de Ronald Reagan în primare.
-- **Strategi:** Hamilton Jordan (autorul planului strategic din 1972), Jody Powell, Pat Caddell (sondaje), Gerald Rafshoon (reclame).
+- **Strategi:** Hamilton Jordan (autorul planului strategic), Jody Powell, Pat Caddell (sondaje), Gerald Rafshoon (reclame).
 - **Mesaj:** „A Leader, for a Change” (joc de cuvinte: „un lider, pentru schimbare” / „un lider, în sfârșit”) și promisiunea personală „Nu vă voi minți niciodată”.
 - **Coaliția:** Sudul (Carter era fost guvernator al Georgiei), alegători evanghelici, sindicate, alegătorii de culoare.
 - **Tactici cheie:** politică „retail” (din om în om) în statele mici de la început; câștigarea așteptărilor în Iowa (detaliat la primare); voluntari din Georgia trimiși în New Hampshire (așa-numita „Peanut Brigade”) [consens istoric].
@@ -102,11 +100,11 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Un avans mare de la început se topește. Apără-l cu conținut nou, nu cu prudență excesivă.
   - O gafă contează când confirmă o temă deja existentă despre tine. Antrenează-te pe întrebările-capcană legate de punctul tău slab.
 
-### 1980 — Ronald Reagan vs. Jimmy Carter (și John Anderson)
+### 1980: Ronald Reagan vs. Jimmy Carter (și John Anderson)
 
-- **Context și fundamente:** inflație de două cifre, criza ostaticilor din Iran (4 noiembrie 1979 – 20 ianuarie 1981, 444 de zile), contracandidatura lui Ted Kennedy în primarele democrate, aprobare scăzută pentru Carter.
-- **Strategi:** William Casey (manager), Richard Wirthlin (sondaje), Stuart Spencer. La Carter: Hamilton Jordan, Pat Caddell.
-- **Mesaj:** „Let’s Make America Great Again” – optimism și schimbare. Carter a încercat să-l prezinte pe Reagan ca periculos și extremist.
+- **Context și fundamente:** inflație de două cifre, criza ostaticilor din Iran (4 noiembrie 1979–20 ianuarie 1981, 444 de zile), contracandidatura lui Ted Kennedy în primarele democrate, aprobare scăzută pentru Carter.
+- **Strategi:** William Casey (manager), Richard Wirthlin (sondaje), Stuart Spencer.
+- **Mesaj:** „Let’s Make America Great Again”: optimism și schimbare. Carter a încercat să-l prezinte pe Reagan ca periculos și extremist.
 - **Coaliția:** baza republicană plus „democrații lui Reagan” (muncitori albi, catolici, sindicaliști nemulțumiți) și creștinii evanghelici nou mobilizați.
 - **Momentul decisiv:** singura dezbatere Carter–Reagan, la **28 octombrie 1980, la Cleveland**, cu o săptămână înaintea votului. Reagan a dezamorsat atacurile cu „There you go again” („Iar începeți”) și a închis cu întrebarea care a devenit șablonul oricărui contracandidat: „Vă este mai bine decât acum patru ani? Vă este mai ușor să mergeți la magazin și să cumpărați lucruri decât acum patru ani?”
 - **Efect:** un Gallup din 24–26 octombrie îl dădea pe Carter cu 45% la 42% (alegători înregistrați); rezultatul final a fost o victorie a lui Reagan cu aproape 10 puncte. Indecișii s-au rupt masiv și târziu, iar aniversarea unui an de captivitate a ostaticilor, chiar înaintea votului, a cântărit greu.
@@ -117,11 +115,11 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Contracandidatul trebuie să treacă **testul de acceptabilitate**: dacă publicul se teme de tine, nu te votează nici dacă îl urăște pe primar. Calmul și umorul în confruntare demonstrează că ești „sigur”.
   - Indecișii decid în ultimele zile: ține muniție și resurse pentru ultima săptămână.
 
-### 1984 — Ronald Reagan vs. Walter Mondale
+### 1984: Ronald Reagan vs. Walter Mondale
 
 - **Context și fundamente:** redresare economică puternică, inflație scăzută, Reagan popular.
 - **Strategi:** echipa de publicitari „Tuesday Team” (Hal Riney, Phil Dusenberry, Jerry Della Femina).
-- **Mesaj:** spotul **„Prouder, Stronger, Better”**, cunoscut după prima frază ca „Morning in America” („E din nou dimineață în America”), scris și narat de Hal Riney, difuzat prima dată la 17 septembrie 1984: oameni obișnuiți care merg la muncă, o nuntă, steaguri. Alt spot celebru: „Bear” („Un urs în pădure”), despre amenințarea sovietică, fără a numi URSS.
+- **Mesaj:** spotul **„Prouder, Stronger, Better”**, cunoscut după prima frază ca „Morning in America” („E din nou dimineață în America”), scris și narat de Hal Riney, difuzat prima dată la 17 septembrie 1984: oameni obișnuiți care merg la muncă, o nuntă, steaguri.
 - **Greșelile învinsului:** în discursul de acceptare (19 iulie 1984), Mondale a spus: „Domnul Reagan va crește taxele, la fel și eu. El nu vă va spune. Eu tocmai v-am spus.” Onestitatea fără cadrul „pentru ce” a devenit muniția adversarului.
 - **Momentul decisiv:** după o primă dezbatere slabă (7 octombrie), întrebările despre vârsta lui Reagan (73 de ani) au crescut. În a doua dezbatere (21 octombrie, Kansas City), Reagan a spus: „Nu voi face din vârstă o temă a acestei campanii. Nu voi exploata, în scopuri politice, tinerețea și lipsa de experiență a adversarului meu.” Chiar și Mondale a râs; tema a murit.
 - **Rezultat:** Reagan 58,8%, Mondale 40,6%; 525–13 (49 de state).
@@ -131,14 +129,14 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Nu anunța taxe locale mai mari fără să spui concret ce primește omul pentru ele.
   - Imaginea fără cuvinte (un parc nou, o școală renovată, o stradă asfaltată) e cel mai credibil spot.
 
-### 1988 — George H.W. Bush vs. Michael Dukakis
+### 1988: George H.W. Bush vs. Michael Dukakis
 
 - **Context și fundamente:** economie bună, dar întrebarea unui al treilea mandat republican consecutiv; Bush era văzut ca slab („wimp”). După convenția democrată din iulie, Dukakis conducea cu circa 17 puncte [consens istoric].
 - **Strategi:** Lee Atwater (manager), Roger Ailes (media), James Baker (președintele campaniei).
 - **Cercetare:** grupurile de discuție de la Paramus, New Jersey (mai 1988), cu „democrați ai lui Reagan”, au testat dosarul lui Dukakis: permisiile de weekend pentru deținuți din Massachusetts, veto-ul asupra recitării jurământului de credință în școli, poluarea portului Boston. Odată aflate aceste fapte, o parte din susținătorii lui Dukakis îl părăseau [consens istoric].
 - **Mesaj:** „A kinder, gentler nation” și angajamentul „Read my lips: no new taxes” (discursul de acceptare, 18 august 1988).
 - **Tactici cheie:**
-  - Spoturile oficiale **„Revolving Door”** (deținuți care trec printr-o ușă rotativă, produs de echipa lui Ailes), „Boston Harbor” și **„Tank Ride”** (difuzat din 17 octombrie), construit pe imaginile lui Dukakis cu cască, într-un tanc, la 13 septembrie 1988.
+  - Spoturile oficiale **„Revolving Door”** (deținuți care trec printr-o ușă rotativă), „Boston Harbor” și **„Tank Ride”**, construit pe imaginile lui Dukakis cu cască, într-un tanc, la 13 septembrie 1988.
   - Spotul **„Weekend Passes”**, despre Willie Horton (deținut de culoare care a comis un viol și o agresiune în timpul unei permisii), a fost finanțat de un grup independent (National Security PAC); a rulat pe cablu, dar a fost amplificat enorm de știri. După începerea difuzării, a fost introdusă fotografia judiciară a lui Horton. Bush a cerut public grupului să oprească spotul. Atwater se lăudase că îl va face pe Horton „colegul de tichet” al lui Dukakis.
 - **Greșelile învinsului:** Dukakis nu a răspuns săptămâni la rând atacurilor; a mizat pe „competență, nu ideologie”; tancul; răspunsul tehnic, fără emoție, la întrebarea moderatorului Bernard Shaw din dezbaterea de la 13 octombrie (ce ar face dacă soția lui ar fi violată și ucisă).
 - **Epilog:** grav bolnav, Atwater și-a cerut scuze în 1991, în revista Life, pentru fraza despre Horton, spunând că îl face să pară rasist; a murit la 29 martie 1991.
@@ -148,21 +146,21 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Un atac nerăspuns în 24–48 de ore devine „adevăr”. Răspunsul rapid cu documente este obligatoriu.
   - Nu pune candidatul în costume și situații care nu-i aparțin (cască, salopetă, tractor) dacă imaginea poate fi întoarsă împotriva lui.
   - ✅ Grupurile de discuție pentru a găsi vulnerabilitățile documentate ale adversarului la alegătorii-pivot.
-  - ⛔ Atacurile care exploatează etnia (romi, maghiari, „venetici”) sunt incitare la ură. ⛔ Un „grup independent” care plătește reclame negative în afara contabilității campaniei este finanțare ilegală.
+  - ⛔ Atacurile care exploatează etnia (romi, maghiari, „venetici”) sunt incitare la ură.
 
-### 1992 — Bill Clinton vs. George H.W. Bush vs. Ross Perot
+### 1992: Bill Clinton vs. George H.W. Bush vs. Ross Perot
 
 - **Context și fundamente:** după Războiul din Golf (1991), aprobarea lui Bush a ajuns la circa 89% în sondajele Gallup, apoi s-a prăbușit odată cu recesiunea; Bush încălcase promisiunea „fără taxe noi” prin acordul bugetar din 1990.
 - **Strategi:** James Carville, Paul Begala, George Stephanopoulos, Stan Greenberg (sondaje), Mandy Grunwald (media).
 - **Mesaj:** „Putting People First” și un panou intern, scris de Carville în sediul din Little Rock, cu trei rânduri: „Change vs. more of the same” („Schimbare contra mai mult din același lucru”), „The economy, stupid” („Economia, prostule”), „Don’t forget health care” („Nu uitați sănătatea”). Panoul era pentru echipă, nu pentru public; a devenit slogan prin presă și prin documentarul „The War Room” (1993).
-- **Coaliția:** „Noii democrați” – clasa de mijloc suburbană, plus baza tradițională.
+- **Coaliția:** „Noii democrați”: clasa de mijloc suburbană, plus baza tradițională.
 - **Tactici cheie:**
   - **„Camera de război” (War Room):** monitorizare continuă și răspuns la orice atac în același ciclu de știri, cu documente.
   - Supraviețuirea scandalurilor din ianuarie 1992 și „Comeback Kid” (locul doi în New Hampshire, prezentat ca victorie).
   - Media neconvențională: la 3 iunie 1992, Clinton a cântat la saxofon „Heartbreak Hotel” în emisiunea lui Arsenio Hall, ca să ajungă la tineri și la alegătorii de culoare.
-  - Filmul biografic **„The Man from Hope”** la convenție, pentru un candidat pe care publicul îl cunoștea doar din scandaluri; turul cu autocarul alături de Al Gore după convenție.
-  - Dezbaterea în format town hall (sală cu cetățeni) din **15 octombrie 1992, Richmond**: Bush s-a uitat la ceas (de două ori) și a răspuns confuz unei femei care întreba cum o afectează personal datoria națională; Clinton s-a apropiat de ea și a vorbit despre oamenii pe care îi cunoaște și și-au pierdut slujba.
-- **Efectul Perot:** miliardarul texan a obținut 18,9%, după ce s-a retras în iulie și a revenit la 1 octombrie. Exit-poll-urile arată că votanții lui s-ar fi împărțit aproape egal între Bush și Clinton (circa 38% – 38%) [contestat]: Perot nu a „furat” alegerea, dar a amplificat tema economiei și a deficitului.
+  - Filmul biografic **„The Man from Hope”** la convenție, pentru un candidat pe care publicul îl cunoștea doar din scandaluri.
+  - Dezbaterea în format town hall (sală cu cetățeni) din **15 octombrie 1992, Richmond**: Bush s-a uitat la ceas și a răspuns confuz unei femei care întreba cum o afectează personal datoria națională; Clinton s-a apropiat de ea și a vorbit despre oamenii pe care îi cunoaște și și-au pierdut slujba.
+- **Efectul Perot:** miliardarul texan a obținut 18,9%, după ce s-a retras în iulie și a revenit la 1 octombrie. Exit-poll-urile arată că votanții lui s-ar fi împărțit aproape egal între Bush și Clinton (circa 38% fiecare) [contestat]: Perot nu a „furat” alegerea, dar a amplificat tema economiei și a deficitului.
 - **Greșelile învinsului:** complacere după aprobarea record; promisiune încălcată; imaginea de om rupt de grijile obișnuite.
 - **Rezultat:** Clinton 43,0%, Bush 37,4%, Perot 18,9%; 370–168.
 - **Lecții pentru primărie:**
@@ -171,30 +169,29 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Un film biografic de 3–5 minute pentru un candidat nou: de unde vine, ce a construit, de ce candidează. ✅
   - În formatul cu cetățeni, răspunde omului, nu întrebării abstracte; limbajul trupului transmite empatie sau plictiseală.
 
-### 1996 — Bill Clinton vs. Bob Dole (și Ross Perot)
+### 1996: Bill Clinton vs. Bob Dole (și Ross Perot)
 
 - **Context și fundamente:** după înfrângerea democraților la alegerile pentru Congres din 1994, Clinton s-a repoziționat; economia era în creștere.
-- **Strategi:** Dick Morris (consultantul care a reinventat strategia), Mark Penn și Doug Schoen (sondaje).
+- **Strategi:** Dick Morris, Mark Penn și Doug Schoen (sondaje).
 - **Mesaj:** „Building a bridge to the 21st century” („Construim un pod spre secolul XXI”), în contrast implicit cu vârsta lui Dole (73 de ani).
 - **Tactici cheie:**
-  - **Triangularea:** poziționarea „deasupra” ambelor partide – preluarea temelor populare ale adversarului (buget echilibrat, criminalitate, reforma asistenței sociale) și apărarea fermă a câtorva teme proprii (Medicare, educație, mediu).
+  - **Triangularea:** poziționarea „deasupra” ambelor partide: preluarea temelor populare ale adversarului (buget echilibrat, criminalitate, reforma asistenței sociale) și apărarea fermă a câtorva teme proprii (Medicare, educație, mediu).
   - Inițiative mici, concrete, testate prin sondaje (de exemplu, uniforme școlare, filtrul „V-chip” pentru televizoare).
   - **Reclame foarte timpurii:** din vara lui 1995, cu peste un an înaintea votului, întâi din fondurile campaniei, apoi ca „reclame pe teme” plătite de Partidul Democrat. Spoturile l-au legat pe Dole de impopularul Newt Gingrich.
   - Câștigarea bătăliei pentru vină în timpul blocajelor guvernamentale din noiembrie 1995 – ianuarie 1996.
-- **Evaluare:** Morris atribuie victoria reclamelor timpurii („Behind the Oval Office”, 1997); comentatori și politologi consideră afirmația exagerată, pentru că economia îl favoriza oricum pe Clinton [contestat]. Morris a demisionat chiar în săptămâna convenției, după un scandal personal.
+- **Evaluare:** Morris atribuie victoria reclamelor timpurii („Behind the Oval Office”, 1997); comentatori și politologi consideră afirmația exagerată, pentru că economia îl favoriza oricum pe Clinton [contestat].
 - **Greșelile învinsului:** Dole a ieșit din primare fără bani și nu a putut răspunde reclamelor până la convenție; mesaj de nostalgie („podul spre trecut”, cum l-a ironizat Clinton).
 - **Rezultat:** Clinton 49,2%, Dole 40,7%, Perot 8,4%; 379–159.
 - **Lecții pentru primărie:**
   - Definirea timpurie funcționează cel mai bine când adversarul nu are resurse să răspundă. ✅ Prezența publică permanentă (bilanț, întâlniri, conținut organic) e legală oricând; ⚠️ cererea explicită de vot înainte de campania oficială e zonă de risc.
   - Triangularea locală: preia tema bună a adversarului (parcări, piste de biciclete, transparență) și fă-o mai bine, fără să-ți abandonezi baza.
   - Inițiativele mici, vizibile și testate bat marile proiecte abstracte.
-  - ⛔ Banii „paraleli” care ocolesc plafoanele de cheltuieli sunt ilegali.
 
-### 2000 — George W. Bush vs. Al Gore
+### 2000: George W. Bush vs. Al Gore
 
 - **Context și fundamente:** pace și prosperitate, surplus bugetar, aprobare ridicată pentru Clinton, dar oboseală morală după scandalul Lewinsky. Modelele bazate pe fundamente prevedeau o victorie clară a lui Gore [consens politologi].
-- **Strategi:** Karl Rove, Karen Hughes (Bush); la Gore: Bob Shrum, Tad Devine, Donna Brazile (manager), Stan Greenberg.
-- **Mesaj:** Bush – „compassionate conservatism” și „un reformator cu rezultate”, plus simpatie personală („omul cu care ai bea o bere”). Gore – populism: „poporul contra celor puternici”.
+- **Strategi:** Karl Rove, Karen Hughes (Bush); la Gore: Donna Brazile (manager), Bob Shrum, Stan Greenberg.
+- **Mesaj:** Bush: „compassionate conservatism” și „un reformator cu rezultate”, plus simpatie personală („omul cu care ai bea o bere”). Gore, populism: „poporul contra celor puternici”.
 - **Momente decisive:**
   - Gore s-a distanțat de Clinton și nu și-a asumat suficient bilanțul economic. Politologi precum Lynn Vavreck citesc 2000 ca exemplul unui candidat favorizat de economie care nu a făcut campania pe economie [contestat ca explicație unică].
   - Prima dezbatere (3 octombrie, Boston): oftaturile și grimasele lui Gore, parodiate în Saturday Night Live; în unele sondaje Gore a pierdut câteva puncte în săptămâna următoare.
@@ -208,10 +205,10 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Pregătește bătălia juridică pentru numărare încă din campanie: reprezentanți în **fiecare** secție de votare, copii ale proceselor-verbale, avocat pentru biroul electoral, procedură de contestare. ✅ Într-un tur unic, câteva zeci de voturi pot decide o comună.
   - Inocularea: dezvăluie tu, devreme și în cadrul tău, vulnerabilitățile reale (o condamnare veche, o datorie, un proces); dezvăluite de adversar în ultima săptămână, ele devin scandal.
 
-### 2004 — George W. Bush vs. John Kerry
+### 2004: George W. Bush vs. John Kerry
 
 - **Context și fundamente:** războiul din Irak, securitatea națională după 11 septembrie, economie mixtă, un președinte în funcție cu aprobare în jur de 50%.
-- **Strategi:** Karl Rove; Ken Mehlman (manager); Matthew Dowd (strategie și date); Mark McKinnon (media, firma Maverick Media).
+- **Strategi:** Karl Rove; Ken Mehlman (manager); Matthew Dowd (strategie și date); Mark McKinnon (media).
 - **Mesaj:** „Steady leadership in times of change” („Conducere fermă în vremuri de schimbare”) și portretizarea lui Kerry ca om care își schimbă pozițiile („flip-flopper”). Kerry și-a dat singur muniția la 16 martie 2004: „Am votat pentru cele 87 de miliarde înainte să votez împotriva lor.”
 - **Strategia bazei:** analiza lui Dowd a arătat că alegătorii cu adevărat nehotărâți scăzuseră la 6–7%; campania a tratat mobilizarea propriei baze ca fiind la fel de importantă ca persuasiunea, o premieră pentru campaniile moderne.
 - **Tactici cheie:**
@@ -224,15 +221,15 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 - **Rezultat:** Bush 50,7%, Kerry 48,3%; 286–251. Ohio a decis alegerea (diferență de circa 118.000 de voturi).
 - **Lecții pentru primărie:**
   - Baza ta e o resursă: o mobilizare cu 5 puncte mai bună a propriilor susținători poate valora cât convingerea tuturor nehotărâților.
-  - Echivalentul legal al microtargetingului în România: segmentarea **pe secții de votare** (rezultate și prezență publice) și un CRM propriu cu persoane care și-au dat consimțământul. ✅ Profilele cumpărate de la brokeri de date sunt ⛔.
+  - ✅ Echivalentul legal al microtargetingului: segmentarea **pe secții de votare** și un CRM propriu, cu consimțământ. ⛔ Profilele cumpărate de la brokeri de date.
   - Planul de 72 de ore: cine sună, cine bate la uși, cine însoțește vârstnicii (fără foloase materiale), cine stă în secții. ✅
   - Nu construi campania pe un capitol biografic care poate fi contestat fără să ai dosarul de documente gata de publicat în 24 de ore.
   - Cadrul „își schimbă pozițiile” se combate prin consecvență documentată (ce ai votat în consiliu, ce ai spus, cu date).
 
-### 2008 — Barack Obama vs. John McCain
+### 2008: Barack Obama vs. John McCain
 
 - **Context și fundamente:** aprobarea lui George W. Bush prăbușită, războiul din Irak impopular, apoi criza financiară: Lehman Brothers a intrat în faliment la 15 septembrie 2008. Fundamentele erau aproape imposibile pentru partidul aflat la putere.
-- **Strategi:** David Plouffe (manager), David Axelrod (strategie și mesaj), Joel Benenson (sondaje), Jim Margolis (reclame), Chris Hughes (rețeaua MyBarackObama), firma Blue State Digital; pe teren, modelul de pregătire a voluntarilor inspirat de Marshall Ganz („Camp Obama”). La McCain: Steve Schmidt.
+- **Strategi:** David Plouffe (manager), David Axelrod (strategie și mesaj), Chris Hughes (rețeaua MyBarackObama), firma Blue State Digital; pe teren, modelul de pregătire a voluntarilor inspirat de Marshall Ganz („Camp Obama”). La McCain: Steve Schmidt.
 - **Mesaj:** „Change We Can Believe In” („Schimbare în care putem crede”) și „Yes We Can”, refrenul discursului de după înfrângerea din New Hampshire (8 ianuarie 2008). McCain: „Country First”.
 - **Coaliția:** tineri, alegători de culoare și hispanici, absolvenți de facultate, suburbii; extinderea hărții în state considerate republicane (Indiana, Carolina de Nord, Virginia).
 - **Tactici cheie:**
@@ -246,17 +243,17 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 - **Rezultat:** Obama 52,9%, McCain 45,7%; 365–173.
 - **Lecții pentru primărie:**
   - Construiește o mișcare, nu doar o campanie: un coordonator voluntar pe fiecare stradă sau bloc, cu listă, obiective săptămânale și recunoaștere publică.
-  - ✅ Donațiile mici, în limitele și cu evidența cerute de Legea 334/2006, prin mandatar, ca formă de implicare: cine a dat 50 de lei vine și la vot și aduce un vecin.
+  - ✅ Donațiile mici, legale și înregistrate prin mandatar, ca formă de implicare: cine a dat 50 de lei vine și la vot și aduce un vecin.
   - Povestea personală în trei timpi (Ganz: „povestea mea, povestea noastră, povestea lui acum”) este instrumentul de bază al fiecărui voluntar.
   - În criză, calmul e mesajul; agitația pare panică.
 
-### 2012 — Barack Obama vs. Mitt Romney
+### 2012: Barack Obama vs. Mitt Romney
 
 - **Context și fundamente:** redresare lentă, șomaj în jur de 7,8–7,9% în toamnă, aprobare pentru Obama în jur de 50%.
 - **Strategi:** Jim Messina (manager), Plouffe și Axelrod; **Dan Wagner**, director de analiză (chief analytics officer), cu echipa din „The Cave” (sala statisticienilor și inginerilor). La Romney: Stuart Stevens (strategie), Matt Rhoades (manager).
 - **Mesaj:** „Forward”. Romney: „Believe in America”.
-- **Operațiunea de date (detaliile vin din presa de specialitate):** platforma **Narwhal** unifica datele; **Dashboard** organiza voluntarii; **Optimizer** ghida cumpărarea de spațiu TV spre emisiunile urmărite de alegătorii-țintă; modele de „scor de persuasiune” construite din experimente; testare A/B la scară (subiectele e-mailurilor, sumele cerute).
-- **Definirea timpurie a lui Romney:** din mai și toată vara, spoturi despre perioada lui Romney la fondul Bain Capital, cu muncitori concediați din fabrici închise. Între 10 aprilie și 28 iunie 2012, toate spoturile super PAC-ului Priorities USA Action menționau Bain, față de sub 1% dintre spoturile campaniei oficiale – o diviziune a muncii. Romney nu putea răspunde la scară, fiindcă fondurile pentru alegerile generale deveneau disponibile abia după convenție.
+- **Operațiunea de date:** platforma **Narwhal** unifica datele; **Dashboard** organiza voluntarii; **Optimizer** ghida cumpărarea de spațiu TV spre emisiunile urmărite de alegătorii-țintă; modele de „scor de persuasiune” construite din experimente; testare A/B la scară (subiectele e-mailurilor, sumele cerute).
+- **Definirea timpurie a lui Romney:** din mai și toată vara, spoturi despre perioada lui Romney la fondul Bain Capital, cu muncitori concediați din fabrici închise. Între 10 aprilie și 28 iunie 2012, toate spoturile super PAC-ului Priorities USA Action menționau Bain, față de sub 1% dintre spoturile campaniei oficiale: o diviziune a muncii. Romney nu putea răspunde la scară, fiindcă fondurile pentru alegerile generale deveneau disponibile abia după convenție.
 - **Cât a contat? [contestat]:** echipa Obama consideră definirea timpurie decisivă; Sides și Vavreck („The Gamble”, 2013) au găsit efecte mici și de scurtă durată ale reclamelor.
 - **Greșelile învinsului:** înregistrarea de la o cină privată cu donatori (Boca Raton, 17 mai 2012), publicată de Mother Jones la 17 septembrie: „Există 47% dintre oameni care vor vota cu președintele orice ar fi… care depind de guvern, care se cred victime…”; sistemul **ORCA** pentru Ziua Votului, lansat fără test real, a căzut în dimineața alegerilor.
 - **Momente:** Romney a câștigat clar prima dezbatere (3 octombrie) și cursa s-a strâns; uraganul Sandy (29 octombrie) a adus imaginea unui președinte la datorie, lăudat chiar de guvernatorul republican Chris Christie.
@@ -265,24 +262,24 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - ✅ Testează tot: două variante de afiș, de mesaj SMS (doar către cei care au consimțit), de titlu de postare; păstrează ce funcționează.
   - ✅ Un singur CRM pentru teren, telefon și digital, cu temei legal (consimțământ) și cu registru de prelucrare conform GDPR.
   - Definește-ți adversarul prin oameni reali afectați de deciziile lui, cu fapte verificabile, nu prin adjective.
-  - Testează tehnologia de Ziua Votului cu săptămâni înainte, cu simulare completă; instruiește observatorii și verifică acreditările cu o săptămână înainte.
+  - Testează tehnologia de Ziua Votului cu săptămâni înainte și verifică din timp acreditările observatorilor.
   - Orice spui „între noi” poate fi filmat. Comportă-te în fiecare sală ca în fața camerelor.
 
-### 2016 — Donald Trump vs. Hillary Clinton
+### 2016: Donald Trump vs. Hillary Clinton
 
 - **Context și fundamente:** democrații căutau un al treilea mandat consecutiv (istoric dificil); Obama avea o aprobare decentă; dispoziție anti-establishment puternică; ancheta FBI privind serverul de e-mail al lui Clinton.
-- **Strategi:** la Trump, o succesiune de manageri (Corey Lewandowski, Paul Manafort, apoi Steve Bannon și Kellyanne Conway din august 2016), Brad Parscale (digital), Jared Kushner. La Clinton: Robby Mook (manager), John Podesta (președinte), Joel Benenson (sondaje), echipa de analiză din Brooklyn.
+- **Strategi:** la Trump, o succesiune de manageri (Corey Lewandowski, Paul Manafort, apoi Steve Bannon și Kellyanne Conway din august 2016), Brad Parscale (digital), Jared Kushner. La Clinton: Robby Mook (manager), John Podesta (președinte), echipa de analiză din Brooklyn.
 - **Mesaj:** „Make America Great Again”, „Drain the swamp”, porecle pentru adversari („Crooked Hillary”). Clinton: „Stronger Together”, „I’m with her”.
-- **Coaliția:** Trump – albi fără studii superioare, rural și „Rust Belt” (statele industriale în declin din Midwest); Clinton – coaliția Obama, plus republicani moderați din suburbii (care au venit mai puțin decât spera).
+- **Coaliția:** Trump: albi fără studii superioare, rural și „Rust Belt” (statele industriale în declin din Midwest); Clinton: coaliția Obama, plus republicani moderați din suburbii (care au venit mai puțin decât spera).
 - **Tactici cheie:**
   - **Media câștigată:** firma mediaQuant a estimat valoarea acoperirii gratuite în ultimele 12 luni la circa 4,96 miliarde de dolari pentru Trump, față de 3,24 miliarde pentru Clinton. Metodologia e criticată, dar dezechilibrul e evident. Mitingurile și Twitter-ul impuneau zilnic tema.
-  - **Project Alamo** (operațiunea digitală din San Antonio, condusă de Parscale): de regulă 50.000–60.000 de variante de reclame testate pe zi, cu vârfuri de 100.000 (Parscale, „60 Minutes”, 2017) și 175.000 în ziua celei de-a treia dezbateri; un document intern Facebook, raportat de Bloomberg (2018), număra circa 5,9 milioane de variante la Trump față de circa 66.000 la Clinton și cheltuieli de 44, respectiv 28 de milioane de dolari între iunie și noiembrie. Angajați Facebook au lucrat alături de echipă.
+  - **Project Alamo** (operațiunea digitală din San Antonio, condusă de Parscale): de regulă 50.000–60.000 de variante de reclame testate pe zi, cu vârfuri de 100.000 (Parscale, „60 Minutes”, 2017) și 175.000 în ziua celei de-a treia dezbateri; un document intern Facebook, raportat de Bloomberg (2018), număra circa 5,9 milioane de variante la Trump față de circa 66.000 la Clinton și cheltuieli de 44, respectiv 28 de milioane de dolari între iunie și noiembrie.
   - **Operațiuni de „descurajare”:** un oficial al campaniei a declarat presei (Bloomberg, octombrie 2016) că rulau „trei operațiuni majore de suprimare a votului”: mesaje negative despre Clinton țintite spre liberali albi, femei tinere și alegători de culoare. ⚠️/⛔
   - **Cambridge Analytica [contestat]:** firma, care a obținut ilegitim date de pe Facebook, a lucrat pentru campanie, dar oamenii lui Parscale au negat folosirea profilurilor „psihografice”. Investigația autorității britanice ICO (scrisoarea din 2 octombrie 2020) a constatat că firma și-a exagerat capacitățile.
 - **Greșelile învinsului:**
   - Încrederea în modelul analitic „Ada”, care a dirijat vizitele și banii; Clinton nu a mai făcut campanie în Wisconsin după primare, iar Michigan a fost tratat târziu.
   - La 9 septembrie 2016: „poți pune jumătate dintre susținătorii lui Trump în ceea ce eu numesc «coșul celor deplorabili»”. Fraza a devenit o insignă de identitate pentru adversari; Clinton a regretat generalizarea.
-- **Momente decisive:** înregistrarea „Access Hollywood” (7 octombrie) l-a lovit pe Trump, dar nu decisiv; scrisoarea directorului FBI, James Comey, către Congres (**28 octombrie**), privind redeschiderea anchetei. FiveThirtyEight estimează că a costat-o pe Clinton alegerea; analiza asociației sondorilor americani (AAPOR) consideră dovezile „mixte, în cel mai bun caz” [contestat]. AAPOR a confirmat că 11–15% dintre votanți au decis în ultima săptămână și s-au îndreptat spre Trump în Wisconsin, Pennsylvania, Florida și Michigan.
+- **Momente decisive:** înregistrarea „Access Hollywood” (7 octombrie) l-a lovit pe Trump, dar nu decisiv; scrisoarea directorului FBI, James Comey, către Congres (**28 octombrie**), privind redeschiderea anchetei. FiveThirtyEight estimează că a costat-o pe Clinton alegerea; analiza asociației sondorilor americani (AAPOR) consideră dovezile „mixte, în cel mai bun caz” [contestat]. În Wisconsin, Pennsylvania, Florida și Michigan, cei deciși în ultima săptămână l-au preferat pe Trump la diferențe de două cifre (exit-poll-uri citate de AAPOR).
 - **Interferența rusă (cunoaștere):** conform raportului Mueller, conturile Internet Research Agency au publicat pe Facebook peste 80.000 de postări, care au ajuns la până la 126 de milioane de oameni, cu reclame plătite de doar circa 100.000 de dolari; separat, serviciul militar rus (GRU) a spart e-mailurile democraților și le-a scurs prin WikiLeaks. ⛔
 - **Banii:** Clinton și aliații ei au strâns și cheltuit de circa două ori mai mult decât tabăra Trump.
 - **Rezultat:** Clinton 48,2%, Trump 46,1% la votul popular; Trump 304–227 la voturi electorale (după alegătorii „infideli”), decis de circa 78.000 de voturi în Michigan, Wisconsin și Pennsylvania.
@@ -290,9 +287,8 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
   - Atenția e moneda campaniei: cine domină conversația impune temele. ⚠️ Provocarea poate aduce procese civile pentru afirmații defăimătoare și nu se potrivește oricărui candidat.
   - Nu lăsa un model sau un sondaj să-ți spună că un cartier e „sigur”. Verifică pe teren și fii prezent fizic în bastioanele tale.
   - Nu insulta alegătorii adversarului: îi transformi într-o identitate de grup care votează împotriva ta.
-  - Pregătește-te pentru conturi false și scurgeri: monitorizare, documentare, raportare la platforme și autorități.
 
-### 2020 — Joe Biden vs. Donald Trump
+### 2020: Joe Biden vs. Donald Trump
 
 - **Context și fundamente:** pandemia de COVID-19, prăbușirea economiei în primăvară, proteste după uciderea lui George Floyd (mai 2020), un președinte în funcție cu aprobare sub 45%.
 - **Strategi:** Jen O’Malley Dillon (manager din martie 2020), Mike Donilon (mesaj), Anita Dunn. La Trump: Brad Parscale, înlocuit în iulie 2020 de Bill Stepien.
@@ -301,30 +297,30 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 - **Tactici cheie:**
   - Campanie cu risc minim: puține evenimente fizice, multă televiziune și digital; democrații au suspendat aproape complet mersul din ușă în ușă până în toamnă, în timp ce republicanii l-au continuat [consens jurnalistic].
   - Infrastructură pentru votul prin corespondență: conform Biroului de Recensământ, 69% dintre votanți au votat neconvențional (prin poștă și/sau înainte de Ziua Votului), față de circa 40% în 2016. Trump a atacat votul prin corespondență, ceea ce și-a descurajat propriii susținători să-l folosească.
-  - La 7 mai 2020, Parscale scria că a construit timp de trei ani o campanie „juggernaut” („Death Star” – Steaua Morții) care urma „să apese pe FIRE”; criticii i-au amintit cum se termină Steaua Morții. În iulie a fost retrogradat.
+  - La 7 mai 2020, Parscale scria că a construit timp de trei ani o campanie „juggernaut” („Death Star”, Steaua Morții) care urma „să apese pe FIRE”; criticii i-au amintit cum se termină Steaua Morții. În iulie a fost retrogradat.
 - **Momente decisive:** prima dezbatere (29 septembrie) haotică, cu întreruperi permanente din partea lui Trump; diagnosticarea lui Trump cu COVID-19 (2 octombrie).
-- **Rezultat:** Biden 51,3% (circa 81,3 milioane de voturi), Trump 46,8%; 306–232. Prezența a fost cea mai mare din 1900 încoace, după calculele politologului Michael McDonald. Refuzul lui Trump de a recunoaște rezultatul a culminat cu asaltul asupra Capitoliului din 6 ianuarie 2021.
+- **Rezultat:** Biden 51,3% (circa 81,3 milioane de voturi), Trump 46,8%; 306–232. Prezența a fost cea mai mare din 1900 încoace (calculele lui Michael McDonald). Refuzul lui Trump de a recunoaște rezultatul a culminat cu asaltul asupra Capitoliului din 6 ianuarie 2021.
 - **Lecții pentru primărie:**
   - Când adversarul se autodistruge, nu-l întrerupe: o campanie-referendum, disciplinată și cu risc mic, e uneori strategia optimă.
-  - Adaptează mobilizarea la felul în care se votează. În România, la alegerile locale se votează în secție; ⚠️/⛔ transportul organizat al alegătorilor, mai ales cu „atenții”, poate fi calificat drept folos material și corupere a alegătorilor (Codul penal, art. 386) – evită-l.
+  - Adaptează mobilizarea la felul în care se votează. În România, la alegerile locale se votează în secție; ⚠️/⛔ transportul organizat al alegătorilor, mai ales cu „atenții”, poate fi calificat drept folos material și corupere a alegătorilor (Codul penal, art. 386); evită-l.
   - Infrastructura și banii nu înseamnă victorie: aroganța publică („Steaua Morții”) devine meme împotriva ta.
 
-### 2024 — Donald Trump vs. Kamala Harris (după retragerea lui Joe Biden)
+### 2024: Donald Trump vs. Kamala Harris (după retragerea lui Joe Biden)
 
 - **Context și fundamente:** inflația și costul vieții. În 2024, pentru prima dată de când există date (1905), **toate** partidele de guvernământ din țările dezvoltate care au avut alegeri au pierdut procente (analiza lui John Burn-Murdoch, Financial Times). Biden avea o aprobare scăzută și întrebări tot mai mari despre vârstă.
-- **Biden:** dezbaterea CNN din 27 iunie 2024 (Atlanta) a fost un dezastru de prestație; la **21 iulie 2024** s-a retras și a susținut-o pe Harris.
+- **Biden:** dezbaterea CNN din 27 iunie 2024 a fost un dezastru de prestație; la **21 iulie 2024** s-a retras și a susținut-o pe Harris.
 - **Harris (107 zile):** a strâns peste un miliard de dolari în mai puțin de trei luni; l-a ales pe Tim Walz; convenție reușită; a câștigat dezbaterea din 10 septembrie (ABC) în percepția presei, cu efect mic asupra sondajelor. Mesaje: „We’re not going back”, „A New Way Forward”. Greșeala-cheie: la emisiunea „The View” (8 octombrie), întrebată ce ar fi făcut diferit față de Biden, a răspuns: „Nu-mi vine nimic în minte.” Campania Trump a făcut imediat un spot din această frază și l-a difuzat în statele-cheie. În memoriile „107 Days” (2025), Harris scrie că nu și-a dat seama că „tocmai scosese cuiul unei grenade”.
 - **Trump – strategi:** Susie Wiles și Chris LaCivita (co-manageri); Alex Bruesewitz (strategia de podcasturi).
 - **Trump – mesaj:** „Make America Great Again”, „Trump will fix it”, întrebarea lui Reagan reluată („Vă este mai bine decât acum patru ani?”), imigrația și prețurile.
 - **Trump – coaliția:** alegători cu propensiune mică de a vota (low-propensity: care votează rar), înclinați spre Trump, mai ales bărbați tineri; câștiguri la hispanici și la alegătorii de culoare.
 - **Tactici cheie:**
-  - **Podcasturi și „manosferă”:** interviul de trei ore cu Joe Rogan (sfârșitul lui octombrie; circa 50–59 de milioane de vizualizări pe YouTube; publicul lui Rogan este 80% masculin, 51% între 18 și 34 de ani, conform Edison Research), Theo Von, Nelk Boys. Harris nu a mers la Rogan.
-  - **Momente-spectacol pentru media câștigată:** tura la friteuza unui McDonald’s din Pennsylvania (20 octombrie), replică la afirmația lui Harris că a lucrat la McDonald’s în studenție; apariția într-o autoutilitară de gunoi la Green Bay (30 octombrie), după ce Biden a sugerat că susținătorii lui Trump sunt „gunoi” – reacție la gluma unui comediant despre Puerto Rico la mitingul de la Madison Square Garden (27 octombrie).
+  - **Podcasturi și „manosferă”:** interviul de trei ore cu Joe Rogan (sfârșitul lui octombrie; publicul lui Rogan este 80% masculin, 51% între 18 și 34 de ani, conform Edison Research), Theo Von, Nelk Boys. Harris nu a mers la Rogan.
+  - **Momente-spectacol pentru media câștigată:** tura la friteuza unui McDonald’s din Pennsylvania (20 octombrie); apariția într-o autoutilitară de gunoi la Green Bay (30 octombrie), după ce Biden a sugerat că susținătorii lui Trump sunt „gunoi”, reacție la gluma unui comediant despre Puerto Rico la mitingul de la Madison Square Garden (27 octombrie).
   - **Tentativa de asasinat de la Butler, Pennsylvania (13 iulie 2024):** imaginea cu pumnul ridicat și „Fight, fight, fight” a devenit iconografia campaniei.
   - **Spotul „Kamala is for they/them. President Trump is for you.”**, difuzat de zeci de mii de ori în statele-cheie. Potrivit New York Times, super PAC-ul pro-Harris Future Forward a constatat în testele proprii că spotul muta cursa cu 2,7 puncte spre Trump (metodologie nepublicată); un experiment randomizat independent (Ground Media) nu a găsit niciun efect semnificativ asupra votului [contestat]. Lecția tehnică, indiferent de opinia despre conținut: structura de contrast „ea e pentru ei, eu sunt pentru tine”.
   - **Munca de teren externalizată:** după o opinie a FEC (AO 2024-01, martie 2024) care permitea coordonarea cu super PAC-urile pentru mersul din ușă în ușă (canvassing), campania Trump a lăsat mare parte din teren grupurilor aliate. America PAC (finanțat de Elon Musk) a plătit subcontractorului Blitz Canvassing peste 9 milioane de dolari până la 29 octombrie și, la un moment dat, potrivit Wall Street Journal, 30 de dolari pe ușă; date interne obținute de The Guardian arătau că circa 24% (Arizona) și 25% (Nevada) dintre vizitele raportate într-o săptămână fuseseră semnalate drept suspecte de falsificare, iar firmele au contestat.
 - **Rezultat:** Trump 49,8% (77.302.580 de voturi), Harris 48,3% (75.017.613); 312–226. Trump a câștigat toate cele șapte state-pivot: Arizona +5,53 puncte, Carolina de Nord +3,21, Nevada +3,10, Georgia +2,20, Pennsylvania +1,71, Michigan +1,42, Wisconsin +0,86. Primul republican care câștigă votul popular din 2004.
-- **Mobilizare sau convertire?** Studiul Pew pe alegători validați (iunie 2025): ca și la alegerile anterioare, prezența diferențiată a contat mai mult decât schimbarea taberei – 89% dintre votanții lui Trump din 2020 au votat din nou, față de 85% dintre ai lui Biden; Trump a câștigat și la cei care nu votaseră în 2020; schimbările de tabără au fost mici, dar nu nule (de exemplu, 8% dintre votanții lui Biden sub 50 de ani au trecut la Trump, 4% invers).
+- **Mobilizare sau convertire?** Studiul Pew pe alegători validați (iunie 2025): ca și la alegerile anterioare, prezența diferențiată a contat mai mult decât schimbarea taberei: 89% dintre votanții lui Trump din 2020 au votat din nou, față de 85% dintre ai lui Biden; Trump a câștigat și la cei care nu votaseră în 2020; schimbările de tabără au fost mici, dar nu nule (de exemplu, 8% dintre votanții lui Biden sub 50 de ani au trecut la Trump, 4% invers).
 - **Lecții pentru primărie:**
   - Costul vieții bate aproape orice campanie. La nivel local: facturi la încălzire, apă, taxe locale, prețul parcărilor, transportul.
   - Un succesor (viceprimar, colegul de partid al primarului care pleacă) trebuie să-și definească diferența față de predecesor din prima săptămână. „Ce ai face altfel?” este întrebarea-capcană: pregătește trei răspunsuri concrete.
@@ -344,26 +340,26 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 - Echipa Plouffe a înțeles că regulile democraților alocau delegații proporțional și că statele mici cu caucus (adunări de partid) cereau organizare, nu bani. A trimis oameni acolo unde campania Clinton nu era.
 - După Super Tuesday (5 februarie 2008), Obama a câștigat 11 confruntări la rând și a obținut un avans de delegați pe care nu l-a mai pierdut.
-- **Lecție:** citește regulile jocului mai bine decât adversarul. În România: termenele de depunere, numărul de semnături, regulile de alcătuire a listelor, ordinea pe buletin, regulile pentru observatori și pentru numărare; în comunele mici, fiecare secție de votare e un „caucus” care se câștigă prin organizare.
+- **Lecție:** citește regulile jocului mai bine decât adversarul. În România: termenele, semnăturile, listele, regulile pentru observatori și numărare; în comunele mici, fiecare secție de votare e un „caucus” câștigat prin organizare.
 
 ### Trump 2016: pluralitatea într-un câmp fragmentat
 
-- Au intrat în cursă 17 candidați republicani majori. Trump a câștigat cu pluralități, nu cu majorități: 35% în New Hampshire (9 februarie), circa 32,5% în Carolina de Sud (20 februarie), unde regula „câștigătorul ia tot” i-a adus toți cei 50 de delegați. Adversarii s-au atacat între ei și nu s-au retras la timp; până în martie 2016, acoperirea lui gratuită era estimată la circa 2 miliarde de dolari.
-- **Lecție (direct aplicabilă la turul unic):** într-un câmp fragmentat, un candidat cu un nucleu solid de 30% câștigă. Dacă ești favoritul, încurajează fragmentarea legal (nu finanța candidați-satelit ⛔ – ar fi fraudă la finanțare și înșelarea alegătorilor). Dacă ești contestatarul, negociază din timp retrageri și alianțe, înainte de tipărirea buletinelor.
+- Au intrat în cursă 17 candidați republicani majori. Trump a câștigat cu pluralități, nu cu majorități: 35% în New Hampshire (9 februarie), circa 32,5% în Carolina de Sud (20 februarie), unde regula „câștigătorul ia tot” i-a adus toți cei 50 de delegați. Adversarii s-au atacat între ei și nu s-au retras la timp.
+- **Lecție (direct aplicabilă la turul unic):** într-un câmp fragmentat, un candidat cu un nucleu solid de 30% câștigă. Dacă ești favoritul, încurajează fragmentarea legal (nu finanța candidați-satelit ⛔: ar fi fraudă la finanțare și înșelarea alegătorilor). Dacă ești contestatarul, negociază din timp retrageri și alianțe, înainte de tipărirea buletinelor.
 
 ### Biden 2020: Carolina de Sud și puterea validatorilor
 
-- Biden ieșise al patrulea în Iowa și al cincilea în New Hampshire. La 26 februarie 2020, congresmanul Jim Clyburn, cea mai respectată voce a comunității afro-americane din Carolina de Sud, l-a susținut emoționant; pe 29 februarie, Biden a câștigat cu aproape jumătate din voturi. În exit-poll, o mare parte dintre votanți au spus că susținerea lui Clyburn a contat [contestat ca mărime].
-- Contrastul banilor: Biden cheltuise acolo circa 1 milion de dolari pe reclame, miliardarul Tom Steyer peste 23 de milioane – și a ieșit al treilea. Buttigieg și Klobuchar s-au retras și l-au susținut pe Biden înaintea lui Super Tuesday (3 martie), pe care l-a câștigat.
+- Biden ieșise al patrulea în Iowa și al cincilea în New Hampshire. La 26 februarie 2020, congresmanul Jim Clyburn, cea mai respectată voce a comunității afro-americane din Carolina de Sud, l-a susținut emoționant; pe 29 februarie, Biden a câștigat cu aproape jumătate din voturi. În exit-poll, circa jumătate dintre votanți au spus că susținerea lui Clyburn a contat [contestat ca mărime].
+- Contrastul banilor: Biden cheltuise acolo circa 1 milion de dolari pe reclame, miliardarul Tom Steyer peste 23 de milioane (estimări din presă, după AdImpact), și a ieșit al treilea. Buttigieg și Klobuchar s-au retras și l-au susținut pe Biden înaintea lui Super Tuesday (3 martie), pe care l-a câștigat.
 - **Lecție:** un validator credibil al comunității-cheie valorează mai mult decât un buget de zece ori mai mare. Identifică din timp cei 10–20 de oameni respectați ai localității (medic, preot, director de școală, antrenor, lider de asociație de proprietari) și construiește relația cu luni înainte.
 
 ## Ce spune știința politică: ce mută o campanie și ce nu
 
 ### Fundamentele bat aproape orice
 
-- **Modelele de prognoză.** Modelul „Time for Change” al lui Alan Abramowitz (din 1988) prezice votul popular din aprobarea netă a președintelui la sfârșitul lui iunie, creșterea PIB din trimestrul al doilea și o penalizare când partidul guvernează de peste un mandat; autorul susține că a nimerit câștigătorul cu o eroare de cel mult două puncte în fiecare alegere din 1988 încoace [consens politologi].
-- **Sondajele variază, votul e previzibil.** Gelman și King (1993) arată că oscilațiile din sondaje nu înseamnă alegători capricioși: campania îi „luminează”, aducându-i spre opțiunea dictată de fundamente și identitate. Erikson și Wlezien („The Timeline of Presidential Elections”, 2012, circa 2.000 de sondaje 1952–2008): sondajele din ianuarie nu prezic aproape nimic, iar din primăvară intențiile se mișcă doar treptat.
-- **Alegătorii sunt miopi.** Achen și Bartels („Democracy for Realists”, 2016): oamenii judecă după ultimele 6–12 luni, nu după tot mandatul; ideea că pedepsesc guvernanții și pentru lucruri necontrolabile (atacurile rechinilor din New Jersey, 1916) este [contestat]. Healy și Malhotra (2009, APSR): alegătorii răsplătesc ajutoarele după dezastre, dar deloc prevenția, deși un dolar de prevenție evită circa 15 dolari de pagube.
+- **Modelele de prognoză.** Modelul „Time for Change” al lui Alan Abramowitz prezice votul popular din aprobarea netă a președintelui la sfârșitul lui iunie, creșterea PIB din trimestrul al doilea și o penalizare când partidul guvernează de peste un mandat; autorul susține că a nimerit câștigătorul cu o eroare de cel mult două puncte în fiecare alegere din 1988 încoace [consens politologi].
+- **Sondajele variază, votul e previzibil.** Gelman și King (1993) arată că oscilațiile din sondaje nu înseamnă alegători capricioși: campania îi „luminează”, aducându-i spre opțiunea dictată de fundamente și identitate. Erikson și Wlezien (2012, circa 2.000 de sondaje, 1952–2008): sondajele din ianuarie nu prezic aproape nimic, iar din primăvară intențiile se mișcă doar treptat.
+- **Alegătorii sunt miopi.** Achen și Bartels (2016): oamenii judecă după ultimele 6–12 luni, nu după tot mandatul; ideea că pedepsesc guvernanții și pentru lucruri necontrolabile (atacurile rechinilor din New Jersey, 1916) este [contestat]. Healy și Malhotra (2009, APSR): alegătorii răsplătesc ajutoarele după dezastre, dar deloc prevenția, deși un dolar de prevenție evită circa 15 dolari de pagube.
 - **Traducerea locală.** Fundamentele unei primării: ce se vede terminat în ultimele 12 luni, facturile și taxele locale, scandalurile, cât timp a condus aceeași echipă. Primarul care inaugurează în primăvara anului electoral are vântul în spate.
 
 ### Avantajul celui în funcție
@@ -374,16 +370,16 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 ### Mesajul contează: campanie „clarificatoare” sau „insurgentă”
 
-- Lynn Vavreck („The Message Matters”, 2009): candidatul favorizat de economie (al puterii dacă economia merge bine, al opoziției dacă merge prost) trebuie să facă o campanie **clarificatoare**, centrată pe economie. Celălalt are nevoie de o campanie **insurgentă**: o temă pe care adversarul e blocat într-o poziție nepopulară, iar insurgentul e de partea majorității.
+- Lynn Vavreck (2009): candidatul favorizat de economie (al puterii dacă economia merge bine, al opoziției dacă merge prost) trebuie să facă o campanie **clarificatoare**, centrată pe economie. Celălalt are nevoie de o campanie **insurgentă**: o temă pe care adversarul e blocat într-o poziție nepopulară, iar insurgentul e de partea majorității.
 - 1952–2000: 9 din 13 campanii clarificatoare au câștigat; toate cele care au pus economia în centru au câștigat, cu excepția lui Ford după Watergate; din cele cinci care nu au făcut-o, trei au pierdut. Doar patru insurgenți au câștigat: Kennedy 1960 (Noua Frontieră, competiția cu URSS), Nixon 1968 (lege și ordine), Carter 1976 (încredere după Watergate), Bush 2000 („onoare și demnitate” după scandalul Lewinsky). Un recenzent rezumă că strategia potrivită adaugă circa 6 puncte.
 - **La primărie:** primarul cu bilanț vizibil face campanie clarificatoare („uitați-vă ce s-a terminat”); contracandidatul alege o temă unde primarul nu poate da înapoi (un contract păgubos, parcările, transparența, un cartier uitat) și unde poziția lui e a majorității.
 
 ### Persuasiunea: aproape zero în alegerile generale, reală în condiții precise
 
 - **Kalla și Broockman (2018, APSR):** meta-analiza a 40 de experimente de teren, plus 9 experimente proprii, conchide că cea mai bună estimare a efectului contactului și al reclamelor asupra alegerii candidatului în alegerile generale americane este **zero** [dovedit experimental]. Două excepții: când un candidat are o poziție neobișnuit de nepopulară și campania investește mult în identificarea celor convingibili; contactul foarte timpuriu, măsurat imediat, care însă se stinge până la vot. Efectele sunt mai mari în primare și la referendumuri, unde lipsește eticheta de partid.
-- **Sides, Vavreck și Warshaw (2022, APSR),** reclamele TV 2000–2018: efectul unei difuzări este de 2–4 ori mai mare în cursele pentru guvernator, Senat și Camera Reprezentanților și de 10–19 ori mai mare în alte curse statale decât în cea prezidențială; mecanismul este persuasiunea, nu mobilizarea. Pentru primărie: **cu cât alegătorii știu mai puțin despre candidați, cu atât comunicarea contează mai mult** – iar despre un candidat nou oamenii știu foarte puțin.
+- **Sides, Vavreck și Warshaw (2022, APSR),** reclamele TV 2000–2018: efectul unei difuzări este de 2–4 ori mai mare în cursele pentru guvernator, Senat și Camera Reprezentanților și de 10–19 ori mai mare în alte curse statale decât în cea prezidențială; mecanismul este persuasiunea, nu mobilizarea. Pentru primărie: **cu cât alegătorii știu mai puțin despre candidați, cu atât comunicarea contează mai mult**, iar despre un candidat nou oamenii știu foarte puțin.
 - **Conversația profundă (deep canvassing).** Broockman și Kalla (2016, Science): conversații de circa 10 minute, din ușă în ușă, bazate pe ascultare și pe schimb de experiențe personale, au redus prejudecățile față de persoanele transgender, cu efect stabil trei luni [dovedit experimental, pe o singură temă].
-- **Intuiția nu ajunge.** Kalla, Broockman și colaboratorii (2024, PNAS): 1.524 de practicieni politici nu au prezis mai bine decât 21.247 de oameni obișnuiți care dintre 172 de mesaje convinge – ambele grupuri, abia peste ghicitul aleatoriu. Regula: **testează mesajele, nu te baza pe instinctul consultantului**.
+- **Intuiția nu ajunge.** Kalla, Broockman și colaboratorii (2024, PNAS): 1.524 de practicieni politici nu au prezis mai bine decât 21.247 de oameni obișnuiți care dintre 172 de mesaje convinge; ambele grupuri, abia peste ghicitul aleatoriu. Regula: **testează mesajele, nu te baza pe instinctul consultantului**.
 - **Efectul se stinge.** Gerber și colegii (2011, APSR), experimentul cu spoturile lui Rick Perry (Texas, 2006): efect mare în săptămâna difuzării, dispărut după una-două săptămâni.
 - **Indecișii târzii există.** Le Pennec și Pons (2023, QJE), 62 de alegeri din 10 democrații, din 1952: între 17% și 29% dintre alegători se decid în ultimele două luni; preferințele de politici rămân stabile, se mută importanța temelor și percepțiile despre candidați.
 
@@ -405,11 +401,11 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 - **Gallup (1960–2004):** doar dezbaterile din 1960 și 2000 par să fi schimbat cursa. În 2000, Gore conducea cu 8 puncte înainte de prima dezbatere, scorul a ajuns la egalitate (43–43) imediat după, iar Bush conducea cu 4 după ultima. În 2004, Bush a coborât de la +11 la +2 și a câștigat totuși; despre 1980, Gallup crede că dezbaterea „probabil nu a fost determinantă”.
 - **Cercetarea:** Erikson și Wlezien: dezbaterile produc rareori schimbări dramatice; Le Pennec și Pons (56 de dezbateri TV): niciun efect măsurabil asupra votului.
-- **Excepția 2024:** dezbaterea din 27 iunie nu a mutat mult sondajele, dar a schimbat **candidatul** – efectul a trecut prin elite, donatori și presă. O dezbatere contează mai ales prin clipurile care circulă după și prin îndoiala pe care o confirmă (vârstă, competență, temperament).
+- **Excepția 2024:** dezbaterea din 27 iunie nu a mutat mult sondajele, dar a schimbat **candidatul**: efectul a trecut prin elite, donatori și presă. O dezbatere contează mai ales prin clipurile care circulă după și prin îndoiala pe care o confirmă (vârstă, competență, temperament).
 
 ### „Surpriza din octombrie”
 
-- **Tiparul:** oprirea bombardamentelor (31 octombrie 1968), „pacea e aproape” (Kissinger, 26 octombrie 1972), ostaticii din Iran (1980), condamnarea veche a lui Bush pentru alcool la volan (2 noiembrie 2000), caseta bin Laden (29 octombrie 2004), uraganul Sandy (29 octombrie 2012), Access Hollywood (7 octombrie) și scrisoarea Comey (28 octombrie 2016), COVID-ul lui Trump (2 octombrie 2020), gluma despre Puerto Rico și „gunoiul” (27–30 octombrie 2024).
+- **Tiparul:** oprirea bombardamentelor (1968), „pacea e aproape” (Kissinger, 1972), ostaticii din Iran (1980), condamnarea veche a lui Bush pentru alcool la volan (2000), caseta bin Laden (2004), uraganul Sandy (2012), Access Hollywood și scrisoarea Comey (2016), COVID-ul lui Trump (2020), „gunoiul” (2024).
 - **Ce reiese:** surpriza contează când confirmă o temă existentă și lovește indecișii târzii; cele mai multe nu schimbă rezultatul. Local: un dosar penal, un clip viral, o avarie la apă, o înregistrare scăpată.
 - **Planul:** dosarul propriilor vulnerabilități, dezvăluite devreme (inoculare); răspunsuri scrise dinainte; 10–15% din buget și din orele de voluntariat rezervate ultimelor 10 zile; protocol pentru materiale false atribuite ție.
 
@@ -455,7 +451,7 @@ Secțiune de **cunoaștere și apărare**; niciuna dintre tehnicile ⛔ nu se fo
 - **De la primărie la președinție:** primar la Nuevo Cuscatlán (2012–2015, circa 10.000 de locuitori), apoi la San Salvador (2015–2018); exclus din FMLN în 2017; candidat pe lista GANA, pentru că partidul lui, Nuevas Ideas, nu a putut fi înregistrat la timp.
 - **Tactici:** comunicare aproape exclusiv pe rețele sociale; sloganuri anticorupție scurte, repetate („Devuelvan lo robado” – „Dați înapoi ce ați furat”); poziționare contra duopolului ARENA–FMLN.
 - **Rezultat:** 53,10% în primul tur (3 februarie 2019), fără tur doi; Carlos Calleja (ARENA) 31,72%, Hugo Martínez (FMLN) 14,41%.
-- **După alegere:** soldați în Adunarea Legislativă (februarie 2020), demiterea judecătorilor constituționali (mai 2021), un al doilea mandat în 2024 contestat de mulți juriști – concentrare a puterii, nu model ⛔.
+- **După alegere:** soldați în Adunarea Legislativă (februarie 2020), demiterea judecătorilor constituționali (mai 2021), un al doilea mandat în 2024 contestat de mulți juriști: concentrare a puterii, nu model ⛔.
 - **Lecții:** o primărie mică, cu realizări vizibile și o poveste personală clară, poate fi rampa unei cariere naționale; sloganul anticorupție funcționează când cel care îl rostește e credibil.
 
 ### Notă România: Nicușor Dan, 2025
@@ -472,7 +468,7 @@ Secțiune de **cunoaștere și apărare**; niciuna dintre tehnicile ⛔ nu se fo
 | Atacul nerăspuns devine adevăr (Dukakis 1988, Kerry 2004) | Celulă de răspuns rapid: monitorizare, verificare, aprobare, publicare în sub 3 ore | ✅ |
 | O foaie, trei rânduri (Carville 1992) | Mesajul central pe peretele sediului; orice material se verifică față de el | ✅ |
 | „Vă este mai bine decât acum patru ani?” (Reagan 1980, Trump 2024) | Contracandidatul compară cu date locale: gropi, apă, taxe, timp la ghișeu | ✅ |
-| Testul de acceptabilitate și umorul (Reagan 1980, 1984) | Calm, competență și o replică autoironică exersată: nimeni nu votează un candidat de care se teme | ✅ |
+| Testul de acceptabilitate și umorul (Reagan 1980, 1984) | Calm, competență, o replică autoironică exersată | ✅ |
 | Clarificator sau insurgent (Vavreck) | Primarul vorbește despre bilanț; contracandidatul alege o temă unde primarul e blocat și majoritatea e cu el | ✅ |
 | Fundamentele domină, alegătorii sunt miopi (Abramowitz, Achen–Bartels) | Ce se termină și se vede în ultimele 12 luni contează cel mai mult | ✅ |
 | Persuasiunea crește când lipsesc informațiile (Sides–Vavreck–Warshaw) | Investește devreme în a te face cunoscut: biografie, realizări, chip | ✅ |

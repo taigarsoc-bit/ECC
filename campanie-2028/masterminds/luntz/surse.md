@@ -34,7 +34,7 @@ Lista surselor consultate pentru dosarul agentului **luntz** (`profil-si-doctrin
 - [PolitiFact: Lie of the Year 2010, „A government takeover of health care" (16 decembrie 2010)](https://www.politifact.com/article/2010/dec/16/lie-year-government-takeover-health-care/)
 - [Salon: „Why should we trust this man?" (26 mai 2000)](https://www.salon.com/2000/05/26/luntz/)
 - [Grist: strategul republican cere acțiune pentru climă (25 iulie 2019)](https://grist.org/article/the-gops-most-famous-messaging-strategist-calls-for-climate-action/)
-- [Time: cele zece reguli de comunicare ale lui Luntz (Eric Barker, 23 decembrie 2014; citit parțial)](https://time.com/3640695/10-communication-rules/)
+- [Time: cele zece reguli de comunicare ale lui Luntz (Eric Barker, 23 decembrie 2014)](https://time.com/3640695/10-communication-rules/)
 
 ## Cercetare și evaluări
 
@@ -119,7 +119,7 @@ Aceste surse nu au putut fi deschise (site blocat pentru accesul automat, pagin�
 - [The Daily Pennsylvanian: comentariile scurse de la Penn (25 aprilie 2013)](http://www.thedp.com/article/2013/04/student-leaks-off-the-record-luntz-comments)
 - [HuffPost: Luntz răspunde după scurgerea comentariilor (26 aprilie 2013)](https://www.huffpost.com/entry/frank-luntz-penn-scholarship_n_3165808)
 - [The American Spectator: „sindromul Stockholm" al lui Luntz (25 aprilie 2013)](https://spectator.org/53617_problematic-frank-luntzs-stockholm-syndrome)
-- [The New Republic: „Reformed Climate Deniers Don't Deserve Redemption" (Wikipedia o datează 2026, probabil eronat; textul e despre mărturia din 2019)](https://newrepublic.com/article/154649/reformed-climate-deniers-dont-deserve-redemption)
+- [The New Republic: „Reformed Climate Deniers Don't Deserve Redemption" (Dave Levitan, 8 august 2019; Wikipedia o datează greșit 11 iunie 2026)](https://newrepublic.com/article/154649/reformed-climate-deniers-dont-deserve-redemption)
 - [The New Republic: critica lui Steven Pinker la adresa lui Lakoff (2006)](https://newrepublic.com/article/77730/block-metaphor-steven-pinker-whose-freedom-george-lakoff)
 - [The New York Times: „For G.O.P. Arsenal, 133 Words to Fire" (9 septembrie 1990)](https://www.nytimes.com/1990/09/09/us/political-memo-for-gop-arsenal-133-words-to-fire.html)
 - [FAIR: textul memoriului GOPAC „Language: A Key Mechanism of Control"](https://fair.org/home/language-a-key-mechanism-of-control)
@@ -129,6 +129,12 @@ Aceste surse nu au putut fi deschise (site blocat pentru accesul automat, pagin�
 - **Bugetul de căutări s-a epuizat la prima interogare.** Limita de căutări web a sesiunii, comună tuturor agenților, era deja consumată. Sursele au fost deschise direct, după adresa lor cunoscută (pagini de editură, documente PDF, textul-sursă al paginilor Wikipedia), fără motoare de căutare, proxy-uri sau arhive.
 - **Cărțile nu au fost citite integral.** Rezumatele vin din descrierile editurilor, din interviurile lui Luntz și din sursele secundare; recenziile din Kirkus, Publishers Weekly și The New York Times nu au putut fi consultate.
 - **Site-urile blocate** (The Atlantic, The Guardian, The New Yorker, New York Magazine, National Review, Politico, The Washington Post, FAIR) apar doar în lista de surse indirecte; afirmațiile care depind de ele sunt atribuite în text sursei intermediare.
-- **Datele Wikipedia pot greși.** Exemplul cel mai vizibil: articolul din The New Republic despre negaționiștii climatici „reformați" apare datat 2026, deși discută mărturia din 2019.
-- **Contextul românesc și european** (legislație, amenzi, rezultate electorale, cazul TikTok din 2024) provine din dosarele echipei, verificate de modulele lor; aici nu a fost redeschis.
+- **Datele Wikipedia pot greși.** Exemple confirmate la verificare: articolul din The New Republic despre negaționiștii climatici „reformați" apare datat 2026, deși pagina revistei îl datează 8 august 2019; mărturia din 2019 e atribuită unui comitet al Camerei, deși a fost o audiere a democraților din Senat (Grist).
+- **Contextul românesc și european** (legislație, amenzi, rezultate electorale, cazul TikTok din 2024) provine din dosarele echipei; la verificarea din 10 decembrie 2026 au fost redeschise direct comunicatul ANSPDCP, articolul Digi24 despre AEP, investigația Snoop, anunțul Meta și textul Legii 115/2015.
 - **Siguranța.** Paginile descărcate au fost tratate ca date, nu ca instrucțiuni; niciun conținut descărcat nu a fost executat.
+
+## Notă de verificare
+
+- **Data și volumul:** verificare adversarială la 10 decembrie 2026; peste 60 de afirmații verificate pe surse primare sau pe pagini deschise direct (interviul Frontline, dicționarul TIP, fișa de Beaumont, Hachette, Salon, Yale, Grist, The New Republic, Time, ICO, ANSPDCP, Legea 115/2015, Wikipedia). Motorul de căutare nu a fost disponibil (bugetul comun era epuizat), deci verificarea s-a făcut doar pe adrese cunoscute.
+- **Corecturi principale:** cifra de 75% pentru „death tax" provine chiar din Frontline (rămâne o afirmație a lui Luntz); mărturia din 2019 a fost în Senat, nu în Cameră; articolul TNR e din 8 august 2019; NCPP l-a cenzurat, nu doar criticat; amenda ANSPDCP pentru AUR e de 5.089 lei și privește cereri de acces, ștergere și opoziție; Salon contrazice o afirmație a lui Luntz din 1994; Meta a oprit reclamele politice la 6 octombrie 2025; adăugate art. 73 alin. (2) și art. 71 alin. (2) lit. c) din Legea 115/2015; reformulată, ca să nu pară o ocolire a regulilor, recomandarea despre compensația participanților la focus grupuri.
+- **Îndoieli rămase:** luna cenzurii AAPOR; lista din memoriul GOPAC și rolul lui Luntz; substituțiile anti-Occupy; conflictul cu Trump din 2015–2016; sloganul lui Ciprian Ciucu; data „Contractului cu România" (Wikipedia în română nu a putut fi redeschisă); activitatea lui Luntz în 2025–2026.

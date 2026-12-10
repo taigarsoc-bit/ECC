@@ -119,7 +119,7 @@ Campania se încheie sâmbătă la ora 7:00, așa că „cele 72 de ore” ale l
 | Oraș | circa 5.000–30.000 de alegători | strada, blocul | cartiere, profesori, medici, comercianți, pensionari | căpitani de stradă | o echipă juridică mobilă în ziua votului |
 | Municipiu | circa 20.000–250.000 de alegători | secția A, B sau C | cartiere, generații, minorități, sectoare economice | căpitani de secție și coordonatori de zonă | teste cu secții trase la sorți, centru de comandă |
 | Sector al Capitalei | sute de mii de alegători | secția și blocul | asociații de proprietari, părinți, pensionari, navetiști | rețea de căpitani de bloc | concurența cu cursa pentru Primăria Generală |
-| București, Primăria Generală | circa 1,8 milioane de înscriși [ordin de mărime, de verificat la AEP] | sectorul, apoi secția | coaliție între sectoare, teme metropolitane | coordonatori de sector, mii de voluntari | în 2025, 211.562 de voturi au fost suficiente, la o prezență de 32,7% |
+| București, Primăria Generală | circa 1,8 milioane de înscriși (1.807.213 în 2025) | sectorul, apoi secția | coaliție între sectoare, teme metropolitane | coordonatori de sector, mii de voluntari | în 2025, 211.562 de voturi au fost suficiente, la o prezență de 32,6% (36,16% pentru câștigător) |
 
 Ordinele de mărime pentru comune vin din baza de cunoștințe (07); celelalte sunt aproximative și se înlocuiesc cu datele AEP ale localității.
 
@@ -139,9 +139,9 @@ Ordinele de mărime pentru comune vin din baza de cunoștințe (07); celelalte s
 - „Testează înainte să crezi.”
 - „Vecinul bate call-centerul.”
 - „Lovește punctul forte, dar cu documente.”
-- „Trei metri și un nor de praf”: pași mici, consolidați.
+- „Trei iarde și un nor de praf” (imaginea fotbalistică folosită de John Weaver pentru stilul lui Rove, nu un citat al lui Rove): pași mici, consolidați.
 - „Ce nu se măsoară nu se face.”
-- „Cine intră în cerc scoate pe altcineva.”
+- „Cine intră în cerc scoate pe altcineva” (lecția cercului mic, formulată de Plouffe după echipa Bush).
 
 ### Ce îi cere și ce îi contestă candidatului
 

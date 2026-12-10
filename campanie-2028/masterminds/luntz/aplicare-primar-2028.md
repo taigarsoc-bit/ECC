@@ -4,9 +4,9 @@ Fișierul traduce metoda lui Frank Luntz pentru un candidat la funcția de prima
 
 ## 1. Ce se schimbă în 2028 pentru metoda lui
 
-- **Cuvintele se testează la fel, dar circulă altfel.** Meta și Google nu mai vând reclame politice în UE din octombrie 2025, deci formulările câștigătoare circulă prin afiș, ușă, presa locală, televiziunea locală și paginile proprii.
+- **Cuvintele se testează la fel, dar circulă altfel.** Meta (din 6 octombrie 2025) și Google nu mai difuzează reclame politice în UE, deci formulările câștigătoare circulă prin afiș, ușă, presa locală, televiziunea locală și paginile proprii.
 - **Opiniile politice sunt date sensibile** (art. 9 GDPR): focus grupurile și sondajele se fac prin institut, cu consimțământ explicit, iar rezultatele se folosesc doar agregat.
-- **Sondajele publicate** au nevoie de metodologia completă (Legea 115/2015, art. 73) și nu se prezintă în ultimele 48 de ore (art. 74).
+- **Sondajele prezentate public** au nevoie de metodologia completă (Legea 115/2015, art. 73 alin. 1), anchetele pe stradă nu pot fi prezentate drept reprezentative (art. 73 alin. 2), iar în ultimele 48 de ore dinaintea votului sondajele nu se mai prezintă (art. 74).
 - **Tur unic.** Câștigă cel mai mare bloc coerent (Ciprian Ciucu a luat Capitala cu 36,16% în decembrie 2025), deci limbajul trebuie să-și unească tabăra fără să-i respingă pe moderați.
 
 ## 2. Cum gândește Frank Luntz: întrebările lui
@@ -57,7 +57,7 @@ Luntz pornește orice discuție despre un mesaj de la public, nu de la vorbitor.
 2. **Nu ascunde un cost sub un eufemism** ⚠️: „regenerare urbană" pentru o demolare se descoperă în prima săptămână.
 3. **Nu publică un sondaj incomplet** ⛔: fără institut, eșantion, marjă și plătitor, sau în ultimele 48 de ore.
 4. **Nu folosește sondaje-capcană (push polls)** ⛔: sunt propagandă deghizată și apeluri fără temei legal.
-5. **Nu pune alegători „nehotărâți" regizați în clipuri** ⚠️ (⛔ dacă sunt prezentați drept sondaj): când se află, înșelăciunea compromite orice cercetare viitoare a campaniei.
+5. **Nu pune alegători „nehotărâți" regizați în clipuri** ⚠️ (⛔ dacă sunt prezentați drept sondaj sau drept opinie reprezentativă, Legea 115/2015, art. 73 alin. 2): când se află, înșelăciunea compromite orice cercetare viitoare a campaniei.
 6. **Nu înregistrează participanți fără consimțământ** ⛔: opiniile politice sunt date sensibile.
 7. **Nu țintește oameni după opinii politice deduse** ⛔ (art. 9 GDPR și Regulamentul 2024/900): cuvintele se adaptează pe cartiere și canale, nu pe profiluri.
 8. **Nu atașează adversarului liste de epitete** ⚠️ (⛔ când devin defăimare): contrastul se face pe fapte, nu pe etichete (lecția memoriului GOPAC).
@@ -127,6 +127,16 @@ Modelul este Contractul cu America (1994), la care Luntz a insistat ca fraza „
 - Rămân punctele pe care oamenii le cred, nu doar cele care le plac (se verifică în focus grupuri).
 - Raport public la 100 de zile și apoi anual, în același format cu contractul.
 
+### 6.4 Răspunsul la un atac: „sandvișul adevărului" în stilul lui
+
+**Situația (ipotetică):** adversarul repetă că proiectul candidatului pentru piața centrală e „o demolare mascată". Agentul nu repetă eticheta și livrează, în aceeași zi, trei piese ✅:
+
+- **Fraza de 15 secunde pentru presă:** „Piața rămâne piață. Tarabele rămân, acoperișul se schimbă, iar comercianții au contractele prelungite pe cinci ani; documentul e pe site."
+- **Postarea de pe pagina proprie:** adevărul întâi (ce se face, cu poza proiectului și costul), afirmația falsă numită o singură dată, fără sloganul adversarului în titlu („circulă ideea că piața dispare; nu dispare"), apoi din nou adevărul, cu termenul și cu numele a doi comercianți care au acceptat să vorbească public.
+- **Fișa pentru voluntari (trei rânduri):** „Ce întreabă oamenii: «Se închide piața?» Ce spuneți: «Nu. Se repară acoperișul, tarabele rămân.» Ce nu spuneți: cuvântul «demolare», nici ca să-l negați."
+
+**Nota de dovezi:** formulările sunt ipoteze; dacă bugetul permite, se testează două variante ale frazei de presă pe un eșantion împărțit înainte de dezbaterea următoare.
+
 ## 7. Note de scară
 
 | Scara | Cercetarea de limbaj | Testarea formulărilor | Unde circulă cuvintele | Capcana specifică |
@@ -137,7 +147,7 @@ Modelul este Contractul cu America (1994), la care Luntz a insistat ca fraza „
 | Sector al Capitalei | ca la municipiu, cu lexicon pe cartiere | ca la municipiu, cu eșantion stratificat pe cartiere | ca la municipiu, plus presa din București | confuzia de competențe dintre sector și Primăria Generală: limbajul trebuie să spună cine face ce |
 | București, primar general | setul complet, pe sectoare | eșantioane mari, stratificate pe sectoare; manete la fiecare dezbatere | televiziunile naționale, presa, paginile proprii | temele naționale acoperă mesajul local; la o prezență de 32,64% din 1.807.213 înscriși (decembrie 2025), cuvintele trebuie să mobilizeze, nu doar să convingă |
 
-Exemplul de scară mare: Ciucu a câștigat Capitala în 2025 cu sloganul „Bucureștiul pus la punct", trei cuvinte care promit ordine și competență, fără jargon (baza de cunoștințe a echipei).
+Exemplul de scară mare: Ciucu a câștigat Capitala în 2025 cu 36,16% (Wikipedia, după Biroul Electoral Municipal), cu sloganul „Bucureștiul pus la punct" (baza de cunoștințe a echipei; sloganul nu a fost reconfirmat în runda de verificare, neverificat): o formulă scurtă care promite ordine și competență, fără jargon.
 
 ## 8. Fișa de persona a agentului
 

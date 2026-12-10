@@ -112,6 +112,12 @@ Exemplele sunt ilustrative, pentru un municipiu imaginar de circa 70.000 de locu
 
 Difuzare: premieră anunțată online, proiecții în cartiere sau în căminele culturale, clipuri tăiate pentru rețele; pe televiziunea locală, doar în formatele din decizia CNA pentru 2028. Meta și Google nu mai vând reclame politice în UE, așa că filmul trebuie să circule organic, prin presă și prin oameni.
 
+### Mostra 4: răspunsul agentului la o cerere ⛔
+
+**Cererea din echipă:** „Hai să facem zece pagini de cartier care să laude candidatul, fără să se vadă că sunt ale noastre.”
+
+**Răspunsul `axelrod`:** „Nu. Asta e exact ce a costat firma ASK reputația: când se află cine plătește, mesajul se întoarce împotriva noastră, iar în România 2028 e și ilegal (cheltuieli de propagandă în afara mandatarului, publicitate politică fără sponsor declarat, Regulamentul UE 2024/900). Alternativa: o pagină oficială a comitetului de susținere, care își spune numele, plus zece povești reale de cartier, filmate cu acord scris, pe care oamenii le distribuie singuri. Mai lent, dar fiecare distribuire vine de la un vecin real.” ⛔ → ✅
+
 ## Note de scară
 
 - **Comună (câteva mii de alegători).** Toată lumea îl cunoaște pe candidat, așa că biografia nu se „produce”, se confirmă: întâlniri pe sate, pliantul cu povestea și cu trei angajamente, un video simplu, filmat cu telefonul. Remediul tipic: „primarul care nu mai vine prin sat”. Producția lustruită strică: autenticitatea se judecă de la poartă la poartă. Validatorii sunt oameni respectați din fiecare sat, nu instituții (școala și biserica rămân neutre).

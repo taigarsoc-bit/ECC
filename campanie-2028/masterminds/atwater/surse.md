@@ -19,7 +19,7 @@ Sursele folosite pentru dosarul agentului **atwater**, cu starea accesului: **[c
 
 - [Pagina documentarului *Boogie Man* pe site-ul PBS Frontline](https://www.pbs.org/wgbh/pages/frontline/atwater/) [citit].
 - [Lista de lecturi recomandate de PBS Frontline despre Atwater](https://www.pbs.org/wgbh/pages/frontline/atwater/etc/links.html) [citit]: sursa mai multor articole din capitolul 4.
-- Lee Atwater și Todd Brewster, „Lee Atwater's Last Campaign”, *Life*, februarie 1991 [necitit în original; cunoscut prin rezumatul agențiilor și citatele din Wikipedia].
+- Lee Atwater și Todd Brewster, „Lee Atwater's Last Campaign”, *Life*, vol. 14, februarie 1991, p. 58–67 [necitit în original; referința bibliografică după South Carolina Encyclopedia, conținutul după rezumatul agențiilor și Wikipedia].
 - [„Gravely Ill, Atwater Offers Apology”, *The New York Times*, 13 ianuarie 1991](https://www.nytimes.com/1991/01/13/us/gravely-ill-atwater-offers-apology.html) [blocat].
 - Scrisoarea către Tom Turnipseed, 28 iunie 1990 [citită indirect: Wikipedia și lectura lui Turnipseed în documentar].
 - Memoriile neterminate, șapte capitole, în arhiva familiei [necitit; cunoscute prin Mayer; accesul public nu a putut fi verificat].
@@ -30,7 +30,7 @@ Sursele folosite pentru dosarul agentului **atwater**, cu starea accesului: **[c
 - [Arhiva spoturilor din campania din 1988, Museum of the Moving Image](https://www.livingroomcandidate.org/commercials/1988) [citit].
 - [„Willie Horton” („Weekend Passes”), National Security PAC, autor Larry McCarthy](https://www.livingroomcandidate.org/commercials/1988/willie-horton) [citit].
 - [„Harbor”, Bush-Quayle '88, autor Dennis Frankenberry, 13 septembrie 1988](https://www.livingroomcandidate.org/commercials/1988/harbor) [citit].
-- [„Tank Ride”, Bush-Quayle '88, autor Greg Stevens, 17 octombrie 1988](https://www.livingroomcandidate.org/commercials/1988/tank-ride) [citit].
+- [„Tank Ride”, Bush-Quayle '88, creditat lui Dennis Frankenberry, produs de Greg Stevens, 17 octombrie 1988](https://www.livingroomcandidate.org/commercials/1988/tank-ride) [citit].
 - [„Furlough from the Truth”, Dukakis-Bentsen, autor Anthony Podesta, 19 octombrie 1988](https://www.livingroomcandidate.org/commercials/1988/furlough-from-the-truth) [citit].
 - [Selecția de spoturi negative alcătuită de politologul John Geer](http://www.livingroomcandidate.org/commercials/playlists/expert/john-geer) [necitit].
 
@@ -76,7 +76,7 @@ Sursele folosite pentru dosarul agentului **atwater**, cu starea accesului: **[c
 
 Niciuna nu a putut fi citită în această sesiune [necitit]; descrierile din dosar vin din documentar, din articolele citite și din Wikipedia.
 
-- **Biografie:** John Brady, *Bad Boy: The Life and Politics of Lee Atwater* (Addison-Wesley, 1996/1997).
+- **Biografie:** John Brady, *Bad Boy: The Life and Politics of Lee Atwater* (Reading, Massachusetts: Addison-Wesley, 1997; tipărită la sfârșitul lui 1996).
 - **Memorii ale colegilor:** Ed Rollins, *Bare Knuckles and Back Rooms* (1996); Mary Matalin și James Carville, *All's Fair: Love, War, and Running for President* (1994); Karl Rove, *Courage and Consequence* (Threshold Editions, 2010).
 - **Investigații:** Joe Conason și Gene Lyons, *The Hunting of the President* (St. Martin's Press, 2000); Craig Unger, *Boss Rove* (2012).
 - **Jurnalism despre 1988:** Jack Germond și Jules Witcover, *Whose Broad Stripes and Bright Stars?* (1989); Sidney Blumenthal, *Pledging Allegiance: The Last Campaign of the Cold War* (1990); David R. Runkel (ed.), *Campaign for President: The Managers Look at '88* (Auburn House, 1989).
@@ -102,6 +102,8 @@ Niciuna nu a putut fi citită în această sesiune [necitit]; descrierile din do
 - [Regulamentul (UE) 2022/2065 privind serviciile digitale (DSA)](https://eur-lex.europa.eu/eli/reg/2022/2065/oj) [necitit în această sesiune].
 - [Codul penal, pe portalul lege5.ro](https://lege5.ro/Gratuit/gezdmnrzgi/codul-penal-din-2009) [necitit în această sesiune; folosit de echipă].
 - Legea 544/2001, Legea 334/2006, Legea 506/2004, OG 137/2000, Codul civil (art. 71–74) [necitite în această sesiune; menționate după materialele echipei].
+- [Meta, anunțul despre încetarea reclamelor politice, electorale și pe teme sociale în UE (actualizat la 6 octombrie 2025)](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/) [citit la 10 decembrie 2026].
+- [Wikipedia, alegerile pentru Primăria Capitalei din 7 decembrie 2025](https://en.wikipedia.org/wiki/2025_Bucharest_mayoral_election) [citit la 10 decembrie 2026: Ciucu 36,16%, prezență 32,64%].
 
 ## 9. Materiale interne ale echipei
 
@@ -115,5 +117,11 @@ Niciuna nu a putut fi citită în această sesiune [necitit]; descrierile din do
 
 - **Căutarea web.** Bugetul comun de căutări al echipei s-a epuizat înainte de acest dosar. Sursele au fost deschise direct, la adrese cunoscute; nu s-au folosit servicii de arhivă sau intermediari.
 - **Acces blocat.** *The New York Times*, *The Washington Post* și *The Atlantic* nu au putut fi deschise; biografia lui John Brady și cărțile din capitolul 6 nu au fost citite.
-- **Afirmații rămase neverificate.** Formularea memoriului despre Sud din 1983; ce a spus Atwater la conferința de la Harvard din decembrie 1988; sondajele-capcană și scrisorile din 1980; operațiunile contra lui Ferraro din 1984 (doar Rollins); data exactă a lansării „Revolving Door” (3 octombrie după Museum of the Moving Image, 5 octombrie după Darrell West); critica cifrei „268 escaped”; accesul public la memoriile neterminate.
+- **Afirmații rămase neverificate.** Formularea memoriului despre Sud din 1983; ce a spus Atwater la conferința de la Harvard din decembrie 1988; sondajele-capcană și scrisorile din 1980; operațiunile contra lui Ferraro din 1984 (doar Rollins); data exactă a lansării „Revolving Door” (3 octombrie după Museum of the Moving Image, 5 octombrie după Wikipedia; Darrell West dă doar reacția CBS din 7 octombrie); critica cifrei „268 escaped”; accesul public la memoriile neterminate.
 - **Martori cu interese.** Multe afirmații grele vin de la Ed Rollins și Roger Stone, aflați la un moment dat în conflict cu Atwater; Stone a fost condamnat în 2019 pentru minciună și obstrucție. Ele sunt marcate [acuzație] sau [atribuit].
+
+## Notă de verificare
+
+- Data: 10 decembrie 2026. Au fost verificate 42 de afirmații în surse deschise direct (transcrierea *Boogie Man*, Wikipedia, South Carolina Encyclopedia, Museum of the Moving Image, paginile lui Darrell West, *Seattle Times*, *The Nation*, textul Legii 115/2015, Meta); căutarea web nu a fost disponibilă, iar *The New Yorker* și *Chicago Tribune* au refuzat accesul.
+- Corecturi principale: Stone vorbește de „a couple million dollars”, nu de „câteva milioane”; boala lui Turnipseed era din anii de facultate după Atwater (nu „adolescență”), iar remarca „jumper cables” a fost făcută reporterilor, nu la o conferință de presă documentată; „Tank Ride” este creditat lui Frankenberry și produs de Greg Stevens; citatele lui Stone „un geniu și un șarlatan” și „nu credea în nimic” au fost marcate neverificate; cifra de 5 evadări în 1987 a fost marcată neverificată; prezența la alegerile din București din 2025 a fost precizată (32,64%); referința completă a articolului din *Life* (p. 58–67) și a biografiei Brady (1997) a fost completată.
+- Îndoieli rămase: data primei difuzări a „Revolving Door” (3 sau 5 octombrie 1988); conținutul integral al articolului din *Life* și al biografiei Brady; memoriul din 1983; statutul proiectelor pentru alegerea primarilor în două tururi și eventualele modificări ale Legii 115/2015 pentru 2028.

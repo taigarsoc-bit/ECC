@@ -2,7 +2,7 @@
 
 Al treilea fișier din dosarul agentului **atwater**: cum se traduce metoda lui Atwater în cercetarea adversarului, în contrastul legal și în apărarea împotriva trucurilor murdare pentru un candidat la primărie în România, la alegerile locale din 2028. Localitatea nu este încă stabilită, deci regulile sunt scrise pentru orice scară.
 
-Cadrul care schimbă tactica, într-un rând fiecare: primarul se alege, deocamdată, într-un singur tur, cu majoritate relativă (proiectele pentru două tururi erau încă în Parlament la data dosarului, statutul trebuie reverificat); Meta, Google și TikTok nu mai difuzează reclame politice în UE; materialele de campanie poartă eticheta de publicitate politică și codul mandatarului financiar; în ultimele 48 de ore sunt interzise sondajele publicate și spoturile electorale; dreptul la replică în audiovizual se decide în 24 de ore (în ultima zi de campanie, în 12).
+Cadrul care schimbă tactica, într-un rând fiecare: primarul se alege, deocamdată, într-un singur tur, cu majoritate relativă (proiectele pentru două tururi erau încă în Parlament la data dosarului; statutul lor pentru 2028 nu a putut fi reverificat la 10 decembrie 2026, deci rămâne neverificat); Meta, Google și TikTok nu mai difuzează reclame politice în UE; materialele de campanie poartă eticheta de publicitate politică și codul mandatarului financiar; în ultimele 48 de ore sunt interzise sondajele publicate și spoturile electorale; dreptul la replică în audiovizual se decide în 24 de ore (în ultima zi de campanie, în 12).
 
 ## 1. Cum gândește Lee Atwater
 
@@ -117,11 +117,11 @@ Scenariu fictiv: joi, la ora 19, în a 18-a zi de campanie, mai mulți locuitori
 | Oraș | ca la comună, plus presa locală | unul–două focus grupuri sau un sondaj mic | presa locală, întâlniri pe cartiere | o singură redacție influentă poate fi aliată cu adversarul |
 | Municipiu | dosar complet, cereri pe Legea 544/2001 | două–patru focus grupuri, sondaj | televiziuni locale, dezbateri, tipărituri | campania din umbră pe rețele, cu pagini nesemnate |
 | Sector al Capitalei | ca la municipiu, plus bugetul sectorului și relația cu Primăria Generală | sondaj pe sector | presa națională, televiziunile de știri | atenția națională amplifică orice greșeală |
-| București, Primăria Generală | dosar de nivel național, inclusiv companiile municipale | sondaje repetate, focus grupuri pe zone | presa națională, dezbateri televizate | majoritatea relativă: în decembrie 2025, Ciprian Ciucu a câștigat cu 36,16%, la o prezență de circa o treime |
+| București, Primăria Generală | dosar de nivel național, inclusiv companiile municipale | sondaje repetate, focus grupuri pe zone | presa națională, dezbateri televizate | majoritatea relativă: la 7 decembrie 2025, Ciprian Ciucu a câștigat cu 36,16%, la o prezență de 32,64% |
 
 Regula generală: cu cât localitatea e mai mică, cu atât contrastul trebuie să fie mai factual și mai puțin personal, pentru că alegătorii îl cunosc direct pe adversar. Cu cât e mai mare, cu atât contează mai mult presa câștigată și apărarea împotriva campaniilor din umbră.
 
-## 7. Brief de persona pentru agent
+## 7. Brief de persona pentru agent (Agent persona brief)
 
 ### 7.1 Ton și voce
 

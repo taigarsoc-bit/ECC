@@ -4,7 +4,7 @@ Dosar de studiu pentru agentul `carville`, șeful camerei de război a echipei: 
 
 Legenda etichetelor folosite în toate fișierele dosarului: ✅ legal și etic · ⚠️ legal, dar riscant sau zonă gri (cu explicație) · ⛔ ilegal în România sau în UE (doar ca știință și apărare).
 
-Notă de metodă. În această rundă, bugetul comun de căutări web era epuizat. Verificarea s-a făcut prin citirea directă a surselor: articolele Wikipedia și sursele lor, istoria orală a lui Harris Wofford de la Miller Center, fișele Bibliotecii Congresului SUA (cuprinsuri, descrieri și fragmente furnizate de editori), Open Library, un fragment din *Newsweek* (1994) și pagina podcastului lui Carville. Ce nu a putut fi verificat este marcat „neverificat”. Citatele sunt în engleză, urmate de traducere, de cel mult două fraze, cu sursa indicată. Lista completă a surselor se află în `surse.md`.
+Notă de metodă. Dosarul a fost construit fără căutări web și apoi verificat la 10 decembrie 2026 prin citirea directă a surselor (fără motoare de căutare): articolele Wikipedia și sursele lor, istoria orală a lui Harris Wofford de la Miller Center, fișele Bibliotecii Congresului SUA (cuprinsuri, descrieri și fragmente furnizate de editori), Open Library, un fragment din *Newsweek* (1994) și pagina podcastului lui Carville. S-au adăugat la verificare paginile Wikipedia ale alegerilor și FactCheck.org, transcrierea dezbaterii din 11 octombrie 1992 (Commission on Presidential Debates) și decizia Circuitului 9 în cazul Flowers. Ce nu a putut fi verificat este marcat „neverificat”. Citatele sunt în engleză, urmate de traducere, de cel mult două fraze, cu sursa indicată. Lista completă a surselor se află în `surse.md`.
 
 ## Fișa pe scurt
 
@@ -36,11 +36,11 @@ Mama lui, Angele „Miz Nippy” Normand, vindea enciclopedii din ușă în uș�
 
 **Casey, 1986 — prima mare victorie.** Harris Wofford, membru al comitetului care l-a ales, povestește cum a devenit Carville managerul lui Bob Casey Sr., care pierduse de trei ori cursa pentru postul de guvernator al Pennsylvaniei. Republicanul William Scranton III promisese să renunțe la reclamele negative, apoi a trimis un pliant de atac la 600.000 de alegători. Carville a descărcat 600.000 de plicuri goale lângă sediul lui Scranton și i-a întrebat pe jurnaliști cum poți trimite atâtea plicuri fără să știi. Cu cinci zile înainte de vot, cu cursa la egalitate, a lansat în zonele rurale conservatoare reclama „The Guru”, care îl arăta pe Scranton ca pe un hipiot care medita și fuma marijuana în anii '60, pe muzică de sitar. Casey a câștigat cu 50,7% contra 48,4%. Din acea campanie vine și descrierea Pennsylvaniei ca două orașe democrate, Philadelphia și Pittsburgh, cu o „Alabama” conservatoare între ele; formularea circulă în mai multe variante.
 
-**Wilkinson, Lautenberg, Miller, Mattox (1987–1990).** În Kentucky, omul de afaceri Wallace Wilkinson a fost prezentat drept outsider, cu o promisiune simplă: o loterie de stat în locul taxelor noi. A câștigat cu 64,5%. În campanie, Carville a sugerat la o televiziune locală că „ar putea fi probleme” cu copiii adversarului, John Harper, iar Wilkinson s-a delimitat public de acest ton. În New Jersey (1988), Carville și Begala l-au apărat pe senatorul Frank Lautenberg în fața generalului Pete Dawkins, consiliat de Roger Stone. Tema lor a fost „veneticul” mutat în stat special pentru alegeri, într-o cursă a noroiului; Lautenberg a câștigat cu 8,4 puncte. În Georgia (1990), Zell Miller a câștigat cu teme dure despre criminalitate și cu loteria pentru educație (52,9% contra 44,5%). În Texas, Jim Mattox, consiliat tot pe tema loteriei, a difuzat o reclamă care o acuza pe Ann Richards de consum de droguri și a pierdut nominalizarea.
+**Wilkinson, Lautenberg, Miller, Mattox (1987–1990).** În Kentucky, omul de afaceri Wallace Wilkinson a fost prezentat drept outsider, cu o promisiune simplă: o loterie de stat în locul taxelor noi. A câștigat cu 64,5%. În campanie, Carville a sugerat la televiziunea WLEX-TV că „there might be problems with some of Harper's children” (ar putea fi probleme cu unii dintre copiii lui Harper), iar Wilkinson s-a delimitat public de acest ton. Harper a dezvăluit apoi că fiul său fusese ucis de poliție în 1978, în timpul unui jaf la o farmacie: insinuarea a lovit o tragedie de familie. În New Jersey (1988), Carville, ca manager de campanie, l-a apărat pe senatorul Frank Lautenberg în fața generalului Pete Dawkins, consiliat de Roger Stone. Tema lor a fost „veneticul” mutat în stat special pentru alegeri, într-o cursă a noroiului; Lautenberg a câștigat cu 53,6% contra 45,2% (8,4 puncte). În Georgia (1990), Zell Miller a câștigat cu teme dure despre criminalitate și cu loteria pentru educație (52,9% contra 44,5%). În Texas, Jim Mattox, consiliat tot pe tema loteriei, a difuzat o reclamă care o acuza pe Ann Richards de consum de droguri și a pierdut nominalizarea.
 
 **Wofford, 1991 — „miracolul din Pennsylvania”.** După moartea senatorului John Heinz, guvernatorul Casey l-a numit în locul vacant pe Harris Wofford, fost consilier al lui John F. Kennedy. Adversarul, procurorul general al SUA Dick Thornburgh, fusese guvernator și pornea cu un avans de peste 40 de puncte în sondajele interne ale lui Wofford (44 de puncte, după alte surse; Wofford își amintește de 47 de puncte în primul sondaj). Trei mișcări au decis cursa:
 
-- **Sănătatea ca drept.** Replica devenită celebră spunea că, dacă un acuzat are dreptul la un avocat, oamenii care muncesc trebuie să aibă dreptul la un doctor. Wofford spune că ideea a venit de la medicul oftalmolog Robert Reinecke din Philadelphia. Carville a respins-o la început ca fiind „academic and theoretical” (academică și teoretică), apoi a testat-o și a pus-o în reclame.
+- **Sănătatea ca drept.** Replica devenită celebră spunea că, dacă un acuzat are dreptul la un avocat, oamenii care muncesc trebuie să aibă dreptul la un doctor. Wofford spune că ideea a venit de la oftalmologul Robert Reinecke din Philadelphia. Când Wofford i-a propus să folosească în reclame cadrul constituțional (dreptul la avocat garantat de Constituție), Carville i-a răspuns: „Senator, you're so academic and theoretical” (Domnule senator, sunteți atât de academic și teoretic). Wofford a testat fraza în fața publicului (afaceri, sindicate, biserici de culoare), unde a prins cel mai bine dintre tot ce spunea, iar Carville a pus-o apoi în reclame.
 - **Cuvintele adversarului, întoarse.** Thornburgh a declarat: „I have walked the corridors of power in Washington” (am umblat pe coridoarele puterii de la Washington). Carville l-a sunat imediat pe Wofford: „We've got him, we've got him” (L-am prins, l-am prins). Replica propusă de el: Thornburgh vrea să se întoarcă pe coridoarele puterii pe care le cunoaște atât de bine, iar Wofford vrea să meargă acolo să le măture.
 - **Ținta potrivită.** Bush era foarte popular după Războiul din Golf, iar regula lui Carville, citată de Wofford, era „never criticize President Bush because he's too popular” (nu-l critica niciodată pe Bush, e prea popular). Atacul a vizat Washingtonul și pe Thornburgh, inclusiv zborurile lui cu avioane guvernamentale.
 
@@ -58,11 +58,11 @@ Panoul era un memento intern, nu un slogan, dar al doilea rând a devenit slogan
 
 Crizele din primare au fost gestionate în ritm de luptă:
 
-- **Gennifer Flowers (ianuarie 1992):** acuzația unei relații extraconjugale de 12 ani, apărută într-un tabloid. Soții Clinton au răspuns într-un interviu la *60 Minutes*, difuzat după Super Bowl, pe 26 ianuarie. Carville a atacat sursa: a spus că Flowers primise 175.000 de dolari de la tabloide și a numit totul „cash for trash” (bani pentru gunoi); Stephanopoulos a sugerat că înregistrările ei erau trucate. În 1998, sub jurământ, Clinton a recunoscut o relație cu Flowers; procesul intentat de ea pentru defăimare a fost respins definitiv în 2006.
+- **Gennifer Flowers (ianuarie 1992):** acuzația unei relații extraconjugale de 12 ani, apărută într-un tabloid. Soții Clinton au răspuns într-un interviu la *60 Minutes*, difuzat după Super Bowl, pe 26 ianuarie. Carville a atacat sursa: a spus că Flowers primise 175.000 de dolari de la tabloide și a numit totul „cash for trash” (bani pentru gunoi); Stephanopoulos a sugerat că înregistrările ei erau trucate. În 1998, sub jurământ, Clinton a recunoscut o relație cu Flowers; procesul intentat de ea pentru defăimare (Flowers contra Carville și Stephanopoulos) a fost respins de instanța federală în 2004, iar Circuitul 9 a confirmat în 2006.
 - **Recrutarea (februarie 1992):** acuzația că Clinton a evitat serviciul militar în Vietnam (scrisoarea din 1969 către colonelul Eugene Holmes).
-- **New Hampshire:** locul doi, cu circa 25%, după Paul Tsongas, cu circa 33% (cifre neverificate în această rundă). În aceeași seară, Clinton s-a autoproclamat „Comeback Kid” (copilul care revine).
+- **New Hampshire (18 februarie 1992):** locul doi, cu 24,8%, după Paul Tsongas, cu 33,2%. În aceeași seară, Clinton s-a autoproclamat „Comeback Kid” (copilul care revine).
 
-Vara, Perot conducea sau era la egalitate în sondaje, iar revoltele din Los Angeles acaparau știrile. În iunie, Clinton a criticat-o pe rapperița Sister Souljah chiar la conferința Rainbow Coalition a lui Jesse Jackson: este „momentul Sister Souljah”, o delimitare publică de o voce extremă din propria tabără, ca semnal pentru moderați. Pe 16 iulie, Perot s-a retras temporar. Pe 3 noiembrie, Clinton a câștigat cu 43,0%, față de 37,4% pentru Bush și 18,9% pentru Perot (370 de electori).
+Vara, Perot conducea sau era la egalitate în sondaje, iar revoltele din Los Angeles acaparau știrile. În iunie, Clinton a criticat-o pe rapperița Sister Souljah chiar la conferința Rainbow Coalition a lui Jesse Jackson: este „momentul Sister Souljah”, o delimitare publică de o voce extremă din propria tabără, ca semnal pentru moderați. Pe 16 iulie, Perot s-a retras temporar. Pe 3 noiembrie, Clinton a câștigat cu 43,0%, față de 37,5% pentru Bush și 18,9% pentru Perot (370 de electori).
 
 Ironia poveștii: șefa operațiunilor politice din tabăra Bush era Mary Matalin, iubita lui Carville. S-au căsătorit în 1993, iar cartea lor despre campanie, *All's Fair* (1994), a devenit bestseller. Documentarul *The War Room* (1993), regizat de D. A. Pennebaker și Chris Hegedus, a fost nominalizat la Oscar, iar Asociația Americană a Consultanților Politici (AAPC) l-a premiat pe Carville ca manager de campanie al anului.
 
@@ -72,15 +72,15 @@ Carville nu a intrat în guvern. A rămas consilier extern al lui Clinton și al
 
 Tot în 1993 a avut singura lui campanie documentată pentru un post de primar: Richard Katz, la Los Angeles. Katz a mizat pe lupta cu criminalitatea, a cheltuit circa un milion de dolari pe reclame TV și a ieșit al patrulea, cu 9,73%. Concluzia: rețeta nu funcționează fără un candidat cu bază locală și fără o temă care să-l diferențieze clar.
 
-După 1994, Carville a devenit vocea combativă a lui Clinton în presă. Cu Stephanopoulos, a încercat să discrediteze acuzațiile Paulei Jones (1994), sugerând că aceasta urmărea bani. În 1996 a lansat replica despre „bancnota de o sută de dolari târâtă printr-un parc de rulote”, prezentată mai târziu drept glumă. În 1998 a condus ofensiva publică împotriva procurorului independent Kenneth Starr. Cartea lui din 1996, *We're Right, They're Wrong*, a fost bestseller, iar Clinton, potrivit editorului, a creditat-o pentru realegerea sa.
+După 1994, Carville a devenit vocea combativă a lui Clinton în presă. Cu Stephanopoulos, a încercat să discrediteze acuzațiile Paulei Jones (1994), sugerând că aceasta urmărea bani. Tot despre Jones a lansat replica „Drag a hundred dollars through a trailer park and there's no telling what you'll find” (târăște o sută de dolari printr-un parc de rulote și nu se știe ce găsești), prezentată mai târziu drept glumă. În 1998 a condus ofensiva publică împotriva procurorului independent Kenneth Starr. Cartea lui din 1996, *We're Right, They're Wrong*, a fost bestseller, iar Clinton, potrivit editorului, a creditat-o pentru realegerea sa.
 
 ### Consultantul global (1993–2015)
 
 De la mijlocul anilor '90, Carville a lucrat în străinătate, unde câștiga mai mult și își risca mai puțin reputația: „So why go to New Jersey and lose for 100 grand when you can go to Peru and lose for a million?” (De ce să pierzi în New Jersey pentru 100.000 de dolari, când poți pierde în Peru pentru un milion? — Politico, 2009). Despre aceste contracte vorbea puțin; în 1999, onorariul lui depășea 30.000 de dolari pe lună. Țările sunt enumerate în tabelul campaniilor; două cazuri contează în mod special.
 
-**Israel, 1999.** La sugestia administrației Clinton, Carville, Stan Greenberg și Bob Shrum l-au consiliat pe liderul laburist Ehud Barak împotriva lui Benjamin Netanyahu. Au importat tehnicile americane: fraze scurte gândite pentru știri (sound bites), repetiție, teme-pană (wedge issues: subiecte care despart tabăra adversă) și reclame TV de atac. Directorul de comunicare al lui Netanyahu a numit procesul „americanizarea” alegerilor. Barak a câștigat la o diferență de două cifre (aproximativ 56% contra 44%).
+**Israel, 1999.** La sugestia administrației Clinton, Carville, Stan Greenberg și Bob Shrum l-au consiliat pe liderul laburist Ehud Barak împotriva lui Benjamin Netanyahu. Au importat tehnicile americane: fraze scurte gândite pentru știri (sound bites), repetiție, teme-pană (wedge issues: subiecte care despart tabăra adversă) și reclame TV de atac. Directorul de comunicare al lui Netanyahu, David Bar-Illan, a numit procesul „americanizarea” alegerilor. Barak a câștigat la o diferență de două cifre (aproximativ 56% contra 44%).
 
-**Bolivia, 2002.** Prin firma GCS, Carville a lucrat pentru fostul președinte Gonzalo Sánchez de Lozada („Goni”), nepopular din cauza privatizărilor. Sub sloganul „Bolivia sí puede” (Bolivia poate), campania a construit ideea că țara e în criză și are nevoie de un om cu experiență, idee care a dat titlul documentarului *Our Brand Is Crisis* (brandul nostru este criza). O reclamă negativă îl făcea responsabil pe primarul din Cochabamba, Manfred Reyes Villa, pentru diareea copiilor din oraș. Goni a ieșit primul cu 22,46%, înaintea lui Evo Morales (20,94%), și a fost ales de Congres. În octombrie 2003, după „războiul gazelor” și zeci de morți în reprimarea protestelor (cifrele variază), a demisionat și a plecat în SUA. În 2018, un juriu american l-a găsit răspunzător civil pentru execuții extrajudiciare; verdictul a fost anulat, apoi reconfirmat în 2021. Lecția: o campanie câștigată prin tehnică nu creează legitimitate pentru guvernare.
+**Bolivia, 2002.** Prin firma GCS, Carville a lucrat pentru fostul președinte Gonzalo Sánchez de Lozada („Goni”), nepopular din cauza privatizărilor. Sub sloganul „Bolivia sí puede” (Bolivia poate), campania a construit ideea că țara e în criză și are nevoie de un om cu experiență, idee care a dat titlul documentarului *Our Brand Is Crisis* (brandul nostru este criza). O reclamă negativă îl făcea responsabil pe primarul din Cochabamba, Manfred Reyes Villa, pentru diareea copiilor din oraș (Wikipedia, după teza de doctorat a lui Miguel Centellas, 2007). Goni a ieșit primul cu 22,46%, înaintea lui Evo Morales (20,94%), și a fost ales de Congres. Pe 17 octombrie 2003, după „războiul gazelor” și 65 de civili uciși în reprimarea protestelor (cifra oficială), a demisionat și a plecat în SUA. În aprilie 2018, un juriu din Florida l-a găsit răspunzător civil pentru execuții extrajudiciare (10 milioane de dolari despăgubiri); judecătorul a anulat verdictul în mai 2018, Circuitul 11 a desființat anularea în 2020, iar verdictul a fost reconfirmat în aprilie 2021. Lecția: o campanie câștigată prin tehnică nu creează legitimitate pentru guvernare.
 
 ### Comentatorul și profesorul (2002–2019)
 
@@ -93,9 +93,9 @@ De la mijlocul anilor '90, Carville a lucrat în străinătate, unde câștiga m
 
 - **2019:** lansează podcastul *Politics War Room* cu jurnalistul Al Hunt.
 - **2020:** îl susține pe Michael Bennet (0,3% în New Hampshire); îl numește „comunist” pe Bernie Sanders; prezice că rezultatul alegerilor se va ști până la ora 22, prognoză inclusă de Politico printre cele mai greșite ale anului.
-- **2022:** conduce super PAC-ul (comitet care poate cheltui sume nelimitate, separat de campanie) Penn Progress, pentru Conor Lamb. O reclamă îl numea pe rivalul John Fetterman „self-described democratic socialist” (socialist democrat declarat); FactCheck.org a arătat că afirmația era falsă, iar un post TV din Philadelphia a oprit difuzarea. Lamb a pierdut.
+- **2022:** promovează și, potrivit Wikipedia și *The Philadelphia Inquirer*, conduce super PAC-ul (comitet care poate cheltui sume nelimitate, separat de campanie) Penn Progress, pentru Conor Lamb. O reclamă îl numea pe rivalul John Fetterman „self-described democratic socialist” (socialist democrat declarat); FactCheck.org a arătat că afirmația era falsă, iar postul WPVI (ABC) din Philadelphia a oprit difuzarea. Lamb a pierdut.
 - **2024:** declarația despre „preachy females” (femei moralizatoare), criticată pe larg; după dezbaterea din 27 iunie îi cere lui Biden să se retragă: „The country wants something new. Let them have it.” (Țara vrea ceva nou. Lăsați-o să-l aibă.) Documentarul *Carville: Winning Is Everything, Stupid!* are premiera la Telluride.
-- **2025–2026:** neverificat live în această rundă: un eseu din *The New York Times* (februarie 2025) prin care le-ar fi recomandat democraților să „facă pe mortul” și să lase guvernarea Trump să se erodeze singură. Verificat: în toamna lui 2026, podcastul apare săptămânal, des cu strategul Mark McKinnon ca invitat (de exemplu „We Like Winning”, 5 noiembrie, și „Trump's Long Winter”, decembrie).
+- **2025–2026:** neverificat live în această rundă: un eseu din *The New York Times* (februarie 2025) prin care le-ar fi recomandat democraților să „facă pe mortul” și să lase guvernarea Trump să se erodeze singură. Verificat pe Apple Podcasts la 10 decembrie 2026: podcastul are 401 episoade și apare săptămânal; din octombrie 2026, strategul Mark McKinnon apare în toate episoadele recente (de exemplu „We Like Winning”, 5 noiembrie, și „Trump's Long Winter”, 10 decembrie).
 
 ## Toate campaniile cunoscute
 
@@ -108,13 +108,13 @@ Tabelul cuprinde campaniile documentate în sursele consultate. Lista din străi
 | 1985 | Cathy Long, Camera Reprezentanților (Louisiana, alegeri parțiale) | consultant | câștigat | rezultat local, puțin documentat |
 | 1986 | Bob Casey Sr., guvernator (Pennsylvania) | manager | câștigat, 50,7% | cele 600.000 de plicuri goale; reclama „The Guru” |
 | 1987 | Wallace Wilkinson, guvernator (Kentucky) | manager | câștigat, 64,5% | outsider, loterie, fără taxe noi; insinuare despre copiii adversarului |
-| 1988 | Frank Lautenberg, Senat (New Jersey) | consultant, cu Begala | câștigat, +8,4 puncte | tema „veneticului” contra lui Dawkins |
+| 1988 | Frank Lautenberg, Senat (New Jersey) | manager de campanie | câștigat, 53,6%, +8,4 puncte | tema „veneticului” contra lui Dawkins |
 | 1990 | Zell Miller, guvernator (Georgia) | consultant | câștigat, 52,9% | loteria pentru educație; tonul dur pe criminalitate |
 | 1990 | Jim Mattox, primare pentru guvernator (Texas) | consultant | pierdut | reclamă cu acuzații de droguri contra Ann Richards |
 | 1991 | Harris Wofford, Senat (Pennsylvania) | strateg, cu Begala | câștigat, 55,0% | sănătatea ca drept; „coridoarele puterii” |
 | 1992 | Bill Clinton, președinte (SUA) | strateg-șef | câștigat, 43,0% și 370 de electori | camera de război; trei rânduri; răspuns rapid |
 | 1993 | Richard Katz, primar (Los Angeles) | consultant | pierdut, locul 4, 9,73% | tema criminalității nu a fost suficientă |
-| 1993 | Konstantinos Mitsotakis, premier (Grecia) | consilier | pierdut | acuzații de ingerință americană |
+| 1993 | Konstantinos Mitsotakis, premier (Grecia) | consilier, cu Matalin și Begala | pierdut | acuzații de ingerință americană |
 | 1994 | Fernando Henrique Cardoso, președinte (Brazilia) | consilier | câștigat | rol puțin documentat |
 | 1994 | Harris Wofford, Senat (Pennsylvania) | consultant | pierdut în fața lui Rick Santorum | supraîncredere după gafa adversarului |
 | 1997 | Carlos Roberto Flores, președinte (Honduras) | consultant | câștigat | „Noua Agendă”; Dick Morris în tabăra adversă |
@@ -128,10 +128,10 @@ Tabelul cuprinde campaniile documentate în sursele consultate. Lista din străi
 | 2007 și 2011 | Daniel Scioli, guvernator (provincia Buenos Aires) | consilier | câștigat de două ori | rol puțin documentat |
 | 2008 | Hillary Clinton, primare (SUA) | susținător și consilier | pierdut nominalizarea | atacul „Iuda” pentru descurajarea dezertărilor |
 | 2009 | Ashraf Ghani, președinte (Afganistan) | voluntar | pierdut, 2,94% | obiectivul era forțarea unui al doilea tur |
-| 2010 | Juan Manuel Santos, președinte (Columbia) | consultant | câștigat | analiza sondajelor; pliante nocturne (atribuire nesigură) |
+| 2010 | Juan Manuel Santos, președinte (Columbia) | consultant | câștigat | analiza sondajelor; pliante nocturne sub uși (Wikipedia, după *Colombia Reports*, arhivat) |
 | 2015 | Daniel Scioli, președinte (Argentina) | consilier | pierdut | rol puțin documentat |
 | 2020 | Michael Bennet, primare (SUA) | susținător public | 0,3% în New Hampshire | o susținere nu creează un candidat |
-| 2022 | Conor Lamb, primare pentru Senat (Pennsylvania) | conducea super PAC-ul Penn Progress | pierdut | etichetare falsă a adversarului |
+| 2022 | Conor Lamb, primare pentru Senat (Pennsylvania) | super PAC-ul Penn Progress, promovat și condus de el | pierdut | etichetare falsă a adversarului |
 
 ## Partenerii din camera de război
 
@@ -145,7 +145,7 @@ Născut în 1961, a lucrat în campania Dukakis (1988) și pentru liderul democr
 
 ### Stan Greenberg și ceilalți
 
-Stan Greenberg, autorul sondajelor din 1992, devenise cunoscut prin studiul din 1985 despre „democrații lui Reagan” din comitatul Macomb, Michigan: alegători albi din clasa muncitoare trecuți la republicani. A lucrat apoi pentru Nelson Mandela, Tony Blair, Ehud Barak și Gerhard Schröder. Cu Carville și Shrum a format GCS (Bolivia, 2002) și a fondat Democracy Corps, organizație care publică sondaje și memorii de strategie. Cu Carville a scris *It's the Middle Class, Stupid!* (2012). Mandy Grunwald a realizat reclamele din 1992, iar Dee Dee Myers a fost purtătoarea de cuvânt a campaniei.
+Stan Greenberg, autorul sondajelor din 1992, devenise cunoscut prin studiul din 1985 despre „democrații lui Reagan” din comitatul Macomb, Michigan: alegători albi din clasa muncitoare trecuți la republicani. A lucrat apoi pentru Nelson Mandela, Tony Blair, Ehud Barak și Gerhard Schröder. Cu Carville și Shrum a format GCS (Bolivia, 2002) și a cofondat Democracy Corps, organizație care publică sondaje și memorii de strategie. Cu Carville a scris *It's the Middle Class, Stupid!* (2012). Mandy Grunwald a realizat reclamele din 1992, iar Dee Dee Myers a fost purtătoarea de cuvânt a campaniei.
 
 ## Doctrina, în cuvintele lui
 
@@ -180,7 +180,7 @@ Lista este construită din cuvintele lui verificate, din cuprinsul cărții *Buc
 16. **Știi să-ți revii după o greșeală mare** (regula 11): recunoaște repede, corectează, mergi mai departe.
 17. **Știi ce faci după victorie** (regula 12): Carville a refuzat un post în guvern și a rămas consilier din afară.
 18. **Întoarce cuvintele adversarului împotriva lui:** „coridoarele puterii” în 1991, „Read my lips” în 1992.
-19. **Testează înainte să crezi:** replica despre dreptul la doctor a fost respinsă, testată, apoi folosită.
+19. **Testează înainte să crezi:** replica despre dreptul la doctor a prins mai întâi în fața publicului lui Wofford, apoi a ajuns în reclame, deși Carville respinsese la început cadrul ei constituțional.
 20. **Cunoaște geografia votului:** Pennsylvania înseamnă două orașe și o „Alabama” între ele.
 21. **Câștigă mijlocul,** nu doar baza.
 22. **Coloana vertebrală:** spune limpede ce susții; nimeni nu urmează o trompetă nesigură.
@@ -208,14 +208,14 @@ Lista este construită din cuvintele lui verificate, din cuprinsul cărții *Buc
 
 - **Harris Wofford:** „a wild man” (un om sălbatic), un risc pe care și l-a asumat; „dominating” (dominator), spre deosebire de Begala.
 - **Charles Lewis (Center for Public Integrity), în 2004:** „No political consultant has carved a space as unique as his” (niciun consultant nu și-a sculptat un loc atât de unic). Fred Wertheimer (Democracy 21) l-a numit „a walking conglomerate” (un conglomerat ambulant).
-- **Tucker Carlson, adversar ideologic, în *The Long Slide* (2021):** „James Carville is a genuinely wise man.” (James Carville este un om cu adevărat înțelept.)
+- **Tucker Carlson, adversar ideologic, în *The Long Slide* (2021):** „James Carville is a genuinely wise man.” (James Carville este un om cu adevărat înțelept.) Citat neverificat în această rundă.
 - **Walter Isaacson, în documentarul din 2024:** Carville era faimos pentru că pierdea curse, iar și iar, până când a început să le câștige.
-- **Criticii:** *The New Republic* a publicat în 2020 „The Obsolete Politics of James Carville” (Politica perimată a lui James Carville), acuzându-l că aplică rețete din anii '90 unei alte epoci. Alți critici i-au reproșat tonul față de femei și față de aripa progresistă.
+- **Criticii:** *The New Republic* a publicat la 10 februarie 2020 „The Obsolete Politics of James Carville” (autor: Ed Burmila) (Politica perimată a lui James Carville), acuzându-l că aplică rețete din anii '90 unei alte epoci. Alți critici i-au reproșat tonul față de femei și față de aripa progresistă.
 
 ## Cronologie
 
 - **1944:** se naște la Fort Benning; crește în Carville, Louisiana.
-- **1966–1973:** pușcaș marin (1966–1968), apoi licența și doctoratul în drept la LSU.
+- **1966–1973:** pușcaș marin (1966–1968), apoi licența (1970) și diploma de drept (Juris Doctor, 1973) la LSU.
 - **1984:** Doggett pierde cursa pentru Senat în Texas.
 - **1986–1991:** victoriile lui Casey, Wilkinson, Lautenberg, Miller și Wofford.
 - **1992:** Clinton câștigă; camera de război de la Little Rock.
@@ -226,4 +226,4 @@ Lista este construită din cuvintele lui verificate, din cuprinsul cărții *Buc
 - **2012–2016:** *It's the Middle Class, Stupid!*, *Love & War*, *We're Still Right, They're Still Wrong*.
 - **2018–2019:** profesor la LSU; podcastul *Politics War Room*.
 - **2022–2024:** Penn Progress; apelul pentru retragerea lui Biden; documentarul despre viața lui.
-- **2026:** podcast săptămânal, cu peste 400 de episoade.
+- **2026:** podcast săptămânal, 401 episoade în decembrie.

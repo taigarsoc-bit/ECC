@@ -10,7 +10,7 @@ Cum au fost folosite:
 
 Limitele cercetării:
 
-- Bugetul comun de căutări web era epuizat, așa că nu s-au mai făcut căutări. Verificarea s-a făcut prin citirea directă a unor pagini cunoscute: Wikipedia (inclusiv sursele citate acolo), Wikiquote, Miller Center, catalogul Bibliotecii Congresului SUA (LoC), Open Library, Apple Podcasts și un fragment *Newsweek*.
+- Bugetul comun de căutări web era epuizat atât la redactare, cât și la verificarea din 10 decembrie 2026, așa că nu s-au făcut căutări. Verificarea s-a făcut prin citirea directă a unor pagini cunoscute: Wikipedia (inclusiv sursele citate acolo), Wikiquote, Miller Center, catalogul Bibliotecii Congresului SUA (LoC), Open Library, Apple Podcasts și un fragment *Newsweek*.
 - Cărțile nu au fost citite integral. Rezumatele se sprijină pe cuprinsuri, descrierile editorilor și fragmentele publicate de editori prin LoC.
 - Mai multe site-uri au refuzat accesul (lista e mai jos). Nu s-a încercat ocolirea acestor restricții.
 
@@ -42,7 +42,7 @@ Limitele cercetării:
 - ***It's the Middle Class, Stupid!* (2012):** [fișa LoC](https://lccn.loc.gov/2012018191).
 - ***Love & War* (2014):** [fișa LoC](https://lccn.loc.gov/2013042532).
 - ***We're Still Right, They're Still Wrong* (2016):** [fișa LoC](https://lccn.loc.gov/2016029242).
-- ***Long Shot* (2016):** [fișa din Open Library](https://openlibrary.org/works/OL27688796W); editura și natura contribuției lui Carville nu au fost confirmate.
+- ***Long Shot* (2016):** [fișa din Open Library](https://openlibrary.org/works/OL27688796W) — editura The Lisburn Press, 17 noiembrie 2016; natura contribuției lui Carville și Matalin nu a fost confirmată.
 - **Stan Greenberg, *Dispatches from the War Room* (2009):** [fișa LoC](https://lccn.loc.gov/2008029884) și [descrierea editorului](https://catdir.loc.gov/catdir/enhancements/fy0905/2008029884-d.html).
 
 ## Surse citite direct
@@ -67,7 +67,13 @@ Limitele cercetării:
 - **[Wikipedia: Peter Knobler](https://en.wikipedia.org/wiki/Peter_Knobler)** — Coautorul lui *All's Fair*.
 - **[Wikiquote: James Carville](https://en.wikiquote.org/wiki/James_Carville)** — Citate cu pagină sau sursă; folosite doar cele cu trimitere clară, iar cele fără pagină verificată sunt marcate în dosar.
 - **[Miller Center: istoria orală a lui Harris Wofford](https://millercenter.org/the-presidency/presidential-oral-histories/harris-wofford-oral-history)** — Sursă primară pentru 1986, 1991, 1992 și 1994.
-- **[Apple Podcasts: *Politics War Room*](https://podcasts.apple.com/us/podcast/2020-politics-war-room/id1484862164)** — Descrierea podcastului, numărul de episoade și titlurile din toamna lui 2026.
+- **[Apple Podcasts: *Politics War Room*](https://podcasts.apple.com/us/podcast/2020-politics-war-room/id1484862164)** — Descrierea podcastului, numărul de episoade (401 la 10 decembrie 2026) și titlurile din toamna lui 2026.
+- **[Wikipedia: primarele democrate din New Hampshire, 1992](https://en.wikipedia.org/wiki/1992_New_Hampshire_Democratic_presidential_primary)** — Tsongas 33,21%, Clinton 24,78%; „Comeback Kid”.
+- **[Wikipedia: alegerile prezidențiale din SUA, 1992](https://en.wikipedia.org/wiki/1992_United_States_presidential_election)** — Rezultatul: 43,0%, 37,5%, 18,9%; 370 de electori.
+- **[Commission on Presidential Debates: transcrierea dezbaterii din 11 octombrie 1992](https://www.debates.org/voter-education/debate-transcripts/october-11-1992-first-half-debate-transcript/)** — Replica lui Clinton despre Prescott Bush și Joe McCarthy.
+- **[Wikipedia: alegerile generale din Bolivia, 2002](https://en.wikipedia.org/wiki/2002_Bolivian_general_election)** — Rezultatele și votul din Congres.
+- **[FactCheck.org, 2022: reclama super PAC-ului pro-Lamb](https://www.factcheck.org/2022/04/pro-lamb-super-pac-misfires-in-attack-ad-against-fetterman/)** — Eticheta falsă, retragerea reclamei de către WPVI; Carville apare ca promotor al super PAC-ului.
+- **[FindLaw: Flowers contra Carville, Circuitul 9 (12 noiembrie 2002)](https://caselaw.findlaw.com/us-9th-circuit/1113871.html)** — Ce afirmații ale lui Carville și Stephanopoulos au putut fi judecate.
 
 ## Surse încercate, dar inaccesibile
 
@@ -76,7 +82,8 @@ Limitele cercetării:
 - [RogerEbert.com: recenzia la *The War Room*](https://www.rogerebert.com/reviews/the-war-room-1993) — acces refuzat.
 - [*Texas Monthly*: „The Spin Doctor Is Out”](https://www.texasmonthly.com/politics/the-spin-doctor-is-out/) — acces refuzat.
 - Arhivele *The Washington Post* și *The New York Times* — inaccesibile pentru citire directă; articolele lor apar doar prin Wikipedia.
-- [La Silla Vacía](https://lasillavacia.com/historia/14657) și [Colombia Reports](https://colombiareports.com/made-in-the-usa-santos-secret-campaign-advisers/), despre consilierii campaniei Santos (2010) — pagini inexistente acum; de aceea atribuirea pliantelor din Columbia rămâne nesigură.
+- [La Silla Vacía](https://lasillavacia.com/historia/14657) și [Colombia Reports](https://colombiareports.com/made-in-the-usa-santos-secret-campaign-advisers/), despre consilierii campaniei Santos (2010) — pagini inexistente acum; Wikipedia citează [copia arhivată a articolului *Colombia Reports*](https://web.archive.org/web/20170427112648/https://colombiareports.com/made-in-the-usa-santos-secret-campaign-advisers/), necitită direct.
+- [MasterClass](https://www.masterclass.com/) și *The Verge* — acces refuzat la verificare (403 sau blocare); conținutul a fost preluat prin Wikipedia.
 
 ## Surse citate de Wikipedia, necitite direct
 
@@ -86,14 +93,13 @@ Aceste articole sunt sursele pe care Wikipedia le citează pentru afirmațiile p
 - [*Politico*, 2009: planul democraților privind Rush Limbaugh](https://www.politico.com/story/2009/03/rush-job-inside-dems-limbaugh-plan-019596) — strategia dușmanului-simbol.
 - [*Politico*, 2020: cele mai greșite prognoze ale anului](https://www.politico.com/news/magazine/2020/12/29/worst-predictions-about-2020-451444) — prognoza despre ora 22.
 - [*Politico*, 2022: Carville și super PAC-ul pentru Conor Lamb](https://www.politico.com/news/2022/02/09/carville-promotes-new-super-pac-for-conor-lamb-00007218) — Penn Progress.
-- [FactCheck.org, 2022: reclama super PAC-ului pro-Lamb](https://www.factcheck.org/2022/04/pro-lamb-super-pac-misfires-in-attack-ad-against-fetterman/) — eticheta falsă pusă lui Fetterman.
 - [OpenSecrets: cheltuielile Penn Progress în 2022](https://www.opensecrets.org/outside-spending/detail/2022?cmte=C00789495&tab=targeted_candidates) — sumele cheltuite de super PAC.
 - [*The Verge*, 2018: Palantir și poliția din New Orleans](https://www.theverge.com/2018/2/27/17054740/palantir-predictive-policing-tool-new-orleans-nopd) — rolul lui Carville în programul de poliție predictivă.
 - [*Variety*, 2024: documentarul despre Carville](https://variety.com/2024/film/news/james-carville-winning-is-everything-stupid-documentary-1236170119/) — interviu și detalii despre film.
 - [*The Hill*, 2024: remarca „preachy females”](https://thehill.com/homenews/campaign/4552950-carville-too-many-preachy-females-are-dominating-the-culture-of-the-democratic-party/).
 - [*The Hill*, 2020: schimbul de replici cu Bernie Sanders](https://thehill.com/homenews/media/483054-carville-fires-back-at-sanders-for-hack-slam-at-least-im-not-a-communist).
 - [CNN, iulie 2024: „The country wants something new”](https://www.cnn.com/2024/07/01/politics/video/carville-thecountry-wants-somethingnew-letthem-haveit) — apelul pentru înlocuirea lui Biden.
-- [CNN Political Ticker, martie 2008: remarca despre Iuda „had the desired effect”](http://politicalticker.blogs.cnn.com/2008/03/25/carville-controversial-judas-comment-had-the-desired-effect).
+- [CNN Political Ticker, 25 martie 2008: remarca despre Iuda „had the desired effect” (copie arhivată; pagina originală nu mai există)](https://web.archive.org/web/20080329010553/http://politicalticker.blogs.cnn.com/2008/03/25/carville-controversial-judas-comment-had-the-desired-effect/).
 - [*The New York Times*, 22 martie 2008: susținerea lui Richardson pentru Obama](https://www.nytimes.com/2008/03/22/us/politics/22richardson.html) — citatul cu Iuda.
 - [*The New York Times*, 10 februarie 2008: articolul despre reclama „The Guru”](https://www.nytimes.com/2008/02/10/weekinreview/10ferrick.html).
 - [*The New York Times*, 23 martie 2024: Maureen Dowd despre Carville](https://www.nytimes.com/2024/03/23/opinion/james-carville-bill-clinton.html).
@@ -101,14 +107,13 @@ Aceste articole sunt sursele pe care Wikipedia le citează pentru afirmațiile p
 - [*The New York Times*, 1987: victoria lui Wilkinson în primarele din Kentucky](https://www.nytimes.com/1987/05/28/us/upset-in-democratic-primary-kentucky-fervor-for-a-change.html).
 - [*The New York Times*, 2004: de la campanie la circuitul celebrităților](https://www.nytimes.com/2004/04/18/us/from-campaign-trail-to-celebrity-circuit.html) — discursurile plătite.
 - [*The New York Times*, 2002: procesul de defăimare din epoca Clinton](https://www.nytimes.com/2002/11/13/us/national-briefing-west-california-libel-suit-from-clinton-era.html) — Flowers contra Carville.
-- [FindLaw: decizia Curții de Apel pentru Circuitul 9 în cazul Flowers contra Carville](https://caselaw.findlaw.com/us-9th-circuit/1113871.html).
 - [*The Washington Post*, 1992: „The Double-Fidget Campaign Whiz”](https://www.washingtonpost.com/archive/lifestyle/1992/01/23/the-double-fidget-campaign-whiz/c3b1445d-f37d-4990-92f6-276c33f2dc84/) — profil din ianuarie 1992.
 - [*The Washington Post*, 1989: cum au alimentat consultanții o cursă plină de venin](https://www.washingtonpost.com/archive/politics/1989/01/18/how-experts-fueled-a-race-with-vitriol/4bcd06b5-184d-4b9e-92ce-ac591a170630/) — cursa din New Jersey, 1988.
 - [*The Washington Post*, 1998: alegerile din Honduras și consultanții americani](https://www.washingtonpost.com/archive/politics/1998/01/21/honduras-vote-splits-consultants/1d5f1f98-bf9c-44e2-85c6-7b1ea31f12fe/).
 - [*The Washington Post Magazine*, 2003: profilul lui Carville](https://www.washingtonpost.com/archive/lifestyle/magazine/2003/05/25/james-carville-political-strategist-alexandria/38edb00d-d870-4c51-815b-7098332e24f2/).
 - [*Orlando Sentinel* (Knight Ridder), noiembrie 1991: „Democrats Have Found a Lee Atwater”](https://www.orlandosentinel.com/news/os-xpm-1991-11-13-9111130246-story.html).
-- [*Foreign Policy*, 2015: „Goni and Me”](https://foreignpolicy.com/2015/11/02/goni-and-me-sanchez-de-lozada-our-brand-is-crisis/) — Bolivia și documentarul.
-- [*The New Republic*, 2020: „The Obsolete Politics of James Carville”](https://newrepublic.com/article/156523/obsolete-politics-james-carville) — critica din stânga.
+- [*Foreign Policy*, 2015, Benjamin Soloway: „Goni and Me”](https://foreignpolicy.com/2015/11/02/goni-and-me-sanchez-de-lozada-our-brand-is-crisis/) — Bolivia și documentarul (deschis la verificare; confirmă rolul GCS, nu menționează reclamele negative).
+- [*The New Republic*, 10 februarie 2020, Ed Burmila: „The Obsolete Politics of James Carville”](https://newrepublic.com/article/156523/obsolete-politics-james-carville) — critica din stânga (deschis la verificare).
 - [*Salon*, 2006: critica lui Carville la adresa lui Howard Dean](https://www.salon.com/2006/11/15/carville_rumsfeldian/).
 - [Departamentul de Stat al SUA, 2002: programul pentru femei lidere politice din lumea arabă](https://2001-2009.state.gov/g/wi/rls/15848.htm) — rolul lui Carville și Matalin.
 - [C-SPAN: premiera filmului *The War Room* (1993)](https://www.c-span.org/video/?52309-1/war-room-movie-premiere).
@@ -147,17 +152,22 @@ Lucrări menționate în dosar fără o fișă online deschisă în această run
 
 ## De verificat în runda următoare
 
-- Procentele din primarele din New Hampshire (1992) și momentul exact al formulei „Comeback Kid”.
 - Proiectul de reintroducere biografică din 1992 (numele intern de „Manhattan Project”) și filmul *The Man from Hope*.
-- Replica pregătită despre Prescott Bush și Joe McCarthy din dezbaterea din 11 octombrie 1992.
 - Cine a numit „camera de război” și ritmul exact al ședințelor din 1992.
 - Eseul din *The New York Times* (februarie 2025) despre strategia de a „face pe mortul” și articolul din octombrie 2024 despre victoria pe care o prezicea pentru Kamala Harris.
 - Existența și conținutul cursului MasterClass ținut cu Karl Rove.
 - Personajul Richard Jemmons din *Primary Colors* ca portret al lui Carville.
 - Anul înființării Democracy Corps.
-- Editura cărții *Long Shot* și natura contribuției lui Carville și Matalin.
+- Natura contribuției lui Carville și Matalin la *Long Shot*.
 - Povestea lui Miz Nippy din *Buck Up, Suck Up*, lista „Ten Rules for Progressives” din *Had Enough?* și capitolele din *It's the Middle Class, Stupid!*.
 - Pagina exactă a maximei despre „nicovală” atribuite lui *All's Fair*.
-- Atribuirea pliantelor nocturne din campania Santos (Columbia, 2010).
+- Atribuirea pliantelor nocturne din campania Santos (Columbia, 2010), verificabilă doar prin arhiva *Colombia Reports*.
+- Citatul lui Tucker Carlson din *The Long Slide* (2021).
 - Activitatea lui Carville în 2025–2026 dincolo de titlurile podcastului.
 - Data alegerilor locale din 2028 și forma finală a legii privind numărul de tururi.
+
+## Notă de verificare
+
+- Verificare adversarială la 10 decembrie 2026: 46 de afirmații verificate prin citirea directă a surselor (Wikipedia, Wikiquote, Miller Center, LoC, Open Library, FactCheck.org, FindLaw, transcrierea dezbaterii din 1992, Apple Podcasts), fără căutări web (bugetul era epuizat).
+- Corecturi principale: Carville a respins cadrul constituțional al replicii despre doctor, nu replica, iar testarea a făcut-o Wofford în fața publicului; Bush 1992 are 37,5%; Lautenberg 53,6% contra 45,2%, cu Carville ca manager de campanie; New Hampshire 24,8% contra 33,2%; editura *Long Shot* (The Lisburn Press); Penn Progress „promovat” de Carville (FactCheck), „condus” (Wikipedia); procesul Flowers respins în 2004 și confirmat în 2006; replica despre Prescott Bush confirmată; linkul CNN mort înlocuit cu arhiva.
+- Îndoieli rămase: activitatea din 2025 (eseul NYT despre „a face pe mortul”), filmul *The Man from Hope* și proiectul de reintroducere din 1992, cursul MasterClass, citatul Carlson, votul final asupra celor două tururi.

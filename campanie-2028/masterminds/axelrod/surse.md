@@ -1,6 +1,6 @@
 # David Axelrod — surse
 
-Lista tuturor surselor consultate pentru dosarul agentului `axelrod`, grupate după felul în care au fost folosite. Marcaje: **[citit]** pagină citită direct în această rundă; **[inaccesibil]** pagină încercată, dar blocată sau dispărută; **[citat de Wikipedia]** sursă citată în articolul Wikipedia despre Axelrod, necitită direct; **[modulele echipei]** sursă verificată de colegi în celelalte module ale campaniei. Bugetul de căutări web al sesiunii s-a epuizat devreme, așa că mai multe surse au rămas necitite; ele sunt listate la final, ca sarcini pentru runda următoare.
+Lista tuturor surselor consultate pentru dosarul agentului `axelrod`, grupate după felul în care au fost folosite. Marcaje: **[citit]** pagină citită direct în această rundă; **[inaccesibil]** pagină încercată, dar blocată sau dispărută; **[citat de Wikipedia]** sursă citată în articolul Wikipedia despre Axelrod, necitită direct; **[modulele echipei]** sursă verificată de colegi în celelalte module ale campaniei. Sursele rămase necitite sunt listate la final, ca sarcini pentru runda următoare.
 
 ## Ce să citești și să vezi primul
 
@@ -9,7 +9,7 @@ Lista tuturor surselor consultate pentru dosarul agentului `axelrod`, grupate du
 3. [Political Wire: extrase din „The Obama Theory of Trump” (The New York Times, ianuarie 2016)](https://politicalwire.com/2016/01/25/trump-is-the-anti-obama/): teoria „remediu, nu replică”, formulată de el.
 4. [MasterClass: cursul lui David Axelrod și Karl Rove despre strategia și mesajul de campanie](https://www.masterclass.com/classes/david-axelrod-and-karl-rove-teach-campaign-strategy-and-messaging): meseria predată de doi strategi din tabere opuse (curs cu plată).
 5. [Pagina arhivată a podcastului The Axe Files la Institutul de Politică al Universității din Chicago](https://web.archive.org/web/20190405135902/http://politics.uchicago.edu/pages/axefiles): sute de interviuri lungi; felul în care întreabă arată ce caută la un candidat.
-6. [History News Network: fragment din *The Audacity to Win* de David Plouffe](https://hnn.us/article/119259): campania din 2008 văzută de partenerul lui; diviziunea muncii dintre mesaj și organizare.
+6. [History News Network: fragmente din *The Audacity to Win* de David Plouffe](https://hnn.us/article/119259): campania din 2008 văzută de manager (extrasele publicate nu îl menționează pe Axelrod; contextul despre el este în carte).
 7. [Wikipedia: campania prezidențială a lui Barack Obama din 2008](https://en.wikipedia.org/wiki/Barack_Obama_2008_presidential_campaign): reclamele biografice și filmul „American Stories, American Solutions”, cu cifrele de audiență.
 8. [MIT Technology Review: Sasha Issenberg, „How Obama's Team Used Big Data to Rally Voters” (19 decembrie 2012)](https://www.technologyreview.com/2012/12/19/114510/how-obamas-team-used-big-data-to-rally-voters/): cum au fost testate și difuzate reclamele din 2012.
 9. [Sides, Vavreck și Warshaw (2022), American Political Science Review: efectul reclamelor TV în alegerile din SUA](https://cambridge.org/core/journals/american-political-science-review/article/effect-of-television-advertising-in-united-states-elections/29ED18D9FB4B7AA52F6404ECF15F4114): de ce povestea și reclamele contează mai mult la nivel local.
@@ -25,9 +25,12 @@ Lista tuturor surselor consultate pentru dosarul agentului `axelrod`, grupate du
 - [Publishers Weekly: pagina cărții *Believer*](https://www.publishersweekly.com/9781594205873) [citit]: revista nu a recenzat cartea.
 - [Wikipedia: alegerile pentru Senat din Illinois, 2004](https://en.wikipedia.org/wiki/2004_United_States_Senate_election_in_Illinois) [citit]: rezultatele primarelor și ale alegerilor generale, angajarea lui Axelrod, spoturile cu Sheila Simon și cu susținerile ziarelor, dosarele lui Jack Ryan.
 - [Wikipedia: alegerile pentru primăria orașului Chicago, 1987](https://en.wikipedia.org/wiki/1987_Chicago_mayoral_election) [citit]: rezultatul realegerii lui Harold Washington.
-- [Wikipedia: alegerile speciale pentru primăria orașului Chicago, 1989](https://en.wikipedia.org/wiki/1989_Chicago_mayoral_special_election) [citit]: rezultatul lui Richard M. Daley.
+- [Wikipedia: alegerile speciale pentru primăria orașului Chicago, 1989](https://en.wikipedia.org/wiki/1989_Chicago_mayoral_special_election) [citit]: rezultatul lui Richard M. Daley; campania condusă de David Wilhelm și David Axelrod.
 - [Wikipedia: alegerile pentru funcția de guvernator în Massachusetts, 2006](https://en.wikipedia.org/wiki/2006_Massachusetts_gubernatorial_election) [citit]: rezultatul lui Deval Patrick.
 - [Wikipedia: campania prezidențială a lui Barack Obama din 2008](https://en.wikipedia.org/wiki/Barack_Obama_2008_presidential_campaign) [citit]: sloganuri, cheltuieli pe reclame, filmul de 30 de minute, banii strânși, targetarea online.
+- [Time, 10 februarie 2015: Zeke Miller, „Axelrod: Obama Misled Nation When He Opposed Gay Marriage in 2008”](https://time.com/3702584/gay-marriage-axelrod-obama/) [citit]: dezvăluirea din *Believer* despre căsătoria între persoane de același sex.
+- [ABC News, 2 iulie 2012: Amy Walter despre super PAC-ul pro-Obama și spoturile anti-Bain](https://abcnews.go.com/blogs/politics/2012/07/friends-with-benefits-pro-obama-superpac-running-almost-100-of-all-anti-bain-ads/) [citit]: analiza Kantar Media/CMAG pentru 10 aprilie – 28 iunie 2012.
+- [MIT Technology Review, 19 decembrie 2012: Sasha Issenberg despre echipa de date a lui Obama](https://www.technologyreview.com/2012/12/19/114510/how-obamas-team-used-big-data-to-rally-voters/) [citit]: Optimizer, Rentrak, Binder, peste 500 de reclame, Benenson, Narwhal.
 - [Wikipedia: AKPD Message and Media](https://en.wikipedia.org/wiki/AKPD_Message_and_Media) [citit]: partenerii, vânzarea firmei, clienții de după plecarea lui, spotul „Dante”.
 - [Wikipedia: comitatul Macomb, Michigan](https://en.wikipedia.org/wiki/Macomb_County,_Michigan) [citit]: rezultatele prezidențiale din 2012 (51,30% la 47,33% pentru Obama) și 2016 (53,58% la 42,05% pentru Trump), pentru verificarea cifrei citate de Axelrod.
 
@@ -54,13 +57,11 @@ Lista tuturor surselor consultate pentru dosarul agentului `axelrod`, grupate du
 
 ## Surse din modulele echipei
 
-- [ABC News, iulie 2012: super PAC-ul pro-Obama difuza aproape toate spoturile anti-Bain](https://abcnews.go.com/blogs/politics/2012/07/friends-with-benefits-pro-obama-superpac-running-almost-100-of-all-anti-bain-ads/) [modulele echipei].
-- [AP, preluat de KOMO News, 21 martie 2018: consilierii lui Obama despre datele de pe Facebook](https://komonews.com/news/nation-world/obama-campaign-advisers-say-they-used-facebook-data-properly-03-21-2018) [modulele echipei].
-- [MIT Technology Review, 19 decembrie 2012: echipa Obama și datele mari](https://www.technologyreview.com/2012/12/19/114510/how-obamas-team-used-big-data-to-rally-voters/) [modulele echipei].
+- [AP, preluat de KOMO News, 21 martie 2018: consilierii lui Obama despre datele de pe Facebook](https://komonews.com/news/nation-world/obama-campaign-advisers-say-they-used-facebook-data-properly-03-21-2018) [citit]: tweetul lui Davidsen („because they were on our side”) și replica lui Ghani; formularea „suck out the whole social graph” nu apare aici.
 - [NPR, 4 noiembrie 2009: David Plouffe despre *The Audacity to Win*](https://www.npr.org/2009/11/04/120050302/the-audacity-to-win-the-presidency) [modulele echipei].
 - [Kalla și Broockman (2018), American Political Science Review: 49 de experimente de teren](https://www.cambridge.org/core/journals/american-political-science-review/article/minimal-persuasive-effects-of-campaign-contact-in-general-elections-evidence-from-49-field-experiments/753665A313C4AB433DBF7110299B7433) [modulele echipei].
 - [Coppock, Hill și Vavreck (2020), Science Advances: efectele mici ale reclamelor politice](https://isps.yale.edu/sites/default/files/publication/2021/02/smalleffect_eabc4046.full_.pdf) [modulele echipei].
-- [Sides, Vavreck și Warshaw (2022), American Political Science Review](https://cambridge.org/core/journals/american-political-science-review/article/effect-of-television-advertising-in-united-states-elections/29ED18D9FB4B7AA52F6404ECF15F4114) [modulele echipei; multiplicatorii 2–4 și 10–19, verificați direct în introducerea articolului].
+- [Sides, Vavreck și Warshaw (2022), American Political Science Review](https://cambridge.org/core/journals/american-political-science-review/article/effect-of-television-advertising-in-united-states-elections/29ED18D9FB4B7AA52F6404ECF15F4114) [citit: multiplicatorii 2–4 și 10–19, verificați direct în introducere].
 - [JSTOR Daily: este campania negativă chiar atât de rea?](https://daily.jstor.org/negative-political-campaigning-really-bad/) [modulele echipei].
 - Dosarele `plouffe` și `messina` și modulele 02, 04, 05, 06, 10 și 14 ale campaniei: criza Wright, campania din 2012, operațiunea de date, regulile din România (Legea 115/2015, Legea 208/2015, Regulamentul UE 2024/900, AI Act, decizia CCR din mai 2025), rezultatele din București și din sectoare.
 
@@ -88,3 +89,9 @@ Lista tuturor surselor consultate pentru dosarul agentului `axelrod`, grupate du
 - Pozițiile publice ale lui Axelrod despre Joe Biden (2023–2024) și activitatea lui din 2025–2026.
 - [Proiectul Obama Presidency Oral History de la Universitatea Columbia](https://obamaoralhistory.columbia.edu/): eventualele interviuri cu Axelrod.
 - Documentarele despre campaniile lui Obama (de exemplu, *By the People: The Election of Barack Obama*, HBO, 2009) și ce arată despre lucrul lui Axelrod.
+
+## Notă de verificare
+
+- Data: 10 decembrie 2026; 52 de afirmații verificate în surse live (Wikipedia, transcrierea Kristol, Political Wire, UChicago News, MIT Technology Review, ABC News, AP/KOMO, Time, APSR).
+- Corecturi principale: dezvăluirea din *Believer* despre căsătoria între persoane de același sex confirmată (Time, 2015); citatul despre executările silite redat exact; sursa citatului Davidsen corectată (tweet, nu articolul AP); eliminată campania Herb Kohl (neconfirmată); citatul Messina și anecdota „terrible businessman” retrogradate la neverificate; Benenson confirmat pentru 2012; adăugată conducerea campaniei Daley 1989 (Wilhelm și Axelrod).
+- Îndoieli rămase: „Yes we can” în 2004, mustața, Blagojevich, ASK/CORE, Biden 2023–2024, lecțiile MasterClass, articolele de lege românești (Legea 115/2015 art. 64, Legea 208/2015 art. 49) și cifrele din București, care se reconfirmă cu modulul juridic și cu datele BEC.

@@ -37,7 +37,7 @@ Notă de metodă: citatele sunt redate în engleză, cu traducere, au cel mult d
 
 ### Texasul: liste, direct mail și un partid construit treaptă cu treaptă (1977–1993)
 
-- **1977–1980.** Strângător de fonduri la Fund for Limited Government, comitetul de acțiune politică condus de James A. Baker III pentru George H. W. Bush, și primul angajat al campaniei prezidențiale a acestuia din 1980 (Wikipedia).
+- **1977–1980.** Director executiv al Fund for Limited Government, comitetul de acțiune politică condus de James A. Baker III pentru George H. W. Bush, și primul angajat al campaniei prezidențiale a acestuia din 1980 (Wikipedia).
 - **1978–1981.** A lucrat pentru Bill Clements, primul guvernator republican al Texasului după peste un secol, apoi în cabinetul acestuia (1980–1981). În 1978 l-a consiliat informal pe George W. Bush în cursa pentru Congres, pierdută (Wikipedia; Frontline).
 - **1981: Karl Rove + Company.** Firma de direct mail din Austin; primii clienți, Clements și Phil Gramm. Activul real erau listele: Slater le numește „the golden master lists” (listele de aur ale donatorilor republicani din Texas), pe care nimeni altcineva nu le avea. Listele erau ținute într-o firmă separată, Praxis List Company (Wikipedia; Frontline).
 - **Bilanțul firmei.** Între 1981 și 1999, după o estimare din The Atlantic (noiembrie 2004) preluată de Wikipedia, Rove a fost strategul principal în 41 de curse și a câștigat 34.
@@ -85,7 +85,7 @@ Rezultatele sunt cele verificate în surse; unde lipsește verificarea, apare ma
 | 1990 | candidatul lui Rove în primarele pentru guvernator | strateg | pierde primarele | — |
 | 1992 | George H. W. Bush, realegere | consultant | concediat; Bush pierde | acuzația de scurgere către Novak, negată |
 | 1993 | Kay Bailey Hutchison, Senat (alegeri speciale) | strateg | câștigă | — |
-| 1994 | George W. Bush, guvernator, contra lui Ann Richards | strateg-șef | câștigă (circa 53,5% [neverificat]) | patru teme repetate cu disciplină |
+| 1994 | George W. Bush, guvernator, contra lui Ann Richards | strateg-șef | câștigă cu 53,48%, contra 45,88% | patru teme repetate cu disciplină |
 | 1994–1996 | cursele pentru Curtea Supremă a Alabamei | consultant | Harold See câștigă în 1996 | metoda texană exportată |
 | 1996 | Robert Duncan, Senatul Texasului | strateg | câștigă; republicanii preiau Senatul statului | — |
 | 1998 | George W. Bush, realegere | strateg-șef | 68,24% | coaliție lărgită, toate funcțiile statale câștigate |
@@ -160,7 +160,7 @@ Rove a scris și a vorbit mult despre istorie, puțin despre propriile tehnici. 
 - **Ținta numerică:** lui Gillespie, în 1999: „You can register 3 million Republicans.” (Poți înscrie 3 milioane de republicani — relatat de Balz.) În 2004: „Close the gap between registered Republicans and registered Democrats.” (relatat de Gillespie).
 - **Coaliția:** partidul este o sumă de grupuri cu priorități diferite, iar sarcina e să găsești „ways to talk about issues that play to all of these groups” (moduri de a vorbi despre teme care merg la toate aceste grupuri — Rove către Balz, 1999).
 - **Atacul:** memoriul din 1985 îl citează pe Napoleon: întâi apărarea, apoi „a rapid and audacious attack” (Frontline).
-- **Organizarea:** lui Mehlman, managerul campaniei din 2004: „Your job is to run the campaign -- not my job.” (Treaba ta e să conduci campania, nu a mea — relatat de Mehlman.) Lui David Plouffe, despre cercul de decizie: „If you want to add somebody, you've got to get rid of somebody.” (Dacă vrei să adaugi pe cineva, trebuie să scoți pe altcineva — Plouffe, istoria orală Miller Center, 2025.)
+- **Organizarea:** lui Mehlman, managerul campaniei din 2004: „Your job is to run the campaign -- not my job.” (Treaba ta e să conduci campania, nu a mea — relatat de Mehlman.) Cercul de decizie mic era o regulă a echipei Bush (Karen Hughes, Rove, Mehlman, Dan Bartlett): David Plouffe a preluat-o ca lecție de la acest nucleu — „If you want to add somebody, you've got to get rid of somebody” (dacă vrei să adaugi pe cineva, trebuie să scoți pe altcineva) —, dar fraza este a lui Plouffe, nu un citat atribuit lui Rove (istoria orală Miller Center, interviul din 13 octombrie 2025).
 - **Despre propriile greșeli:** farsa Dixon, „a youthful prank” regretată (1999); în memorii, cea mai mare greșeală legată de Irak a fost că administrația nu a răspuns narațiunii „Bush a mințit” (după rezumatul Wikipedia).
 
 ## Principiile lui, în 20 de reguli
@@ -182,7 +182,7 @@ Rove a scris și a vorbit mult despre istorie, puțin despre propriile tehnici. 
 15. **Slăbește resursele taberei adverse prin politici publice** (reforma răspunderii civile a tăiat banii avocaților donatori; ⚠️).
 16. **Câteva teme, repetate fără abatere** (1994: patru teme).
 17. **Istoria e manualul.** Balz: „Karl always wants to know what happened under similar circumstances before.” (Karl vrea mereu să știe ce s-a întâmplat înainte în împrejurări asemănătoare.)
-18. **Cercul de decizie rămâne mic.** Cine adaugă un om scoate pe altul.
+18. **Cercul de decizie rămâne mic.** Nucleul de strategi al lui Bush era restrâns (Hughes, Rove, Mehlman, Bartlett); Plouffe a rezumat lecția: cine adaugă un om scoate pe altul.
 19. **Strategul gândește, managerul execută.** Rolurile nu se amestecă.
 20. **Guvernarea continuă campania.** Office of Strategic Initiatives a pus calendarul electoral în centrul Casei Albe (⚠️ pentru un primar în funcție: resursele publice nu intră în campanie).
 
@@ -218,13 +218,13 @@ Rove a scris și a vorbit mult despre istorie, puțin despre propriile tehnici. 
 - **Dan Balz:** „data streams out of him like a human computer” (datele curg din el ca dintr-un computer uman); „Karl's a believer in incremental politics.” (Karl crede în politica pașilor mici.)
 - **Ken Mehlman:** „Karl is first and foremost loyal.” (Karl este, înainte de toate, loial.)
 - **Mike Allen:** „What surprises you about Karl Rove is how nondescript and low-key he is.” (Ce te surprinde la Karl Rove este cât de banal și de discret e.)
-- **Dana Milbank:** „he's not an ideologue” (nu e un ideolog) și primește merite și vini „for things that he has nothing to do with” (pentru lucruri cu care nu are nicio legătură).
+- **Dana Milbank:** „he's not an ideologue” (nu e un ideolog) și „he gets credit and blame for things that he has nothing to do with” (primește merite și vini pentru lucruri cu care nu are nicio legătură).
 - **Sam Gwynne:** „He's not the sort of person who irrationally screams at people.” (Nu e genul care țipă irațional la oameni.)
 - **Thomas Edsall:** „his interest in winning is the dominant consideration in his calculations” (interesul de a câștiga domină calculele lui).
 - **Wayne Slater:** „Attack, attack, attack is the model that he used.” (Atac, atac, atac: acesta a fost modelul lui.)
-- **Esquire (Ron Suskind, 2003), după rezumatul Frontline:** „the most powerful presidential adviser in a century” (cel mai puternic consilier prezidențial dintr-un secol).
+- **Nicholas Lemann (The New Yorker, 2003), citat de Frontline:** „Rove is both a fox and a hedgehog.” (Rove este și vulpe, și arici: tactician și om al unei singure idei mari.)
 
-Toate citatele de mai sus provin din interviurile PBS Frontline pentru documentarul *Karl Rove — The Architect* (2005), cu excepția celui din Esquire.
+Toate citatele de mai sus provin din interviurile PBS Frontline pentru documentarul *Karl Rove — The Architect* (2005), cu excepția celui din The New Yorker, preluat de pagina Frontline despre majoritatea permanentă.
 
 ## Cronologie
 

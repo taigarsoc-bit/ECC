@@ -2,7 +2,7 @@
 
 Dosar de lucru pentru agentul **luntz**. Partea (a) rezumă cărțile și documentele de lucru ale lui Luntz, partea (b) lucrările despre el și școlile complementare (Drew Westen, George Lakoff), partea (c) trusa completă de tehnici, inclusiv cele manipulatoare, cu apărarea lor, iar partea (d) felul în care a folosit cercetarea, sondajele și psihologia.
 
-**Cum au fost construite rezumatele.** Cărțile sunt sub drepturi de autor și nu au putut fi citite integral. Rezumatele combină descrierile editurii (Hachette Book Group), interviurile lui Luntz despre propriile metode (în special interviul integral PBS Frontline din 15 decembrie 2003), documentele lui de lucru accesibile public (dicționarul pentru The Israel Project din 2009, fișele de limbaj pentru vaccinare din 2020) și relatările presei. Bugetul de căutări al sesiunii s-a epuizat la început, așa că recenziile din presa literară (Kirkus, Publishers Weekly, New York Times) nu au putut fi consultate. Ce nu a putut fi verificat este marcat „[neverificat aici]". Citatele sunt scurte și atribuite.
+**Cum au fost construite rezumatele.** Cărțile sunt sub drepturi de autor și nu au putut fi citite integral. Rezumatele combină descrierile editurii (Hachette Book Group), interviurile lui Luntz despre propriile metode (în special interviul integral PBS Frontline din 15 decembrie 2003), documentele lui de lucru accesibile public (dicționarul pentru The Israel Project din 2009, fișele de limbaj pentru vaccinare din 2020) și relatările presei. Bugetul de căutări al sesiunii s-a epuizat la început, așa că recenziile din presa literară (Kirkus, Publishers Weekly, New York Times) nu au putut fi consultate. Ce nu a putut fi verificat este marcat „(neverificat)". Citatele sunt scurte și atribuite; cele din Frontline, din dicționarul din 2009, din fișa despre vaccinare și din paginile editurii au fost reconfirmate pe textul-sursă la 10 decembrie 2026.
 
 **Etichetele folosite:** ✅ legal și etic · ⚠️ legal dar riscant sau zonă gri (cu explicația) · ⛔ ilegal în România sau UE (doar ca să fie recunoscut și contracarat).
 
@@ -12,7 +12,7 @@ Dosar de lucru pentru agentul **luntz**. Partea (a) rezumă cărțile și docume
 
 - **Titlul complet:** *Candidates, Consultants, and Campaigns: The Style and Substance of American Electioneering*, Basil Blackwell, Oxford și New York, 1988. Autor unic.
 - **Originea:** teza de doctorat de la Trinity College, Oxford, înregistrată la biblioteca Bodleian ca *Candidates, Consultants, and Modern Campaign Technology*.
-- **Despre ce este:** după titlurile tezei și ale cărții, o analiză a industriei consultanței politice americane din anii 1980: sondori, consultanți media, specialiști în corespondență directă și tehnologiile lor. Conținutul pe capitole nu a putut fi verificat [neverificat aici].
+- **Despre ce este:** după titlurile tezei și ale cărții, o analiză a industriei consultanței politice americane din anii 1980: sondori, consultanți media, specialiști în corespondență directă și tehnologiile lor. Conținutul pe capitole nu a putut fi verificat (neverificat).
 - **De ce contează:** Luntz a intrat în meserie ca observator al profesioniștilor. Cartea explică de ce, mai târziu, își descrie munca drept o metodă (ascultare, testare, formulare), nu ca pe un talent.
 - **Lecția pentru campanie:** consultantul e un instrument, nu un substitut pentru candidat. Luntz a revenit mereu la ideea că personalitatea candidatului contează mai mult decât tehnica.
 
@@ -58,9 +58,9 @@ Lista completă nu a putut fi verificată aici. Cuvintele din această familie p
 
 ### 1.3 What Americans Really Want...Really (2009)
 
-- **Titlul complet:** *What Americans Really Want...Really: The Truth About Our Hopes, Dreams, and Fears*. Hyperion, 15 septembrie 2009, 336 de pagini (azi la Grand Central Publishing). Locul 6 pe lista New York Times a cărților de business. Autor unic.
+- **Titlul complet:** *What Americans Really Want...Really: The Truth About Our Hopes, Dreams, and Fears*. Hyperion, 15 septembrie 2009, 336 de pagini (azi la Grand Central Publishing). Poziția pe listele de bestselleruri nu a fost confirmată (neverificat). Autor unic.
 - **Baza de date declarată:** un deceniu de interviuri față în față cu 25.000 de oameni, sondaje telefonice cu încă un milion și un sondaj propriu, „What Americans Really Want" (descrierea editurii).
-- **Întrebările cărții:** care sunt cele cinci lucruri pe care americanii le vor cel mai mult; ce vor în viața de zi cu zi, la serviciu, de la guvern și pentru familie; cum pot companiile să prospere înțelegându-le. Răspunsurile concrete (cele cinci dorințe) nu au putut fi verificate [neverificat aici].
+- **Întrebările cărții:** care sunt cele cinci lucruri pe care americanii le vor cel mai mult; ce vor în viața de zi cu zi, la serviciu, de la guvern și pentru familie; cum pot companiile să prospere înțelegându-le. Răspunsurile concrete (cele cinci dorințe) nu au putut fi verificate (neverificat).
 - **Ideea de lucru:** există o diferență între ce spun oamenii că vor și ce vor cu adevărat; cercetarea repetată, din „boxele de restaurant până în cabina de vot", o scoate la iveală.
 - **Lecții pentru campanie:** (1) cercetarea de pornire nu începe cu întrebări despre candidat, ci despre speranțele și fricile oamenilor; (2) fricile private (bani, sănătate, copii) explică votul mai bine decât opiniile declarate despre politică; (3) un sondaj de „dorințe" repetat la câteva luni arată dacă agenda campaniei se potrivește cu cea a orașului.
 - **Laudele de pe copertă** (pagina editurii): Barack Obama, la un focus grup PBS după dezbaterea democrată de la Howard University (28 iunie 2007): „When Frank Luntz invites you to talk to his focus group, you talk to his focus group." (când te invită Frank Luntz să vorbești cu focus grupul lui, vorbești). Newt Gingrich și David Frost sunt citați în `profil-si-doctrina.md`.
@@ -114,7 +114,7 @@ Documentul a fost scurs presei (Newsweek), iar The Independent l-a prezentat în
 
 #### Sfaturile anti-Occupy, 2011
 
-La reuniunea Asociației Guvernatorilor Republicani, Luntz s-a declarat „frightened to death" de impactul mișcării asupra felului în care americanii văd capitalismul. Relatarea Yahoo News (1 decembrie 2011), azi offline, enumera substituții precum „economic freedom" în loc de „capitalism", „hardworking taxpayers" în loc de „middle class", „job creators" în loc de antreprenori și formula de empatie „I get it" (înțeleg); lista nu a putut fi reverificată [neverificat aici]. Eticheta: ⚠️, pentru că înlocuiește discuția despre politici cu identități măgulitoare.
+La reuniunea Asociației Guvernatorilor Republicani, Luntz s-a declarat „frightened to death" de impactul mișcării asupra felului în care americanii văd capitalismul. Relatarea Yahoo News (1 decembrie 2011), azi offline, enumera substituții precum „economic freedom" în loc de „capitalism", „hardworking taxpayers" în loc de „middle class", „job creators" în loc de antreprenori și formula de empatie „I get it" (înțeleg); lista nu a putut fi reverificată (neverificat). Eticheta: ⚠️, pentru că înlocuiește discuția despre politici cu identități măgulitoare.
 
 #### Vocabularul pentru climă, 2019
 
@@ -220,7 +220,7 @@ Trusa are trei familii: instrumentele de cercetare (3.1), tehnicile de formulare
 - **De ce a mers:** arată de ce reacționează oamenii și cu ce cuvinte vorbesc ei înșiși despre problemă. Luntz insistă să-i audă personal: nu poate scrie un memoriu din focus grupul altcuiva.
 - **Consecințe și limite:** nu se poate generaliza (Mitofsky); participanții vocali domină; versiunea televizată devine spectacol.
 - **Eticheta:** ✅ cu consimțământ informat; ⚠️ dacă e prezentat public drept reprezentativ.
-- **Echivalentul legal în 2028:** grupuri recrutate de un institut sau prin rețele de voluntari, cu acord scris pentru înregistrare. Opiniile politice sunt date cu caracter special (art. 9 GDPR), deci consimțământul trebuie să fie explicit, transcrierile anonimizate, înregistrările șterse după analiză. Prudență: banii sau bunurile date alegătorilor în campanie pot fi interpretate drept cadouri electorale; grupurile se fac înainte de campania oficială, iar compensația de participare o plătește institutul, ca la orice studiu de piață ⚠️.
+- **Echivalentul legal în 2028:** grupuri recrutate de un institut sau prin rețele de voluntari, cu acord scris pentru înregistrare. Opiniile politice sunt date cu caracter special (art. 9 GDPR), deci consimțământul trebuie să fie explicit, transcrierile anonimizate, înregistrările șterse după analiză. Prudență ⚠️: banii sau bunurile date alegătorilor pot fi interpretate drept cadouri electorale. Grupurile se fac înainte de campania oficială; compensația pentru timpul acordat (dacă există) e modestă, la nivelul pieței de cercetare, nu depinde în niciun fel de vot, apare în contractul cu institutul și se raportează transparent ca cheltuială a campaniei. La orice dubiu, juristul campaniei cere punctul de vedere al Autorității Electorale Permanente.
 - **Apărarea:** când adversarul invocă „focus grupurile noastre arată...", cere numărul de participanți, felul recrutării și moderatorul; tratează afirmația ca anecdotă, nu ca sondaj.
 
 #### 3.1.2 Testarea cu manete (dial testing, „Instant Response")
@@ -231,7 +231,7 @@ Trusa are trei familii: instrumentele de cercetare (3.1), tehnicile de formulare
 - **Consecințe și limite:** măsoară cât de mult place un mesaj, nu cât convinge (vezi studiul Kalla et al. din partea 2.2); eșantioanele sunt mici; sala nu e țara.
 - **Eticheta:** ✅ pentru uz intern; ⚠️ când graficul e difuzat ca dovadă a victoriei.
 - **Echivalentul legal în 2028:** o variantă online (cursor pe ecran) printr-un institut, cu panel recrutat cu consimțământ; se testează discursul de lansare, clipurile de 30 de secunde și răspunsurile de dezbatere.
-- **Apărarea:** când un post TV arată „reacția în direct" favorabilă adversarului, întreabă cine era în sală; răspunde cu un sondaj publicat complet, cu metodologie (Legea 115/2015, art. 73).
+- **Apărarea:** când un post TV arată „reacția în direct" favorabilă adversarului, întreabă cine era în sală; amintește că legea cere ca anchetele pe stradă și televotul să nu fie prezentate drept reprezentative (Legea 115/2015, art. 73 alin. 2) și răspunde cu un sondaj publicat complet, cu metodologie (art. 73 alin. 1).
 
 #### 3.1.3 Eșantionul împărțit (split sample)
 
@@ -266,7 +266,7 @@ Trusa are trei familii: instrumentele de cercetare (3.1), tehnicile de formulare
 - **Ce este:** comunicarea se concentrează pe cei care pot fi mișcați, nu pe bază și nici pe adversarii fermi (dicționarul din 2009).
 - **De ce a mers:** resursele limitate merg acolo unde pot schimba un rezultat.
 - **Eticheta:** ✅ cu date agregate; ⛔ dacă se bazează pe profiluri individuale de opinie politică fără temei legal.
-- **Echivalentul legal în 2028:** zonele de persuasiune se identifică după rezultatele publice pe secții de votare și după sondaje pe categorii demografice; mesajul se difuzează întregului cartier, nu unor persoane fișate. Targetarea reclamelor politice cu date despre opinii politice este interzisă de Regulamentul (UE) 2024/900, iar Meta și Google nu mai vând reclame politice în UE din octombrie 2025.
+- **Echivalentul legal în 2028:** zonele de persuasiune se identifică după rezultatele publice pe secții de votare și după sondaje pe categorii demografice; mesajul se difuzează întregului cartier, nu unor persoane fișate. Targetarea reclamelor politice cu date despre opinii politice este interzisă de Regulamentul (UE) 2024/900, iar Meta (din 6 octombrie 2025) și Google nu mai difuzează reclame politice în UE.
 - **Apărarea:** dacă un adversar trimite mesaje care arată că „știe" opinia politică a unor oameni, sesizează Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP).
 
 #### 3.1.7 Dicționarul de limbaj
@@ -285,7 +285,7 @@ Trusa are trei familii: instrumentele de cercetare (3.1), tehnicile de formulare
 - **Cazul documentat:** MSNBC (2000), criticat de NCPP; renunțarea MSNBC în 2004; BBC Newsnight (2005), unde reacția grupului l-a transformat pe David Cameron în favorit.
 - **De ce a mers:** e dramatic, pare „vocea poporului" și poate crea avânt.
 - **Consecințe:** nereprezentativ; ușor de transformat în spectacol; poate fabrica o impresie de majoritate.
-- **Eticheta:** ⚠️ ca format media; ⛔ dacă „alegătorii obișnuiți" sunt de fapt oameni ai campaniei prezentați fals.
+- **Eticheta:** ⚠️ ca format media; ⛔ dacă „alegătorii obișnuiți" sunt de fapt oameni ai campaniei prezentați fals sau dacă grupul e prezentat drept reprezentativ (Legea 115/2015, art. 73 alin. 2).
 - **Echivalentul legal în 2028:** campania nu produce „focus grupuri independente" pentru televiziune; candidatul se pregătește pentru formatele televiziunilor cu replici scurte, care pot fi „momentul" serii.
 - **Apărarea:** întreabă televiziunea cum a recrutat grupul și publică întrebarea dacă nu răspunde.
 
@@ -470,7 +470,7 @@ Tehnicile de mai jos sunt documentate în munca lui Luntz sau în tradiția din 
 #### 3.3.8 Identitatea măgulitoare care dezbină
 
 - **Ce este:** publicul-țintă e numit cu o etichetă flatantă, opusă implicit unui grup „rău".
-- **Cazul:** „hardworking taxpayers" în locul lui „middle class" (relatarea din 2011 [neverificat aici]).
+- **Cazul:** „hardworking taxpayers" în locul lui „middle class" (relatarea din 2011 (neverificat)).
 - **De ce a mers:** oamenii adoptă etichetele care îi laudă.
 - **Consecințe:** mobilizează grupul măgulit, dar îi pierde pe cei excluși; un primar guvernează pentru tot orașul, iar eticheta i se întoarce împotrivă la primul conflict.
 - **Eticheta:** ⚠️ când împarte orașul în „noi, cei care muncim" și „ei, asistații".
@@ -493,7 +493,7 @@ Tehnicile de mai jos sunt documentate în munca lui Luntz sau în tradiția din 
 - **Cazul:** „60% pentru fiecare punct" (1994), cenzura AAPOR din 1997.
 - **De ce a mers:** cifra creează impresia de majoritate și efectul de turmă.
 - **Consecințe:** cenzura AAPOR a rămas în biografia lui, deși Luntz a spus mai târziu că a făcut bani de pe urma episodului (Salon, 2000).
-- **Eticheta:** ⚠️ ca afirmație vagă internă; ⛔ ca sondaj publicat fără informațiile cerute de Legea 115/2015, art. 73 (și orice prezentare în ultimele 48 de ore, art. 74).
+- **Eticheta:** ⚠️ ca afirmație vagă internă; ⛔ ca sondaj prezentat fără informațiile cerute de Legea 115/2015, art. 73 alin. (1): institutul, perioada și metodologia, eșantionul și marja maximă de eroare, cine l-a solicitat și cine l-a plătit (plus interdicția din ultimele 48 de ore dinaintea votului, art. 74). Ambele articole stau în capitolul despre campania audiovizuală; Consiliul Național al Audiovizualului emite pentru fiecare scrutin decizii cu detalii.
 - **Echivalentul legal în 2028:** publici doar sondaje complete: institut, perioadă, metodă, eșantion, marjă, cine a comandat și cine a plătit.
 - **Apărarea:** cele cinci întrebări de control; dacă lipsesc răspunsurile, îl numești public propagandă și sesizezi biroul electoral și Consiliul Național al Audiovizualului.
 
@@ -522,7 +522,7 @@ Tehnicile de mai jos sunt documentate în munca lui Luntz sau în tradiția din 
 - **Ce este:** o întrebare care strecoară un fapt neprobat ca premisă.
 - **Cazul:** structura clasică a sondajelor-capcană (Wikipedia) și a întrebărilor de dezbatere de tipul „de ce ați ascuns...".
 - **De ce a mers:** orice răspuns dat în cadrul întrebării acceptă tacit premisa, iar contestarea premisei poate părea o eschivă.
-- **Consecințe:** dacă premisa e falsă, atacatorul riscă răspunderea civilă pentru afirmații defăimătoare și pierderea credibilității în fața moderatorului și a presei.
+- **Consecințe:** dacă premisa e falsă, atacatorul riscă răspunderea civilă pentru afirmații defăimătoare și pierderea credibilității în fața moderatorului și a presei; în emisiunile electorale, candidații sunt obligați să probeze acuzațiile cu incidență penală sau morală aduse altui candidat (Legea 115/2015, art. 71 alin. 2 lit. c).
 - **Eticheta:** ⚠️; ⛔ când premisa e falsă și defăimătoare.
 - **Echivalentul legal în 2028:** întrebarea retorică cu premisă adevărată și documentată (3.2.8).
 - **Apărarea:** numești presupoziția („întrebarea presupune ceva fals; faptele sunt acestea") și refuzi să răspunzi în cadrul ei.
@@ -581,4 +581,4 @@ Tehnicile de mai jos sunt documentate în munca lui Luntz sau în tradiția din 
 
 Luntz lucrează „în amonte" de targetare: produce cuvintele, iar alte firme decid cine le primește. Mașina americană are cinci piese: fișierul public de alegători, datele cumpărate de la brokeri și atașate fiecărui nume, scorurile modelate pentru fiecare alegător, instrumentele platformelor care transformă o listă în public pentru reclame și testarea masivă a mesajelor; Luntz ține de ultima piesă. Mașina e legală în SUA pentru că lipsesc regulile: nu există o lege federală generală a datelor. Cazul-limită este Cambridge Analytica, care a obținut date despre până la 87 de milioane de utilizatori Facebook și a promis targetare după profil psihologic; autoritatea britanică ICO a găsit metode standard și o acuratețe mult mai mică decât cea pretinsă. Cercetarea recentă arată că personalizarea fină aduce puțin peste un mesaj bun adresat câtorva grupuri mari (Tappin și colegii, 2023; Hackenburg și Margetts, 2024), adică exact terenul lui Luntz: calitatea formulării (dosarele `14-industria-datelor-campanii-sua` și `messina` ale echipei).
 
-În România, în 2028, versiunea americană nu e disponibilă legal: opiniile politice sunt date cu caracter special (art. 9 GDPR), Regulamentul 2024/900 interzice targetarea reclamelor politice cu astfel de date și cere consimțământ explicit separat, iar Meta și Google nu mai vând reclame politice în UE. În aprilie 2025, Autoritatea Electorală Permanentă a trimis la ANSPDCP plângerile privind scrisorile personalizate trimise de AUR pensionarilor, iar în 2026 ANSPDCP a amendat AUR, pentru campania din 2025, pentru că nu a răspuns unei cereri de acces la date (baza de cunoștințe a echipei). Echivalentul legal al metodei Luntz ✅: testezi formulările pe eșantioane reprezentative prin institut, apoi le difuzezi tuturor, adaptate pe cartiere și pe canale (afiș, ușă, presa locală, pagini proprii), nu pe profiluri individuale; listele proprii (voluntari, abonați la newsletter) se construiesc doar cu consimțământ.
+În România, în 2028, versiunea americană nu e disponibilă legal: opiniile politice sunt date cu caracter special (art. 9 GDPR), Regulamentul 2024/900 interzice targetarea reclamelor politice cu astfel de date și cere consimțământ explicit separat, iar Meta și Google nu mai vând reclame politice în UE. La 25 aprilie 2025, Autoritatea Electorală Permanentă a anunțat că trimite la ANSPDCP sesizările privind scrisorile personalizate trimise de candidatul AUR George Simion (Digi24). Separat, la 3 februarie 2026, ANSPDCP a anunțat o amendă de 5.089 lei (circa 1.000 de euro) pentru AUR, după plângerea unei persoane care primise o scrisoare electorală personalizată în campania prezidențială din 2025: partidul nu răspunsese cererii ei de acces la date, de ștergere și de opoziție (comunicatul ANSPDCP). Rezultatul unei eventuale anchete mai largi despre sursa adreselor nu a fost găsit (neverificat). Echivalentul legal al metodei Luntz ✅: testezi formulările pe eșantioane reprezentative prin institut, apoi le difuzezi tuturor, adaptate pe cartiere și pe canale (afiș, ușă, presa locală, pagini proprii), nu pe profiluri individuale; listele proprii (voluntari, abonați la newsletter) se construiesc doar cu consimțământ.

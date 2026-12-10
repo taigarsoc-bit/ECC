@@ -4,7 +4,7 @@ Al treilea fișier din dosarul agentului `carville`: cum lucrează camera de ră
 
 Ipoteze de lucru, de reverificat când apar actele oficiale:
 
-- **Sistemul de vot:** primarul e ales într-un singur tur, cu majoritate relativă. Senatul a respins la 2 iunie 2026 proiectul pentru două tururi, iar Camera Deputaților are ultimul cuvânt. Fără al doilea tur, o criză din ultima săptămână nu mai poate fi reparată.
+- **Sistemul de vot:** primarul e ales într-un singur tur, cu majoritate relativă. Potrivit modulelor 06 și 15 ale echipei, Senatul a respins la 2 iunie 2026 proiectul pentru două tururi, iar Camera Deputaților are ultimul cuvânt (votul final nu a fost găsit). Fără al doilea tur, o criză din ultima săptămână nu mai poate fi reparată.
 - **Calendarul:** campania oficială începe cu 30 de zile înainte de vot și se încheie sâmbătă la ora 7:00 (Legea 115/2015). Ultima zi pentru orice răspuns public e vineri.
 - **Canalele:** Meta și Google nu mai vând reclame politice în UE din octombrie 2025, deci răspunsul rapid se sprijină pe canale proprii, presă locală și oameni care vorbesc în nume propriu.
 - **Materialele:** cele plătite poartă identificarea mandatarului financiar și codul unic atribuit de AEP; din 2 august 2026, conținutul de tip deepfake trebuie etichetat (AI Act, art. 50).
@@ -83,7 +83,7 @@ Exemplele folosesc un oraș fictiv, „Orașul X”, cu un primar în funcție d
 > 3. Ținta: nu atacăm omul, care e simpatic și cunoscut. Atacăm deciziile: contractele atribuite direct, investițiile întârziate, impozitele crescute (cifrele exacte, din hotărârile consiliului, sunt în anexă).
 > 4. Vulnerabilitățile noastre sunt cunoscute și le spunem noi, în prima săptămână, cu documentele publicate.
 > 5. Orice atac care prinde primește răspuns în aceeași zi, cu document. Orice idee nouă trece prin cele trei rânduri.
-> 6. Nu ne relaxăm dacă sondajul ne arată în față. Câștigăm sâmbătă la ora 7:00, nu înainte.
+> 6. Nu ne relaxăm dacă sondajul ne arată în față. Campania se încheie sâmbătă la ora 7:00, dar câștigăm abia duminică seara, la numărare.
 
 ### Exemplul 2: panoul cu trei rânduri și cutia mesajului
 

@@ -23,7 +23,7 @@ Lista surselor consultate pentru dosarul `rove`. Nota de metodă: bugetul comun 
 
 - [Discursul de victorie al lui George W. Bush din 3 noiembrie 2004, în arhiva Casei Albe](https://georgewbush-whitehouse.archives.gov/news/releases/2004/11/20041103-3.html)
 - [Prelegerea lui Karl Rove de la Universitatea Utah (13 noiembrie 2002), publicată de History News Network](https://historynewsnetwork.org/article/1529)
-- [Istoria orală a lui David Plouffe, Miller Center (citată pentru remarca despre Rove)](https://millercenter.org/the-presidency/presidential-oral-histories/david-plouffe-oral-history)
+- [Istoria orală a lui David Plouffe, Miller Center (citată pentru nucleul restrâns al echipei Bush; fraza despre cerc îi aparține lui Plouffe)](https://millercenter.org/the-presidency/presidential-oral-histories/david-plouffe-oral-history)
 
 ### Presă
 
@@ -41,6 +41,9 @@ Lista surselor consultate pentru dosarul `rove`. Nota de metodă: bugetul comun 
 - [Wikipedia: alegerile prezidențiale americane din 2004](https://en.wikipedia.org/wiki/2004_United_States_presidential_election)
 - [Wikipedia: alegerile prezidențiale americane din 1896](https://en.wikipedia.org/wiki/1896_United_States_presidential_election)
 - [Wikipedia: alegerile pentru guvernator în Texas, 1998](https://en.wikipedia.org/wiki/1998_Texas_gubernatorial_election)
+- [Wikipedia: alegerile pentru guvernator în Texas, 1994](https://en.wikipedia.org/wiki/1994_Texas_gubernatorial_election)
+- [Wikipedia: alegerile pentru Primăria Generală a Capitalei, 2025](https://en.wikipedia.org/wiki/2025_Bucharest_mayoral_election)
+- [Wikipedia: referendumul constituțional din România, 2018](https://en.wikipedia.org/wiki/2018_Romanian_constitutional_referendum)
 - [Wikipedia: Swift Vets and POWs for Truth](https://en.wikipedia.org/wiki/Swift_Vets_and_POWs_for_Truth)
 - [Wikipedia: afacerea Plame](https://en.wikipedia.org/wiki/Plame_affair)
 - [Wikipedia: demiterea procurorilor federali din 2006](https://en.wikipedia.org/wiki/2006_dismissal_of_U.S._attorneys)
@@ -80,3 +83,9 @@ Lista surselor consultate pentru dosarul `rove`. Nota de metodă: bugetul comun 
 8. [Articolul Cillizza din 2007 despre mașinăria de mobilizare](https://www.nbcnews.com/id/wbna19604809) — ce a rămas după 2004.
 9. „Bush's Brain” (James Moore și Wayne Slater, 2003) — perspectiva critică a jurnaliștilor din Texas ([fișa Wikipedia](https://en.wikipedia.org/wiki/Bush%27s_Brain)).
 10. [Interviul cu Thomas Edsall](https://www.pbs.org/wgbh/pages/frontline/shows/architect/interviews/edsall.html) — critica strategiei bazei și a polarizării.
+
+## Notă de verificare
+
+- Data: 10 decembrie 2026; 42 de afirmații verificate direct pe sursă (Frontline, Wikipedia, NBC/Washington Post, Kirkus, Open Library, arhiva Casei Albe, History News Network, Miller Center), fără motor de căutare, al cărui buget era epuizat.
+- Corecturi principale: fraza „If you want to add somebody...” îi aparține lui Plouffe, nu lui Rove; citatul Esquire „the most powerful presidential adviser in a century” și aprecierea lui Rove din *Boogie Man* au fost scoase ca neverificate; citatul lui Edsall despre cluburi și biserici și cel al lui Milbank au fost aduse la forma exactă; Bush 1994 confirmat la 53,48%; prezența la Primăria Capitalei 2025 corectată la 32,6% (1.807.213 înscriși).
+- Rămân îndoielnice: „I'm entitled to THE math” (2006), formularea exactă a remarcii despre 4 milioane de evanghelici, conducerea zilnică a 72-Hour Task Force, cifrele One Nation din 2026 (doar Wikipedia), lecțiile cursului MasterClass și articolele de reglementare românești, care se reverifică pe legea în vigoare în 2028.

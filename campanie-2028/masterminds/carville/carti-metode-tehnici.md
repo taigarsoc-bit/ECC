@@ -4,7 +4,7 @@ Fișier de studiu pentru agentul `carville`. Cuprinde: (a) cărțile lui; (b) lu
 
 Legenda etichetelor: ✅ legal și etic · ⚠️ legal, dar riscant sau zonă gri (cu explicație) · ⛔ ilegal în România sau în UE (doar ca știință și apărare).
 
-Cum au fost construite rezumatele. Cărțile nu au putut fi citite integral, din cauza drepturilor de autor. Datele bibliografice provin din fișele Bibliotecii Congresului SUA (LoC) și din Open Library. Rezumatele se bazează pe cuprinsuri, pe descrierile editorilor și pe fragmentele puse la dispoziție de editori prin LoC, pe un fragment din *All's Fair* publicat de *Newsweek* (1994), pe Wikiquote și pe presa citată de Wikipedia. Unde conținutul unui capitol nu a putut fi verificat, textul o spune. Aplicațiile pentru campania din 2028 sunt marcate ca aplicații, nu ca idei ale autorului. În această rundă nu s-au putut face căutări web, așa că lista de cărți a fost verificată prin catalogul Open Library al autorului: după 2016 nu apare nicio carte nouă (neconfirmat prin alte surse).
+Cum au fost construite rezumatele. Cărțile nu au putut fi citite integral, din cauza drepturilor de autor. Datele bibliografice provin din fișele Bibliotecii Congresului SUA (LoC) și din Open Library. Rezumatele se bazează pe cuprinsuri, pe descrierile editorilor și pe fragmentele puse la dispoziție de editori prin LoC, pe un fragment din *All's Fair* publicat de *Newsweek* (1994), pe Wikiquote și pe presa citată de Wikipedia. Unde conținutul unui capitol nu a putut fi verificat, textul o spune. Aplicațiile pentru campania din 2028 sunt marcate ca aplicații, nu ca idei ale autorului. Lista de cărți a fost verificată prin catalogul Open Library al autorului și prin lista de pe Wikipedia (citită la 10 decembrie 2026): după 2016 nu apare nicio carte nouă scrisă de el.
 
 ## (a) Cărțile lui
 
@@ -21,7 +21,7 @@ Cum au fost construite rezumatele. Cărțile nu au putut fi citite integral, din
 | 9 | *It's the Middle Class, Stupid!* | 2012 | Blue Rider Press | Stan Greenberg |
 | 10 | *Love & War: Twenty Years, Three Presidents, Two Daughters & One Louisiana Home* | 2014 (LoC: [2013]) | Blue Rider Press | Mary Matalin |
 | 11 | *We're Still Right, They're Still Wrong: The Democrats' Case for 2016* | 2016 | Blue Rider Press | Ryan Jacobs |
-| 12 | *Long Shot: A Soldier, a Senator, a Serious Sin, an Epic Louisiana Election* | 2016 | neverificată | Tyler Bridges și Jeremy Alford (autori principali); Carville și Matalin apar în fișă ca autori secundari |
+| 12 | *Long Shot: A Soldier, a Senator, a Serious Sin, an Epic Louisiana Election* | 2016 | The Lisburn Press | Tyler Bridges și Jeremy Alford (autori principali); Carville și Matalin apar în fișă alături de ei |
 | — | *Lu and the Swamp Ghost* (carte pentru copii) | 2004 | Atheneum Books for Young Readers | Patricia C. McKissack; ilustrații de David Catrow |
 
 ### 1. *All's Fair: Love, War, and Running for President* (1994)
@@ -30,9 +30,9 @@ Cum au fost construite rezumatele. Cărțile nu au putut fi citite integral, din
 - **Despre ce e:** campania prezidențială din 1992, povestită alternativ de doi strategi din tabere opuse: el pentru Clinton, ea pentru Bush. Este și povestea relației lor. *Newsweek* a publicat un fragment în septembrie 1994, scris aproape în întregime din perspectiva lui Matalin.
 - **Ce se poate verifica din fragment și din citatele publice:**
   - Matalin spune că a fost atrasă de un profil din *The Wall Street Journal* (1990) în care Carville declara: „It's hard for somebody to hit you when you've got your fist in their face.” (E greu să te lovească cineva când îi ții pumnul în față.) Este formula lui despre ofensivă ca apărare.
-  - Episodul faxului despre „sleaze” (lipsa de moralitate a lui Clinton), pentru care Matalin a fost criticată public. Carville a comentat: „She's an A-plus operative who pulled a C-minus stunt.” (E un agent de nota zece care a făcut o cascadorie de nota cinci.)
+  - Episodul faxului de atac al lui Matalin împotriva lui Clinton, criticat public pentru că Bush promisese o campanie fără „sleaze” (murdărie). Fragmentul redă apărarea dată reporterilor, atribuită de obicei lui Carville: „She's an A-plus operative who pulled a C-minus stunt.” (E un agent de nota zece care a făcut o cascadorie de nota cinci.)
   - Ritmul campaniei: nopți nedormite și tensiunea dintre loialitatea profesională și cea personală.
-  - Maxima despre campaniile care vorbesc de „mobilizarea bazei” (p. 207, după Wikiquote) și o maximă despre adversarul care se îneacă și căruia îi arunci o nicovală. Wikiquote o atribuie cărții, dar pagina nu a putut fi verificată.
+  - Maxima despre campaniile care vorbesc de „mobilizarea bazei” (p. 207, după Wikiquote) și maxima „When your opponent is drowning, throw the son of a bitch an anvil” (când adversarul se îneacă, aruncă-i o nicovală), atribuită cărții de Wikiquote fără pagină.
 - **Lecții pentru campanie (aplicații):**
   - Adversarul este și el o echipă, cu îndoieli, oboseală și greșeli; camera de război trebuie să-i urmărească tiparele.
   - Un atac personal lansat de un strateg, nu de candidat, poate deveni el însuși știrea, iar tabăra atacată câștigă simpatie.
@@ -54,7 +54,7 @@ Cum au fost construite rezumatele. Cărțile nu au putut fi citite integral, din
 
 ### 4. *Stickin': The Case for Loyalty* (2000)
 
-- **Date:** James Carville; New York: Simon & Schuster, 2000; 222 de pagini.
+- **Date:** James Carville; New York: Simon & Schuster, 2000; 222 de pagini. Fișa și descrierea editorului îl dau ca unic autor; Wikipedia îl trece greșit pe Begala drept coautor.
 - **Despre ce e:** un elogiu al loialității, scris de un om acuzat că i-a fost loial lui Clinton până la capăt. Descrierea editorului pornește de la vorba că, dacă vrei un prieten la Washington, ar trebui să-ți cumperi un câine, și opune Washingtonul restului Americii, unde loialitatea e prețuită.
 - **Cuprins (verificat):** „Why I Stuck with Bill Clinton”, „Sticking Together”, „Sticking It to My Enemies”, „Drawing the Line”, capitole despre familie, prieteni, Dumnezeu, țară și politică, „Loyalty Oaths, Hitler, and McCarthy”, „The Traitors? Hall of Shame” (galeria rușinii), apoi secțiuni despre sport (Jackie Robinson și Pee Wee Reese), afaceri (loialitatea față de mărci), arte (Shakespeare, *The Sopranos*), „Louisiana Loyalty Lunch” și „War: The Ultimate Test”. Potrivit editorului, cartea conține și rețete.
 - **Idei-cheie:** loialitatea este capital politic; are limite („Drawing the Line”, trasarea liniei); trădarea se ține minte.
@@ -150,7 +150,7 @@ Cum au fost construite rezumatele. Cărțile nu au putut fi citite integral, din
 
 ### 12. *Long Shot* (2016)
 
-- **Date:** Tyler Bridges și Jeremy Alford (autori principali), cu numele lui Carville și Matalin în fișa cărții; natura contribuției lor și editura nu au putut fi verificate.
+- **Date:** Tyler Bridges și Jeremy Alford (autori principali), cu numele lui Carville și Matalin în fișa cărții; The Lisburn Press, 17 noiembrie 2016 (Open Library). Natura contribuției lui Carville și Matalin nu a putut fi verificată.
 - **Despre ce e (context din memorie, neverificat în această rundă):** alegerile pentru guvernator din Louisiana, 2015. Democratul John Bel Edwards, fost ofițer de armată, l-a învins pe senatorul republican David Vitter, într-un stat dominat de republicani. Subtitlul („a Serious Sin”) trimite la scandalul din 2007, când Vitter și-a recunoscut public un „păcat foarte grav” după apariția numelui său în dosarul unei rețele de prostituție.
 - **Lecții pentru campanie (aplicații):** un candidat al unui partid nepopular local poate câștiga dacă face alegerea despre persoane și caracter, nu despre etichete naționale. Pentru un primar din România, cu un partid care are vot slab în acel județ, aceasta este una dintre cele mai utile lecții.
 
@@ -192,14 +192,14 @@ Carte ilustrată, scrisă cu Patricia C. McKissack, ilustrată de David Catrow (
 ### Istorie orală, interviuri, podcast, cursuri
 
 - **Istoria orală a lui Harris Wofford (Miller Center, Universitatea Virginia).** Sursă primară pentru alegerea lui Carville în 1986 și pentru campania din 1991. Wofford îl descrie drept „a wild man” (un om dezlănțuit), dominator, iar pe Begala drept mai colegial.
-- **Podcastul *Politics War Room with James Carville & Al Hunt*.** Apare din 2019; în decembrie 2026, pagina Apple Podcasts lista 401 episoade. În episoadele din toamna lui 2026 apare constant Mark McKinnon, fost strateg media al lui George W. Bush; printre invitați: David Axelrod, Doug Sosnik, John Della Volpe.
-- **Cursuri:** catedrele de la Tulane (din 2008) și LSU (din 2018). Un curs MasterClass despre strategie de campanie, ținut împreună cu Karl Rove, nu a putut fi verificat (pagina a refuzat accesul).
+- **Podcastul *Politics War Room with James Carville & Al Hunt*.** Apare din 2019; în decembrie 2026, pagina Apple Podcasts lista 401 episoade. Din octombrie 2026, Mark McKinnon, fost strateg media al lui George W. Bush, apare în fiecare episod; printre invitați: David Axelrod, Doug Sosnik, John Della Volpe, Judd Legum, Ana Marie Cox.
+- **Cursuri:** Northern Virginia Community College (2005), Tulane (din 2008) și LSU (din 2018). Un curs MasterClass despre strategie de campanie, ținut împreună cu Karl Rove (neverificat: pagina a refuzat accesul).
 
 ### Studii și critici
 
 - **Organizarea din 1992.** Wikipedia rezumă analizele unor teoreticieni ai organizațiilor: campania a îmbinat informalitatea cu obiective clare, ceea ce a permis o „creativitate structurată”. Sursa originală nu a fost citită.
 - **„Americanizarea” campaniilor.** Termenul folosit în Israel în 1999 pentru metodele aduse de Carville, Greenberg și Shrum. Un articol *Politico* din 2009 despre consultanții americani din străinătate îl citează pe Carville. Nu am găsit, în limitele acestei runde, un studiu academic dedicat exclusiv lui.
-- **Critica din stânga:** *The New Republic*, „The Obsolete Politics of James Carville” (2020): strategia lui, centrată pe clasa muncitoare albă și pe respingerea temelor culturale de stânga, ar fi depășită.
+- **Critica din stânga:** *The New Republic*, Ed Burmila, „The Obsolete Politics of James Carville” (10 februarie 2020): strategia lui, centrată pe clasa muncitoare albă și pe respingerea temelor culturale de stânga, ar fi depășită.
 - **Critica din dreapta și din presă:** profilul Knight Ridder din 1991 („democrații și-au găsit un Lee Atwater”) și criticile la adresa onorariilor și a conflictelor de interese (Palantir, reclame comerciale).
 
 ## (c) Trusa completă
@@ -267,7 +267,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 ### T8. Pre-răspunsul și inocularea ✅
 
 - **Ce este:** spui tu primul vestea proastă, în cadrul tău, înainte s-o spună adversarul.
-- **Caz:** interviul soților Clinton la *60 Minutes*, după Super Bowl (26 ianuarie 1992). Recunoașterea generală a problemelor din căsnicie a scos din acuzațiile Flowers efectul de dezvăluire. Un al doilea exemplu, din memorie și neverificat în această rundă: în dezbaterea din 11 octombrie 1992, Bush i-a pus la îndoială patriotismul lui Clinton, iar Clinton avea pregătită replica despre tatăl lui Bush, senatorul Prescott Bush, care se opusese lui Joe McCarthy.
+- **Caz:** interviul soților Clinton la *60 Minutes*, după Super Bowl (26 ianuarie 1992). Recunoașterea generală a problemelor din căsnicie a scos din acuzațiile Flowers efectul de dezvăluire. Un al doilea exemplu, verificat în transcrierea oficială: în dezbaterea din 11 octombrie 1992, la acuzația de lipsă de patriotism, Clinton a răspuns: „Your father was right to stand up to Joe McCarthy, you were wrong to attack my patriotism.” (Tatăl dumneavoastră, senatorul Prescott Bush, a avut dreptate să i se opună lui Joe McCarthy; dumneavoastră ați greșit atacându-mi patriotismul.)
 - **De ce a mers:** spusă de tine, vestea e o recunoaștere; spusă de adversar, aceeași veste e o dezvăluire.
 - **Echivalent în 2028:** lista vulnerabilităților rezultată din autoverificare (T11) devine un calendar: ce se spune, când, unde și cum. Exemplu: un litigiu vechi al firmei familiei se explică într-un interviu local în prima săptămână, cu documentele publicate.
 - **Apărare:** dacă adversarul s-a inoculat deja, nu repeta atacul. Mută-l pe consecințele de azi.
@@ -275,7 +275,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 ### T9. Reintroducerea biografică ✅
 
 - **Ce este:** după ce adversarul ți-a definit candidatul, refaci prima impresie printr-o poveste de viață.
-- **Caz (din memorie, neverificat în această rundă):** în primăvara lui 1992, sondajele arătau că alegătorii îl știau pe Clinton aproape numai din scandaluri. Campania a răspuns cu un proiect de reintroducere, iar la convenția din iulie a prezentat filmul biografic *The Man from Hope*.
+- **Caz (neverificat):** în primăvara lui 1992, sondajele arătau că alegătorii îl știau pe Clinton aproape numai din scandaluri. Campania a răspuns cu un proiect de reintroducere, iar la convenția din iulie a prezentat filmul biografic *The Man from Hope*.
 - **De ce a mers:** alegătorii votează oameni, iar o biografie cu muncă și pierderi creează empatie.
 - **Echivalent în 2028:** un film de două–trei minute și o broșură: de unde vine candidatul, ce a construit, ce a pierdut, de ce candidează. Fiecare afirmație e verificabilă, fără nicio exagerare despre diplome sau carieră, pentru că adversarul le va verifica.
 - **Apărare:** confrunți povestea cu documentele publice: declarațiile de avere și de interese, firmele, hotărârile votate.
@@ -283,8 +283,8 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 ### T10. Testarea mesajului ✅
 
 - **Ce este:** ideile se testează pe alegători, prin grupuri de discuție (focus groups) și sondaje, înainte să devină reclame.
-- **Caz:** replica despre doctor și avocat (Wofford, 1991). Carville a respins-o la început, apoi a testat-o, iar reclama a fost filmată într-un cabinet medical. În Bolivia (2002), GCS a lucrat cu grupuri de discuție, filmate în *Our Brand Is Crisis*.
-- **De ce a mers:** instinctul strategului poate greși, iar testarea a salvat cea mai bună idee a campaniei.
+- **Caz:** replica despre doctor și avocat (Wofford, 1991). Carville a respins la început cadrul ei constituțional ca „academic and theoretical”; Wofford a testat fraza în fața a zeci de publicuri (afaceri, sindicate, biserici), unde a prins cel mai bine, iar abia apoi a ajuns în reclame. În Bolivia (2002), GCS a lucrat cu grupuri de discuție, filmate în *Our Brand Is Crisis*.
+- **De ce a mers:** instinctul strategului poate greși, iar testarea pe public real a salvat cea mai bună idee a campaniei.
 - **Echivalent în 2028:** două–trei grupuri de discuție cu câte 8–10 alegători nehotărâți, recrutați cu acord scris, și un sondaj cu eșantion împărțit (split sample) pentru două formulări. Datele personale ale participanților se șterg după analiză.
 - **Apărare:** testează și atacurile probabile ale adversarului, ca să știi din timp care dintre ele prind.
 
@@ -358,7 +358,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 ### T19. Eticheta falsă ⛔
 
 - **Ce este:** lipești adversarului o etichetă ideologică pe care nu și-a asumat-o.
-- **Caz:** 2022: o reclamă a super PAC-ului Penn Progress, condus de Carville, îl numea pe John Fetterman „self-described democratic socialist”. FactCheck.org a arătat că e fals, un post TV din Philadelphia a oprit difuzarea, iar Fetterman a câștigat primarele.
+- **Caz:** 2022: o reclamă a super PAC-ului Penn Progress, promovat și condus de Carville, îl numea pe John Fetterman „self-described democratic socialist”. FactCheck.org a arătat că e fals, postul WPVI din Philadelphia a oprit difuzarea, iar Fetterman a câștigat primarele.
 - **De ce e ⛔:** eticheta falsă e o afirmație de fapt neadevărată, iar un vehicul de cheltuieli din afara campaniei e ilegal în România (T26).
 - **Echivalent în 2028:** contrastul pe pozițiile reale ale adversarului, citate exact, cu data și sursa.
 - **Apărare:** verificarea faptelor, publicată imediat, cu citatul complet; cerere de retragere către televiziuni și platforme; atacul devine dovada că adversarul minte.
@@ -366,7 +366,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 ### T20. Brandul crizei și reclama de vinovăție ⚠️
 
 - **Ce este:** construiești o stare de criză care cere un om cu experiență și pui o suferință concretă pe seama adversarului.
-- **Caz:** Bolivia, 2002: sloganul „Bolivia sí puede”, cadrul crizei și reclama care îl făcea pe primarul Manfred Reyes Villa responsabil pentru diareea copiilor din Cochabamba. Sánchez de Lozada a ieșit primul, cu 22,46%, dar a demisionat în octombrie 2003, după zeci de morți în reprimarea protestelor.
+- **Caz:** Bolivia, 2002: sloganul „Bolivia sí puede”, cadrul crizei și reclama care îl făcea pe primarul Manfred Reyes Villa responsabil pentru diareea copiilor din Cochabamba (Wikipedia, după teza lui Miguel Centellas, 2007). Sánchez de Lozada a ieșit primul, cu 22,46%, dar a demisionat la 17 octombrie 2003, după 65 de civili uciși în reprimarea protestelor (cifra oficială).
 - **De ce a mers:** frica mobilizează, iar o vină concretă se reține ușor.
 - **De ce e ⚠️:** apelul la frică e legal când problema e reală, dar exagerarea erodează încrederea. Vina atribuită fără legătură cauzală dovedită trece în ⛔, ca afirmație falsă.
 - **Echivalent în 2028:** problemele reale se descriu cu cifre (datoria orașului, avariile rețelei de apă) și cu o soluție, iar responsabilitatea se atribuie doar pentru decizii documentate.
@@ -375,7 +375,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 ### T21. Foile de atac anonime ⛔
 
 - **Ce este:** materiale de atac fără autor asumat, distribuite discret.
-- **Cazuri:** 1972: „hate sheets” împărțite prin magazine pentru Ossie Brown. Columbia, 2010: pliante strecurate noaptea sub uși, care anunțau sfârșitul programelor sociale dacă Santos pierdea; atribuirea lor strategiei la care a contribuit Carville e nesigură, iar sursele originale nu mai sunt accesibile.
+- **Cazuri:** 1972: „hate sheets” împărțite prin magazine pentru Ossie Brown. Columbia, 2010: pliante strecurate noaptea sub uși, care anunțau sfârșitul programelor sociale dacă Santos pierdea; Wikipedia le pune pe seama strategiei la care a contribuit Carville, citând un articol *Colombia Reports* disponibil acum doar în arhivă (atribuire de mâna a doua).
 - **De ce e ⛔:** în România, materialele electorale plătite poartă identificarea mandatarului financiar și codul unic atribuit de AEP. Anonimatul, frica și falsul înseamnă trei încălcări deodată.
 - **Echivalent în 2028:** fluturași asumați, cu fapte verificabile, distribuiți în perioada de campanie.
 - **Apărare:** fotografiezi și strângi exemplarele, sesizezi biroul electoral și poliția, anunți public cu dovezi și îi ceri adversarului să se delimiteze.
@@ -383,7 +383,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 ### T22. Discreditarea acuzatorului și a anchetatorului ⚠️/⛔
 
 - **Ce este:** muți discuția de la faptă la motivele și la credibilitatea celui care acuză.
-- **Cazuri:** Flowers, 1992 („cash for trash”, cei 175.000 de dolari de la tabloide, sugestia că înregistrările erau trucate); în 1998, Clinton a recunoscut relația sub jurământ, iar procesul Flowers contra Carville a fost respins definitiv în 2006. Paula Jones (1994) și fraza despre „trailer park” atribuită lui Carville în 1996–1997. Atacul asupra procurorului Starr (1998).
+- **Cazuri:** Flowers, 1992 („cash for trash”, cei 175.000 de dolari de la tabloide); în 1998, la *Larry King Live*, Carville a afirmat că CNN ar fi constatat că înregistrarea era trucată. Tot în 1998, Clinton a recunoscut relația sub jurământ. În procesul Flowers contra Carville, Circuitul 9 a redeschis în 2002 capetele de cerere legate de afirmația despre „trucare” (frazele „trash” și „garbage” au fost considerate hiperbolă), dar cazul a fost respins în 2004, decizie confirmată în 2006. Paula Jones (1994) și fraza lui Carville despre „trailer park”. Atacul asupra procurorului Starr (1998).
 - **De ce a mers pe termen scurt:** a schimbat subiectul.
 - **De ce e ⚠️/⛔:** un conflict de interese real al acuzatorului (a fost plătit) se poate arăta legal. Afirmația falsă că probele sunt trucate e ⛔, iar disprețul de clasă e ⚠️: legal, dar se întoarce împotriva ta. Pe termen lung, adevărul iese.
 - **Echivalent în 2028:** răspunzi pe fond, cu documente. Un conflict de interese al acuzatorului se arată cu dovezi, fără epitete. Instituțiile (parchetul, DNA, Curtea de Conturi) nu se atacă.
@@ -420,7 +420,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 - **Ce este:** o organizație separată de campanie, care cheltuiește pentru candidat sau împotriva adversarului.
 - **Caz:** super PAC-urile americane, inclusiv Penn Progress (2022), condus de Carville.
 - **De ce e ⛔ în România:** toate cheltuielile pentru un candidat trec prin mandatarul financiar și se raportează la AEP. O „asociație de susținere” care plătește reclame înseamnă finanțare ilegală, iar reclamele politice trebuie să-și declare sponsorul (Regulamentul UE 2024/900).
-- **Echivalent în 2028:** voluntari și susținători care își spun opinia în nume propriu, fără bani nedeclarați, plus donații declarate.
+- **Echivalent în 2028:** voluntari și susținători care își spun opinia în nume propriu, fără bani nedeclarați, plus donații declarate, în limitele legale, prin mandatar.
 - **Apărare:** arhivezi reclamele și materialele, sesizezi AEP și biroul electoral. Anularea alegerilor prezidențiale din România, în decembrie 2024, arată că promovarea nedeclarată poate afecta validitatea unei alegeri.
 
 ### T27. Consultantul străin și exportul metodelor ⚠️
@@ -428,7 +428,7 @@ Fiecare tehnică are același format: ce este, cazul documentat, de ce a mers, c
 - **Ce este:** importul unei echipe și al unor tehnici americane într-o campanie din altă țară.
 - **Cazuri:** Honduras (1997), Barak (1999, circa 56%), Bolivia (2002), Columbia (2010), Argentina (2007–2015), Afganistan (2009, Ghani, 2,94%). Formula lui despre Peru, unde pierzi pentru un milion în loc de 100.000 de dolari (*Politico*, 2009). În Bolivia, avertismentul public al ambasadorului american împotriva lui Morales l-a ajutat pe Morales în ultimele zile.
 - **De ce e ⚠️:** tehnicile se transferă, cultura nu. O implicare străină vizibilă poate fi folosită împotriva ta.
-- **Echivalent în 2028:** consultanții străini sunt legali dacă sunt plătiți de campanie, prin mandatar. Sprijinul din partea unor state sau organizații străine e interzis.
+- **Echivalent în 2028:** consultanții străini sunt legali dacă sunt plătiți de campanie, prin mandatar, din surse permise. Finanțarea sau sprijinul material din partea unor state, organizații sau persoane străine e interzis (Legea 334/2006).
 - **Apărare:** dacă adversarul are o echipă de import, arăți ce nu înțelege ea despre oraș.
 
 ### T28. Datele folosite în secret ⛔
@@ -447,12 +447,12 @@ Carville se descrie, împreună cu Begala, drept strateg „intuitive, trust-you
 
 - **Stan Greenberg** a făcut sondajele și grupurile de discuție pentru Clinton (1992), Barak (1999) și Sánchez de Lozada (2002). Reputația lui pornea de la studiul din 1985 despre „democrații lui Reagan” din comitatul Macomb (Michigan): alegători din clasa muncitoare albă care trecuseră la republicani din resentiment economic și cultural. Din acest studiu vine o idee pe care Carville o repetă de trei decenii: respectă cultura alegătorilor și luptă pentru interesele lor economice.
 - **GCS (Greenberg Carville Shrum)** a dus metoda în afara SUA: sondaj de referință, grupuri de discuție, cadrul campaniei, reclame testate, sondaje de urmărire (tracking).
-- **Democracy Corps**, organizația înființată de Carville și Greenberg, publica sondaje și memorii strategice pentru democrați (anul înființării nu a fost verificat în această rundă).
+- **Democracy Corps**, organizația cofondată de Carville, Greenberg și Shrum, publică sondaje și memorii strategice pentru democrați (anul înființării nu a fost verificat).
 
 Tiparul de lucru, așa cum reiese din cazurile documentate:
 
 1. **Sondajul de referință stabilește terenul.** La Wofford, primul sondaj arăta un deficit uriaș (peste 40 de puncte), dar și o temă cu potențial: costul asistenței medicale.
-2. **Instinctul propune, testarea decide.** Replica despre doctor și avocat a fost respinsă la început de Carville, apoi testată și transformată în reclamă.
+2. **Instinctul propune, testarea decide.** Cadrul constituțional al replicii despre doctor și avocat a fost respins la început de Carville; fraza a prins la public și abia apoi a devenit reclamă.
 3. **Cercetarea alege ținta.** Popularitatea lui Bush din 1991 a impus regula de a nu-l ataca; dezaprobarea economiei din 1992 a impus al doilea rând de pe panou.
 4. **Grupurile de discuție dau cuvintele.** În *Our Brand Is Crisis* se vede cum fraze auzite de la participanți devin mesaje de campanie.
 5. **Urmărirea zilnică arată dacă un atac prinde.** Pentru Carville, sondajul de urmărire e un instrument de reacție, nu de prognoză.

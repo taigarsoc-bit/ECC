@@ -1,21 +1,23 @@
 # Sinteză operațională: ce învață un candidat la primărie din campaniile prezidențiale americane 1960–2024
 
-Fișierul pe care agentul îl încarcă primul. Cazurile, cifrele și sursele sunt în `aprofundare.md` și `surse.md`. Etichete: ✅ legal și etic · ⚠️ legal dar riscant / zonă gri · ⛔ ilegal în România/UE (doar cunoaștere și apărare). Legea apare doar într-un rând, acolo unde schimbă tactica.
+Fișierul pe care agentul îl încarcă primul. Cazurile, cifrele și sursele sunt în `aprofundare.md` și `surse.md`. Etichete: ✅ legal și etic · ⚠️ legal dar riscant / zonă gri · ⛔ ilegal în România/UE (doar cunoaștere și apărare). Legea apare doar într-un rând, acolo unde schimbă tactica. Dovezi: [dovedit experimental], [consens practicieni], [consens istoric] (fapte și studii observaționale convergente), [anecdotic], [contestat], [de verificat].
 
 ## Esența în 10 idei
 
-1. **Fundamentele decid grosul, campania decide marginea – iar marginea e totul în cursele strânse.** Kennedy a câștigat în 1960 cu 0,2 puncte, Bush în 2000 cu 537 de voturi în Florida, Trump în 2016 cu circa 78.000 de voturi în trei state. La primărie, fundamentele sunt: ce se vede terminat în ultimele 12 luni, facturile și taxele locale, scandalurile, cât timp a condus aceeași echipă.
-2. **Primarul în funcție care candidează câștigă de patru ori din cinci în România** (76,92% în 2012, 83,60% în 2016, 82,81% în 2020). Contracandidatul nu câștigă doar fiind „mai bun”: are nevoie de o temă insurgentă, de o greșeală a primarului și de organizare superioară.
-3. **Clarificator sau insurgent (Lynn Vavreck).** Cine are fundamentele de partea lui vorbește despre ele; cine nu le are mută discuția pe o temă unde adversarul e blocat într-o poziție nepopulară. Strategia potrivită valorează circa 6 puncte, potrivit unui rezumat al cercetării ei.
-4. **Cine definește primul câștigă.** Bush l-a definit pe Dukakis (1988), Obama pe Romney (vara lui 2012), Trump pe Harris (spotul „The View”, 2024). Candidatul nou trebuie să se definească singur, înainte să o facă adversarul.
-5. **Disciplina mesajului bate inteligența zilnică.** Panoul lui Carville din 1992: „Schimbare contra mai mult din același lucru. Economia, prostule. Nu uitați sănătatea.” Un mesaj central, trei rânduri, repetat până la plictiseală.
-6. **Persuasiunea e grea, dar mai ușoară la local.** În alegerile generale americane, efectul contactului asupra votului e aproape zero (Kalla și Broockman, 2018); efectul reclamelor e de 2–19 ori mai mare în cursele „de jos” decât în cea prezidențială (Sides, Vavreck și Warshaw, 2022), pentru că alegătorii știu puțin despre candidați. Efectul se stinge în una-două săptămâni: te faci cunoscut devreme, convingi aproape de vot.
-7. **Mobilizarea bate convertirea când vine la vot doar jumătate din oraș.** 2024 s-a decis mai ales prin cine a venit la urne (Pew); la localele din România prezența a fost 46–50% (2016–2024). Contactul personal (ușă în ușă, apel de la un voluntar cunoscut) e singura metodă cu efect solid și ieftin.
-8. **Validatorul bate banii.** Susținerea lui Jim Clyburn l-a salvat pe Biden în Carolina de Sud (2020) cu circa 1 milion de dolari în reclame, în fața celor peste 23 de milioane ale lui Tom Steyer. La primărie: medicul, preotul, directorul de școală, antrenorul, liderul asociației de proprietari.
-9. **Mergi unde stau alegătorii, nu unde stă presa politică.** Clinton la Arsenio Hall (1992), Trump la Joe Rogan (2024). În UE, Meta și Google nu mai acceptă reclame politice din octombrie 2025: în 2028 contează conținutul organic, presa locală, creatorii locali și terenul.
-10. **Trucurile murdare nu aduc nimic și distrug totul.** Watergate a transformat o victorie sigură (49 de state) într-o demisie și zeci de condamnări. În schimb, apărarea împotriva lor (răspuns rapid, inoculare, securitate digitală) e obligatorie.
+1. **Fundamentele decid grosul, campania decide marginea – iar marginea e totul în cursele strânse.** Kennedy a câștigat în 1960 cu 0,2 puncte, Bush în 2000 cu 537 de voturi în Florida, Trump în 2016 cu circa 78.000 de voturi în trei state. La primărie, fundamentele sunt: ce se vede terminat în ultimele 12 luni, facturile și taxele locale, scandalurile, cât timp a condus aceeași echipă [consens istoric].
+2. **Primarul în funcție care candidează câștigă de patru ori din cinci în România** (76,92% în 2012, 83,60% în 2016, 82,81% în 2020). Contracandidatul nu câștigă doar fiind „mai bun”: are nevoie de o temă insurgentă, de o greșeală a primarului și de organizare superioară [consens istoric].
+3. **Clarificator sau insurgent (Lynn Vavreck).** Cine are fundamentele de partea lui vorbește despre ele; cine nu le are mută discuția pe o temă unde adversarul e blocat într-o poziție nepopulară. Strategia potrivită valorează circa 6 puncte, potrivit unui rezumat al cercetării ei [de verificat].
+4. **Cine definește primul câștigă.** Bush l-a definit pe Dukakis (1988), Obama pe Romney (vara lui 2012), Trump pe Harris (spotul „The View”, 2024). Candidatul nou trebuie să se definească singur, înainte să o facă adversarul [consens practicieni].
+5. **Disciplina mesajului bate inteligența zilnică.** Panoul lui Carville din 1992: „Schimbare contra mai mult din același lucru. Economia, prostule. Nu uitați sănătatea.” Un mesaj central, trei rânduri, repetat până la plictiseală [consens practicieni].
+6. **Persuasiunea e grea, dar mai ușoară la local.** În alegerile generale americane, efectul contactului asupra votului e aproape zero (Kalla și Broockman, 2018); efectul reclamelor e de 2–19 ori mai mare în cursele „de jos” decât în cea prezidențială (Sides, Vavreck și Warshaw, 2022), pentru că alegătorii știu puțin despre candidați. Efectul se stinge în una-două săptămâni: te faci cunoscut devreme, convingi aproape de vot [dovedit experimental].
+7. **Mobilizarea bate convertirea când vine la vot doar jumătate din oraș.** 2024 s-a decis mai ales prin cine a venit la urne (Pew); la localele din România prezența a fost 46–50% (2016–2024). Contactul personal (ușă în ușă, apel de la un voluntar cunoscut) e singura metodă cu efect solid și ieftin [dovedit experimental].
+8. **Validatorul bate banii.** Susținerea lui Jim Clyburn l-a salvat pe Biden în Carolina de Sud (2020) cu circa 1 milion de dolari în reclame, în fața celor peste 23 de milioane ale lui Tom Steyer (estimări din presă). La primărie: medicul, preotul, directorul de școală, antrenorul, liderul asociației de proprietari [consens practicieni].
+9. **Mergi unde stau alegătorii, nu unde stă presa politică.** Clinton la Arsenio Hall (1992), Trump la Joe Rogan (2024). În UE, Meta și Google nu mai acceptă reclame politice din octombrie 2025: în 2028 contează conținutul organic, presa locală, creatorii locali și terenul [consens practicieni].
+10. **Trucurile murdare aduc puțin și pot distruge totul.** Watergate a transformat o victorie sigură (49 de state) într-o demisie și zeci de condamnări. În schimb, apărarea împotriva lor (răspuns rapid, inoculare, securitate digitală) e obligatorie [consens istoric].
 
 ## Principii și reguli de aur
+
+Regulile fără altă etichetă sunt [consens practicieni]; cazurile din paranteze sunt ilustrări [anecdotic].
 
 - **Regula celor 24 de ore** (Dukakis 1988, Kerry 2004): un atac nerăspuns devine adevăr. Ținta: răspuns cu document în sub 3 ore, niciodată peste 24.
 - **Regula inoculării** (condamnarea lui Bush pentru alcool la volan, dezvăluită la 2 noiembrie 2000): vulnerabilitatea reală se spune de tine, devreme, în cadrul tău.
@@ -24,8 +26,8 @@ Fișierul pe care agentul îl încarcă primul. Cazurile, cifrele și sursele su
 - **Regula bilanțului asumat** (Gore 2000): succesorul unui primar cu bilanț bun nu fuge de el; succesorul unui primar impopular se desparte devreme și concret (Humphrey 1968, Harris 2024 – „Nu-mi vine nimic în minte”).
 - **Regula „nu insulta alegătorii”** („deplorables” 2016, „47%” 2012): atacă decizii, nu oameni sau cartiere.
 - **Regula „totul e înregistrat”** (cina de la Boca Raton, 2012): nu există sală privată.
-- **Regula contrastului documentat** (meta-analizele Lau): „eu am făcut X, el a votat Y” + hotărârea de consiliu bate atacul personal; atacul fără sursă se întoarce împotriva ta.
-- **Regula testării** (Obama 2012; Kalla și Broockman, 2024): practicienii nu ghicesc mai bine decât publicul ce mesaj convinge. Testează două variante înainte de a tipări zece mii.
+- **Regula contrastului documentat** (meta-analizele Lau): „eu am făcut X, el a votat Y” + hotărârea de consiliu bate atacul personal; atacul fără sursă se întoarce împotriva ta [dovedit experimental].
+- **Regula testării** (Obama 2012; Kalla și Broockman, 2024): practicienii nu ghicesc mai bine decât publicul ce mesaj convinge. Testează două variante înainte de a tipări zece mii [dovedit experimental].
 - **Regula modelului verificat pe teren** (modelul „Ada” al lui Clinton, 2016): niciun cartier nu e „sigur” până nu l-ai vizitat.
 - **Regula costumului autentic** (Dukakis în tanc, 1988): nu pozezi în situații care nu-ți aparțin.
 - **Regula partenerului verificat** (Eagleton 1972, Palin 2008): viceprimarul propus și capul de listă se verifică la fel de riguros ca tine.

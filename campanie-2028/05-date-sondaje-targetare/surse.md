@@ -6,7 +6,7 @@ Bibliografie adnotată pentru agentul de date, sondaje și targetare. Pentru fie
 
 1. **CEPD (EDPB), Declarația 2/2019 privind utilizarea datelor cu caracter personal în cadrul campaniilor politice** (13 martie 2019, 4 pagini, în română). Regulile de bază pentru campanii: opiniile politice sunt date speciale, datele publice de pe rețele rămân protejate, profilarea pentru mesaje țintite cere în principiu consimțământ explicit.
 2. **Legea 208/2015, art. 49 alin. 4, și Legea 115/2015 (forma consolidată)**. Ce date pot primi partidele din Registrul electoral, cum se alege primarul, regulile pentru sondaje și durata campaniei.
-3. **Regulamentul (UE) 2024/900 (TTPA) și ghidul Comisiei din 8 octombrie 2025.** Etichetare, note de transparență, repozitoriu, condițiile de targetare (art. 18–19).
+3. **Regulamentul (UE) 2024/900 (TTPA) și ghidul Comisiei C/2025/5514 (publicat în Jurnalul Oficial la 10 octombrie 2025).** Etichetare, note de transparență, repozitoriu, condițiile de targetare (art. 18–19).
 4. **Green și Gerber, *Get Out the Vote* (ed. a 4-a, 2019).** Ce tactici de mobilizare funcționează, cu dovezi din sute de experimente.
 5. **Sasha Issenberg, *The Victory Lab* (2012) și articolul din MIT Technology Review (2012).** Cum s-a născut campania bazată pe date și experimente, de la Bush 2004 la Obama 2012.
 6. **Eitan Hersh, *Hacking the Electorate* (2015).** Campaniile văd alegătorii prin datele pe care le au; în lipsa datelor bune, iau decizii proaste. Esențial pentru a nu supraestima „microtargetarea”.
@@ -41,7 +41,7 @@ Bibliografie adnotată pentru agentul de date, sondaje și targetare. Pentru fie
 - **QGIS Training Manual** (gratuit, oficial). Suficient pentru hărțile secțiilor de votare.
 - **George Washington University, Graduate School of Political Management** și **American University, Campaign Management Institute.** Programe de management al campaniilor în SUA; utile pentru standardele profesionale de teren și date.
 - **re:power (fost Wellstone Action).** Formări practice de organizare de teren și date pentru campanii progresiste din SUA.
-- **Analyst Institute** (SUA, acces prin membership). Sursa principală de experimente aplicate pentru campaniile democrate.
+- **Analyst Institute** (SUA, fondat în 2006 sub conducerea AFL-CIO; acces prin membership). Sursa principală de experimente aplicate pentru campaniile democrate.
 - **România:** programele de master în științe politice, comunicare politică și metode de cercetare sociologică (SNSPA, Universitatea din București, Universitatea Babeș-Bolyai) oferă baza de metodologie; nu am identificat un curs românesc dedicat campaniilor bazate pe date. Pentru partea GDPR, ghidurile ANSPDCP și ale CEPD.
 
 ## Lucrări academice
@@ -71,14 +71,15 @@ Bibliografie adnotată pentru agentul de date, sondaje și targetare. Pentru fie
 - **Carole Cadwalladr și Emma Graham-Harrison, The Observer/The Guardian, 17 martie 2018,** și **Matthew Rosenberg, Nicholas Confessore și Carole Cadwalladr, The New York Times, aceeași zi.** Dezvăluirea colectării datelor a zeci de milioane de utilizatori Facebook pentru Cambridge Analytica.
 - **Harry Davies, The Guardian, 11 decembrie 2015.** Prima relatare despre datele Facebook folosite pentru campania Cruz.
 - **Channel 4 News, investigația cu cameră ascunsă despre Cambridge Analytica (difuzată din 19 martie 2018).** Ce vindea firma clienților politici.
-- **Channel 4 News, septembrie 2020.** Baza de date a campaniei Trump 2016 și categoria „Deterrence”.
-- **Joshua Green și Sasha Issenberg, „Inside the Trump Bunker, With Days to Go”, Bloomberg Businessweek, 27 octombrie 2016.** Project Alamo și „operațiunile de suprimare a votului” declarate de un oficial al campaniei.
+- **Channel 4 News, 28 septembrie 2020.** Baza de date a campaniei Trump 2016 și categoria „Deterrence”.
+- **Joshua Green și Sasha Issenberg, „Why the Trump Machine Is Built to Last Beyond the Election”, Bloomberg Businessweek, 27 octombrie 2016** (titlul după citarea din Wikipedia; adresa online a articolului indică titlul „Inside the Trump Bunker, With 12 Days to Go”). Project Alamo și „operațiunile de suprimare a votului” declarate de un oficial al campaniei.
 - **Sasha Issenberg, „How Obama's Team Used Big Data to Rally Voters”, MIT Technology Review, 19 decembrie 2012 (consultat).** Cea mai detaliată descriere a operațiunii de date Obama 2012.
 - **Michael Scherer, „Inside the Secret World of the Data Crunchers Who Helped Obama Win”, Time, noiembrie 2012.** Simulările nocturne și „Peștera”.
 - **Joshua Green, „The Science Behind Those Obama Campaign E-Mails”, Bloomberg Businessweek, noiembrie 2012.** Testarea A/B a emailurilor de strângere de fonduri.
-- **Issie Lapowsky, Wired, noiembrie 2016.** Testarea masivă a variantelor de reclame în campania Trump.
+- **Issie Lapowsky, Wired, noiembrie 2016.** Testarea masivă a variantelor de reclame în campania Trump (cifra de 175.000 de variante nu a putut fi verificată aici).
 - **Documentarul *The Great Hack* (Netflix, 2019).** Cambridge Analytica, inclusiv campania „Do So” din Trinidad și Tobago.
-- **HotNews, 29 aprilie 2025, și Digi24, 25 aprilie 2025 (consultate).** Scrisorile personalizate AUR, sesizarea AEP către ANSPDCP, investigația ANSPDCP.
+- **HotNews, 29 aprilie 2025, Digi24, 25 aprilie 2025, și G4Media, 30 aprilie 2025 (consultate).** Scrisorile personalizate AUR, declarațiile lui George Simion, sesizarea AEP către ANSPDCP, investigația ANSPDCP.
+- **Comunicatele ANSPDCP din 7 iulie 2025 și 3 februarie 2026 (consultate).** Amenzile aplicate AUR pentru aplicația de membri nesecurizată, pentru colectarea fără temei prin site-urile semnezsivotez și pentru o cerere de acces, ștergere și opoziție fără răspuns, după scrisorile din 2025.
 - **e-juridic.manager.ro, 18 noiembrie 2019 (consultat).** Decizia BEC nr. 84/D/2019 și accesul partidelor la copiile listelor suplimentare.
 
 ## Documente oficiale și legislație
@@ -87,18 +88,20 @@ Bibliografie adnotată pentru agentul de date, sondaje și targetare. Pentru fie
 - **Legea 190/2018** (măsuri de aplicare a GDPR în România): art. 2 alin. 1 lit. f (interesul public include activitățile partidelor), art. 6 (garanții pentru interes public), art. 9 (prelucrarea de către partide, organizații ale minorităților și ONG-uri fără consimțământ expres, cu garanții). Consultată într-o oglindă publică și în traducerea engleză publicată de ANSPDCP.
 - **CEPD (EDPB), Declarația 2/2019** (consultată, versiunea în română publicată de ANSPDCP).
 - **Comisia Europeană, ghidul privind aplicarea legislației UE de protecție a datelor în context electoral, COM(2018) 638** (septembrie 2018).
-- **Regulamentul (UE) 2024/900 (TTPA)** și **ghidul Comisiei C/2025/5514** (8 octombrie 2025).
+- **Regulamentul (UE) 2024/900 (TTPA)** (consultat în textul oficial, în special art. 3, 5, 12, 13, 18, 19 și 30) și **ghidul Comisiei C/2025/5514** (publicat în Jurnalul Oficial la 10 octombrie 2025, consultat).
 - **Regulamentul (UE) 2022/2065 (DSA)** și ghidurile Comisiei pentru platformele foarte mari privind riscurile pentru procesele electorale (martie 2024).
 - **Regulamentul (UE) 2024/1689 (AI Act):** anexa III (sisteme cu risc ridicat pentru influențarea alegerilor), art. 50 (marcarea conținutului generat).
 - **Legea 115/2015** pentru alegerea autorităților administrației publice locale: art. 17, 64, 73–75, 78, 101 (consultată forma din 2015; de reverificat forma consolidată).
 - **Legea 208/2015** (alegerea Senatului și a Camerei Deputaților; AEP; Registrul electoral): art. 21 alin. 5 (50–2.000 de alegători pe secție), art. 49 alin. 4 (extrasul pentru partide), art. 49 alin. 5 (conținutul listelor permanente).
 - **Legea 334/2006** privind finanțarea partidelor și a campaniilor electorale; **Legea 506/2004** (ePrivacy), art. 12; **Legea 504/2002** a audiovizualului; **Codul penal**, infracțiunile contra drepturilor electorale (art. 385 și următoarele, inclusiv art. 386, coruperea alegătorilor).
 - **Decizia BEC nr. 84/D/2019** (copii ale listelor suplimentare) și **Hotărârea CCR nr. 32/2024** (anularea alegerilor prezidențiale din 2024).
-- **Tribunalul Constituțional al Spaniei, hotărârea 76/2019** (22 mai 2019): anularea dreptului partidelor de a colecta date despre opinii politice din surse publice.
+- **Tribunalul Constituțional al Spaniei, hotărârea 76/2019** (22 mai 2019, publicată în BOE la 25 iunie 2019; consultată): la sesizarea Avocatului Poporului, anularea art. 58 bis alin. 1 din legea electorală, care permitea partidelor să culeagă date despre opiniile politice ale cetățenilor fără garanții definite în lege. Alin. 2, despre datele din surse publice, nu a fost atacat.
+- **Autoritatea elenă de protecție a datelor, Decizia 16/2024** (27 mai 2024): amenzile pentru emailurile trimise alegătorilor din diaspora.
+- **ANSPDCP, „Prelucrarea datelor în context electoral”** (21 octombrie 2024, consultat): partidele, alianțele și candidații independenți sunt operatori; liste de susținători și dosare de candidatură; condițiile consimțământului (art. 4 pct. 11 și art. 7 GDPR).
 - **ICO (Regatul Unit):** „Democracy disrupted?” (iulie 2018), raportul de investigație privind analiza datelor în campaniile politice (noiembrie 2018), scrisoarea finală din octombrie 2020, auditurile partidelor (2020).
 - **FTC (SUA):** acordul cu Facebook (iulie 2019, 5 miliarde de dolari) și decizia împotriva Cambridge Analytica (decembrie 2019).
 - **AAPOR:** raportul despre sondajele din 2016 (2017) și raportul grupului de lucru despre sondajele din 2020 (2021).
-- **ANSPDCP, decizia privind lista operațiunilor care necesită evaluarea impactului (Decizia nr. 174/2018)** [de reverificat numărul și forma actuală].
+- **ANSPDCP, Decizia nr. 174 din 18 octombrie 2018** privind lista operațiunilor pentru care este obligatorie evaluarea impactului asupra protecției datelor (numărul și data confirmate în arhiva de știri ANSPDCP; verificați forma actuală).
 
 ## Date și instrumente
 
@@ -120,8 +123,15 @@ Bibliografie adnotată pentru agentul de date, sondaje și targetare. Pentru fie
 - [Declarația CEPD 2/2019 privind campaniile politice, în română (ANSPDCP)](https://dataprotection.ro/servlet/ViewDocument?id=1737)
 - [Legea 208/2015, text consolidat (legex.ro)](https://www.legex.ro/Legea-208-2015-141759.aspx)
 - [Legea 115/2015, textul publicat în 2015 (legeaz.net)](https://legeaz.net/monitorul-oficial-349-2015/legea-115-2015-alegerea)
-- [Proiectul legislativ „LPP v04.08” publicat de AEP în august 2026 (neanalizat)](https://www.roaep.ro/legislatie/wp-content/uploads/2026/08/PROIECT-LPP-v04.08.pdf)
+- [Fișierul „PROIECT-LPP-v04.08” de pe site-ul AEP (neconfirmat: site-ul a cerut verificare anti-robot)](https://www.roaep.ro/legislatie/wp-content/uploads/2026/08/PROIECT-LPP-v04.08.pdf)
 - [Pagina Comisiei Europene despre transparența și targetarea publicității politice](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/democracy-eu-citizenship-anti-corruption/democracy-and-electoral-rights/transparency-and-targeting-political-advertising_ro)
+- [Regulamentul (UE) 2024/900, textul oficial (identificator ELI)](https://data.europa.eu/eli/reg/2024/900/oj)
+- [Ghidul Comisiei C/2025/5514 privind TTPA (identificator ELI)](https://data.europa.eu/eli/C/2025/5514/oj)
+- [ANSPDCP: amenzile aplicate AUR în iunie 2025 (comunicat din 7 iulie 2025)](https://www.dataprotection.ro/?page=Comunicat_Presa_07_07_2025&lang=ro)
+- [ANSPDCP: amenda aplicată AUR în ianuarie 2026 (comunicat din 3 februarie 2026)](https://www.dataprotection.ro/?page=Comunicat_Presa_03_02_2026&lang=ro)
+- [ANSPDCP: „Prelucrarea datelor în context electoral” (21 octombrie 2024)](https://www.dataprotection.ro/?page=Comunicat_Presa_21_10_2024&lang=ro)
+- [BOE: hotărârea Tribunalului Constituțional spaniol 76/2019](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-9548)
+- [Autoritatea elenă de protecție a datelor: Decizia 16/2024 (PDF, în greacă)](https://www.dpa.gr/sites/default/files/2024-05/16_2024%20anonym_0.pdf)
 
 ### TTPA și platforme
 
@@ -155,3 +165,9 @@ Bibliografie adnotată pentru agentul de date, sondaje și targetare. Pentru fie
 - [Edupedu: analiza prezenței tinerilor la parlamentarele din 2020](https://www.edupedu.ro/analiza-doar-25-dintre-tinerii-de-pe-listele-electorale-au-votat-la-parlamentare-cea-mai-scazuta-prezenta-de-la-alegerile-din-ultimii-4-ani/)
 - [Bursa: proiectul AUR pentru alegeri locale în două tururi (februarie 2026)](https://www.bursa.ro/aur-a-depus-in-parlament-proiectul-legislativ-pentru-alegerile-locale-in-doua-tururi-08405850)
 - [Ziare.com: proiectul SOS, POT și AUR pentru două tururi la alegerile locale](https://ziare.com/sos-romania/depunere-parlament-proiect-alegeri-doua-turui-primari-consilii-1933418)
+
+## Notă de verificare
+
+- Verificare făcută la 10 decembrie 2026 pe circa 70 de afirmații (texte de lege, cifre, date, rezultate, citate, atribuiri), prin accesarea directă a paginilor și a textelor oficiale; căutarea web nu a fost disponibilă în această etapă. Toate linkurile din listă au răspuns, unele doar cu verificare anti-robot (prezenta.roaep.ro, roaep.ro) sau cu limitare temporară (Wikipedia).
+- Corecturi principale: hotărârea spaniolă 76/2019 a anulat doar art. 58 bis alin. 1; detaliile despre scoruri și sondare atribuite campaniei Obama 2012 erau din 2008; excepțiile din Kalla și Broockman au fost rescrise după rezumat; descalificarea lui Nix este în vigoare din 5 octombrie 2020; art. 18 alin. 3–4 din TTPA a fost confirmat în textul oficial, iar ghidul Comisiei este datat după publicarea în Jurnalul Oficial (10 octombrie 2025); cazul AUR a fost completat cu amenzile ANSPDCP din 2025 și 2026.
+- Rămân îndoieli: cifrele preluate din Time, Washington Post, Wired, Bloomberg și New York Times (simulări, sume online, variante de reclame, citatele Bosworth și Davidsen), cifrele Vote Leave–BeLeave, autoritatea română pentru TTPA, proiectul AEP „PROIECT-LPP-v04.08” și forma consolidată din 2028 a Legii 115/2015 (portalul legislatie.just.ro nu a răspuns).

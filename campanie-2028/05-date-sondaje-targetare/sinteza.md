@@ -8,10 +8,10 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cifrele și sursele sun
 2. **În România, unitatea de targetare este secția de votare** (50–2.000 de alegători arondați, Legea 208/2015, art. 21), coborâtă la stradă și bloc prin delimitarea oficială. Rezultatele și prezența pe secție (pe ore și, la scrutinele recente, pe vârstă și sex) sunt publice și gratuite.
 3. **Modelul american nu se poate copia:** în SUA există fișierul public de alegători cu istoric de participare, îmbogățit de brokeri cu date de consum. În UE, profilurile cumpărate și scorurile de opinie politică fără consimțământ sunt ⛔. Cambridge Analytica (până la 87 de milioane de profiluri, FTC: 5 miliarde de dolari pentru Facebook, insolvență în mai 2018) arată costul, iar dovezile arată că psihografia a mutat puțini alegători.
 4. **Singurele date individuale curate sunt cele date de oameni, cu consimțământ** (CRM-ul propriu). Opinia politică a unei persoane identificabile este dată cu caracter special: consimțământ explicit, separat.
-5. **Partidele (nu independenții) pot primi extrasul din Registrul electoral** (nume, prenume, data nașterii, domiciliu, secție; fără CNP), conform Legii 208/2015, art. 49 alin. 4. GDPR se aplică integral: în 2025, scrisorile personalizate trimise de AUR pensionarilor au fost trimise de AEP la ANSPDCP, care a deschis o investigație ⚠️.
+5. **Partidele (nu independenții) pot primi extrasul din Registrul electoral** (nume, prenume, data nașterii, domiciliu, secție; fără CNP), conform Legii 208/2015, art. 49 alin. 4. GDPR se aplică integral: după scrisorile personalizate trimise de AUR pensionarilor în 2025, AEP a trimis plângerile la ANSPDCP, care a amendat partidul în ianuarie 2026 pentru o cerere de acces, ștergere și opoziție lăsată fără răspuns; în 2025, același partid primise amenzi de 25.000 de euro pentru o aplicație de membri nesecurizată și pentru colectare de date fără temei ⚠️.
 6. **Reclamele politice online plătite aproape au dispărut:** Regulamentul (UE) 2024/900 se aplică din 10 octombrie 2025 (targetare doar cu date colectate de la persoană, consimțământ explicit separat, fără date speciale), iar Meta și Google nu mai vând reclame politice în UE. Rămân conținutul organic, canalele proprii cu abonare, site-urile locale conforme și offline-ul.
 7. **Contactul personal mută prezența; mesajele impersonale aproape deloc** [dovedit experimental]. Persuasiunea are efecte mici și se stinge (Kalla și Broockman, 49 de experimente): mobilizați baza, persuadați aproape de vot.
-8. **Sondajele românești au greșit mult în 2024–2025:** Georgescu 22,94% față de maximum 10,6% în sondajele finale; Simion 40,96% față de 29–34%; în turul doi, două institute au indicat câștigătorul greșit. Lucrați cu scenarii de prezență și cu mai multe surse, nu cu un singur număr.
+8. **Sondajele românești au greșit mult în 2024–2025:** Georgescu 22,94% față de maximum 10,6% în sondajele finale; Simion 40,96% față de 29–34%; în turul doi, două dintre sondajele finale (Sociopol, CURS) au indicat câștigătorul greșit. Lucrați cu scenarii de prezență și cu mai multe surse, nu cu un singur număr.
 9. **Victoria se calculează:** numărul de victorie = voturile proiectate ale rivalului + marjă; din deficit rezultă orele de voluntariat necesare. Mobilizarea generală în secțiile adversarului îl ajută pe adversar.
 10. **Testați local tot ce contează** (randomizare pe blocuri, A/B pe canalele proprii, experimente în sondaje) și măsurați conversațiile, nu fluturașii.
 
@@ -51,7 +51,7 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cifrele și sursele sun
 4. Câștigul net la 100 de conversații pe secție: N = 100 × [p × m × (1 − t) + u × a × t + q × b × 2 × t], cu m, a, b calibrați local (ipoteze de pornire: 0,10; 0,05; 0,01).
 5. Randamentul pe oră = N / 100 × conversații pe oră (blocuri circa 8, case 6, sat 4, de calibrat).
 6. Umpleți secțiile în ordinea randamentului, până la plafon (o conversație la doi alegători pe trecere); păstrați 10–15% rezervă.
-7. Comparați câștigul total cu D. Exemplul din aprofundare (6 secții, 9.000 de alegători): deficit de 147 de voturi, W ≈ 1.770; 360 de ore aduc circa 93 de voturi nete, deci campania trebuie să triplice orele sau să adauge alte pârghii.
+7. Comparați câștigul total cu D. Exemplul din aprofundare (6 secții, 9.000 de alegători): proiecția arată o pierdere la 147 de voturi; cu marja de siguranță, W ≈ 1.770 și D ≈ 250; 360 de ore aduc circa 93 de voturi nete, deci campania are nevoie de aproape trei ori mai multe ore sau de alte pârghii.
 8. Recalculați săptămânal cu datele din teren.
 
 ### P3. CRM conform GDPR de la zero ✅
@@ -83,7 +83,7 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cifrele și sursele sun
 
 ### P6. Extrasul din Registrul electoral (doar pentru partide) ⚠️
 
-1. Cerere scrisă către primar, cel târziu cu 10 zile înaintea alegerilor (răspuns în 24 de ore), pe cheltuiala partidului.
+1. Cerere scrisă către primar, pe cheltuiala partidului; primarul predă extrasul în cel mult 24 de ore de la cerere și cel târziu cu 10 zile înaintea alegerilor (Legea 208/2015, art. 49 alin. 4; pentru locale, verificați și Legea 115/2015, art. 17 alin. 2, în forma din 2028).
 2. Scop documentat: comunicare electorală prin poștă pentru scrutinul respectiv; inclus în registru și în DPIA.
 3. Folosiți doar numele și adresa; data nașterii numai pentru o selecție justificată și transparentă.
 4. Informarea de la art. 14 GDPR tipărită în fiecare scrisoare: operator, sursa, scopul, termenul de ștergere, drepturile, contactul DPO.
@@ -179,6 +179,7 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cifrele și sursele sun
 10. Mesaje partizane după sâmbătă la 7:00.
 11. Fluturași numărați ca „contacte”: efort mare, efect apropiat de zero.
 12. Datele păstrate la nesfârșit după alegeri.
+13. Aplicații și formulare nesecurizate sau cereri de acces și ștergere ignorate: în 2025–2026, ANSPDCP a amendat AUR pentru o aplicație de membri care expunea CNP-uri și date despre religie, pentru colectare fără temei și pentru o cerere fără răspuns.
 
 ## Cum aplic la o campanie de primar în România 2028
 
@@ -197,8 +198,8 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cifrele și sursele sun
 **Note de scară:**
 
 - **Comună** (de regulă câteva mii de alegători și puține secții; comunele periurbane foarte mari se tratează ca orașe): prezența în rural a fost circa 59% la localele din 2024, mult peste cea urbană. Candidatul și voluntarii pot vizita aproape toate gospodăriile; foaie de calcul criptată și fișe agregate sunt suficiente. Un sondaj față în față de 300–400 de interviuri doar dacă bugetul permite; altfel, conversațiile structurate din teren. Marjele de victorie pot fi de câteva zeci de voturi: fiecare susținător identificat contează. Atenție specială la urna mobilă și la înscrierile bruște prin viză de reședință.
-- **Oraș** (de la câteva mii la câteva zeci de mii de alegători): targetarea pe secții devine decisivă; sondaj mixt de 400–600 de interviuri; CRM simplu; site-uri și pagini locale; experimente pe blocuri.
-- **Municipiu** (de la circa 15.000 la peste 250.000 de alegători): stiva completă, dimensionată după mărime: benchmark de 600–800, brushfire, hărți QGIS, CRM dedicat, analist de date, teste A/B, experimente randomizate pe blocuri.
+- **Oraș** (de regulă de la câteva mii la câteva zeci de mii de alegători): targetarea pe secții devine decisivă; sondaj mixt de 400–600 de interviuri; CRM simplu; site-uri și pagini locale; experimente pe blocuri.
+- **Municipiu** (de regulă de la circa 10.000 la peste 250.000 de alegători): stiva completă, dimensionată după mărime: benchmark de 600–800, brushfire, hărți QGIS, CRM dedicat, analist de date, teste A/B, experimente randomizate pe blocuri.
 - **Sector al Bucureștiului** (sute de mii de alegători): prezența urbană scăzută (43% în urban la localele din 2024) face mobilizarea centrală; blocuri dense înseamnă multe conversații pe oră; MRP pe secții devine posibil; tracking în ultimele săptămâni.
 - **Primăria Generală a Capitalei** (1.807.213 alegători înscriși la parțialele din decembrie 2025, prezență 32,64%, câștigător cu 211.562 de voturi, adică 36,16%): echipă de date profesionistă, MRP pe secții și sectoare, tracking, coordonare între sectoare, mobilizare diferențiată pe sectoare. La o prezență de o treime, baza mobilizată decide.
 
@@ -206,7 +207,8 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cifrele și sursele sun
 
 - **Dacă** candidatul propune cumpărarea sau primirea unei liste de alegători, telefoane sau emailuri → refuză, explică riscul ⛔ și oferă alternativa: CRM consimțit plus harta secțiilor.
 - **Dacă** candidatul este independent → nu recomanda extrasul din Registrul electoral (nu are dreptul); construiește totul pe consimțământ și pe date agregate.
-- **Dacă** candidatul este de partid și vrea scrisori nominale → aplică P6, cu informare art. 14, minimizare și ștergere; semnalează riscul ⚠️ și cazul AUR din 2025.
+- **Dacă** candidatul este de partid și vrea scrisori nominale → aplică P6, cu informare art. 14, minimizare și ștergere; semnalează riscul ⚠️ și cazul AUR din 2025–2026.
+- **Dacă** un alegător cere acces, ștergere sau oprirea contactului → răspuns în cel mult o lună, trecere pe lista de suprimare și dovadă scrisă a răspunsului; o cerere ignorată înseamnă amendă și știre negativă.
 - **Dacă** o secție are p − q ≤ −10 → fără mobilizare generală acolo; doar susținătorii identificați.
 - **Dacă** o secție are p − q ≥ +10 și prezență sub media localității → prioritate maximă de mobilizare.
 - **Dacă** avansul într-un sondaj este mai mic decât dublul marjei de eroare → tratează cursa ca nedecisă.

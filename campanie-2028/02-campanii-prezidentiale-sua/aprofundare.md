@@ -5,7 +5,7 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 ## Cum se folosește acest document
 
 - **Structura fiecărui caz:** context și fundamente, strategi, mesaj, coaliție, tactici, momente decisive, greșelile învinsului, rezultat (vot popular, voturi electorale), lecții pentru o primărie din România.
-- **Etichete de dovezi:** [dovedit experimental] (experimente, meta-analize), [consens practicieni], [consens istoric], [anecdotic], [contestat], [de verificat] (sursă primară neconfirmată).
+- **Etichete de dovezi:** [dovedit experimental] (experimente, meta-analize), [consens practicieni], [consens istoric] (fapte și studii observaționale convergente), [anecdotic], [contestat], [de verificat] (sursă primară neconfirmată).
 - **Etichete legale (pentru România/UE, 2028):** ✅ legal și etic · ⚠️ legal dar riscant / zonă gri · ⛔ ilegal în România/UE (doar cunoaștere și apărare).
 
 ### De ce lecțiile americane nu se copiază mecanic
@@ -189,9 +189,9 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 ### 2000: George W. Bush vs. Al Gore
 
-- **Context și fundamente:** pace și prosperitate, surplus bugetar, aprobare ridicată pentru Clinton, dar oboseală morală după scandalul Lewinsky. Modelele bazate pe fundamente prevedeau o victorie clară a lui Gore [consens politologi].
+- **Context și fundamente:** pace și prosperitate, surplus bugetar, aprobare ridicată pentru Clinton, dar oboseală morală după scandalul Lewinsky. Modelele bazate pe fundamente prevedeau o victorie clară a lui Gore [consens istoric].
 - **Strategi:** Karl Rove, Karen Hughes (Bush); la Gore: Donna Brazile (manager), Bob Shrum, Stan Greenberg.
-- **Mesaj:** Bush: „compassionate conservatism” și „un reformator cu rezultate”, plus simpatie personală („omul cu care ai bea o bere”). Gore, populism: „poporul contra celor puternici”.
+- **Mesaj:** Bush: „compassionate conservatism” și „un reformator cu rezultate”, plus simpatie personală („omul cu care ai bea o bere”). La Gore, populism: „poporul contra celor puternici”.
 - **Momente decisive:**
   - Gore s-a distanțat de Clinton și nu și-a asumat suficient bilanțul economic. Politologi precum Lynn Vavreck citesc 2000 ca exemplul unui candidat favorizat de economie care nu a făcut campania pe economie [contestat ca explicație unică].
   - Prima dezbatere (3 octombrie, Boston): oftaturile și grimasele lui Gore, parodiate în Saturday Night Live; în unele sondaje Gore a pierdut câteva puncte în săptămâna următoare.
@@ -295,7 +295,7 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 - **Mesaj:** lansarea din 25 aprilie 2019 a fost un videoclip despre marșul supremaciștilor de la Charlottesville din 2017 și reacția lui Trump: „Suntem într-o bătălie pentru sufletul acestei națiuni.” Apoi „Build Back Better”.
 - **Coaliția:** alegătorii de culoare (baza care l-a salvat în primare), suburbiile educate, vârstnicii îngrijorați de pandemie, plus o parte din albii fără studii superioare din Midwest.
 - **Tactici cheie:**
-  - Campanie cu risc minim: puține evenimente fizice, multă televiziune și digital; democrații au suspendat aproape complet mersul din ușă în ușă până în toamnă, în timp ce republicanii l-au continuat [consens jurnalistic].
+  - Campanie cu risc minim: puține evenimente fizice, multă televiziune și digital; democrații au suspendat aproape complet mersul din ușă în ușă până în toamnă, în timp ce republicanii l-au continuat [consens istoric].
   - Infrastructură pentru votul prin corespondență: conform Biroului de Recensământ, 69% dintre votanți au votat neconvențional (prin poștă și/sau înainte de Ziua Votului), față de circa 40% în 2016. Trump a atacat votul prin corespondență, ceea ce și-a descurajat propriii susținători să-l folosească.
   - La 7 mai 2020, Parscale scria că a construit timp de trei ani o campanie „juggernaut” („Death Star”, Steaua Morții) care urma „să apese pe FIRE”; criticii i-au amintit cum se termină Steaua Morții. În iulie a fost retrogradat.
 - **Momente decisive:** prima dezbatere (29 septembrie) haotică, cu întreruperi permanente din partea lui Trump; diagnosticarea lui Trump cu COVID-19 (2 octombrie).
@@ -357,7 +357,7 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 ### Fundamentele bat aproape orice
 
-- **Modelele de prognoză.** Modelul „Time for Change” al lui Alan Abramowitz prezice votul popular din aprobarea netă a președintelui la sfârșitul lui iunie, creșterea PIB din trimestrul al doilea și o penalizare când partidul guvernează de peste un mandat; autorul susține că a nimerit câștigătorul cu o eroare de cel mult două puncte în fiecare alegere din 1988 încoace [consens politologi].
+- **Modelele de prognoză.** Modelul „Time for Change” al lui Alan Abramowitz prezice votul popular din aprobarea netă a președintelui la sfârșitul lui iunie, creșterea PIB din trimestrul al doilea și o penalizare când partidul guvernează de peste un mandat; autorul susține că a nimerit câștigătorul cu o eroare de cel mult două puncte în fiecare alegere din 1988 încoace.
 - **Sondajele variază, votul e previzibil.** Gelman și King (1993) arată că oscilațiile din sondaje nu înseamnă alegători capricioși: campania îi „luminează”, aducându-i spre opțiunea dictată de fundamente și identitate. Erikson și Wlezien (2012, circa 2.000 de sondaje, 1952–2008): sondajele din ianuarie nu prezic aproape nimic, iar din primăvară intențiile se mișcă doar treptat.
 - **Alegătorii sunt miopi.** Achen și Bartels (2016): oamenii judecă după ultimele 6–12 luni, nu după tot mandatul; ideea că pedepsesc guvernanții și pentru lucruri necontrolabile (atacurile rechinilor din New Jersey, 1916) este [contestat]. Healy și Malhotra (2009, APSR): alegătorii răsplătesc ajutoarele după dezastre, dar deloc prevenția, deși un dolar de prevenție evită circa 15 dolari de pagube.
 - **Traducerea locală.** Fundamentele unei primării: ce se vede terminat în ultimele 12 luni, facturile și taxele locale, scandalurile, cât timp a condus aceeași echipă. Primarul care inaugurează în primăvara anului electoral are vântul în spate.
@@ -393,7 +393,7 @@ Baza de cunoștințe a agentului: 17 alegeri generale (1960–2024), patru prima
 
 ### Reclamele negative
 
-- Lau și colegii (1999, APSR) și Lau, Sigelman și Rovner (2007, Journal of Politics, 111 studii): reclamele negative nu sunt, în medie, mai eficiente decât cele pozitive; sunt ținute minte mai bine; scad încrederea în politică; efectul asupra prezenței e neconcludent. Din 43 de studii care au măsurat efectul asupra votului, 5 au găsit un câștig pentru atacator și 5 un efect de bumerang [dovedit, meta-analiză].
+- Lau și colegii (1999, APSR) și Lau, Sigelman și Rovner (2007, Journal of Politics, 111 studii): reclamele negative nu sunt, în medie, mai eficiente decât cele pozitive; sunt ținute minte mai bine; scad încrederea în politică; efectul asupra prezenței e neconcludent. Din 43 de studii care au măsurat efectul asupra votului, 5 au găsit un câștig pentru atacator și 5 un efect de bumerang [dovedit experimental].
 - Ansolabehere și Iyengar („Going Negative”, 1995) au susținut că atacurile scad prezența (până la 6 milioane de voturi pierdute în 1992); replicările nu au confirmat [contestat].
 - Consensul practicienilor: contrastul documentat („eu am făcut X, el a votat Y – iată hotărârea de consiliu”) bate atacul personal; mesagerul contează (omul afectat e mai credibil decât candidatul); atacul fără sursă se întoarce împotriva ta.
 

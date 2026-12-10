@@ -29,7 +29,7 @@ Raportul *Digital 2026: Romania* (DataReportal/Kepios, publicat în noiembrie 20
 | Snapchat | 2,95 milioane | 15,6% din populație | +12,0% | foarte tineri |
 | X | 1,73 milioane | 9,2% din populație | +31,1% | 76,3% bărbați; jurnaliști și politicieni |
 
-Atenție la citire: audiența publicitară nu înseamnă utilizatori activi lunar și nu înseamnă persoane unice; raportul însuși avertizează că cifrele sunt revizuite des. Pentru WhatsApp și Telegram, raportul nu dă cifre. Practicienii consideră WhatsApp principala aplicație de mesagerie a familiilor din România, folosită de la adolescenți la pensionari [consens practicieni; fără cifră verificată].
+Atenție: audiența publicitară nu înseamnă utilizatori activi și nici persoane unice; cifrele sunt revizuite des. Pentru WhatsApp și Telegram, raportul nu dă cifre. Practicienii consideră WhatsApp principala aplicație de mesagerie a familiilor din România, folosită de la adolescenți la pensionari [consens practicieni; fără cifră verificată].
 
 *Digital News Report 2026* al Institutului Reuters (16 iunie 2026), capitolul România [verificat]: încrederea în știri a scăzut la 23% (minimul istoric, al cincilea an consecutiv de scădere; media globală 37%); Pro TV are o acoperire săptămânală de 60% (online și offline), Antena 1 și Digi24 câte 38%; **32% dintre respondenți urmăresc conținut de la creatori axați pe știri**. Concluzia practică: televiziunea rămâne decisivă pentru vârstnici, iar creatorii (podcasteri, tiktokeri, youtuberi de actualitate) sunt deja o sursă de informare pentru o treime din public.
 
@@ -85,7 +85,7 @@ La alegerea parțială din 7 decembrie 2025 pentru Primăria Generală, Bucureș
 
 Detaliile juridice sunt în modulul 05, secțiunea 6.6. Ce contează pentru agentul digital:
 
-- **Definiția acoperă și nivelul local.** Comisia o spune explicit: regulamentul cere ca reclamele politice „la nivel european, național și local” să fie clar etichetate [verificat: pagina Comisiei despre TTPA].
+- **Definiția acoperă și nivelul local.** Comisia precizează explicit că regulamentul cere etichetarea clară a reclamelor politice la nivel european, național și local [verificat: pagina Comisiei despre TTPA].
 - **Calendar:** aplicare integrală din 10 octombrie 2025; actul de punere în aplicare privind etichetele și notele de transparență (formatul, modelul) din 9 iulie 2025; actul privind structura de date a repozitoriului european din 9 aprilie 2026; **pilotul repozitoriului european al reclamelor politice online a fost lansat la 12 octombrie 2026**; ghidurile Comisiei pentru sponsori, furnizori, publisheri și autorități au apărut în octombrie 2025 [verificat: pagina Comisiei].
 - **Ce trebuie să conțină o reclamă politică:** eticheta clară de publicitate politică, sponsorul (cine a plătit și cine îl controlează), suma, alegerile la care se referă și, dacă s-au folosit tehnici de targetare, publicul vizat, plus un link spre nota de transparență.
 - **Targetarea:** cu date personale doar cu consimțământ explicit, separat, dat pentru publicitate politică, cu date colectate direct de la persoană și fără date sensibile (art. 18). Pentru o campanie de primar înseamnă, practic: **plasare contextuală** (secțiunea de știri a orașului, emisiunea locală), nu profilare ✅.
@@ -106,7 +106,7 @@ Consecința strategică: **în 2028 nu există „boost”.** Banii care mergeau
 
 ### 2.4 DSA: ce schimbă pentru o campanie locală
 
-- **Platformele foarte mari** (Facebook, Instagram, TikTok, YouTube, X) trebuie să evalueze și să reducă riscurile sistemice pentru procesele electorale (art. 34–35). Ghidul Comisiei pentru alegeri, adoptat la 26 martie 2024, le cere echipe dedicate alegerilor, etichetarea reclamelor politice și a deepfake-urilor, cooperare cu verificatorii de fapte și analize după alegeri [neverificat acum: data din memorie, consistentă cu literatura].
+- **Platformele foarte mari** (Facebook, Instagram, TikTok, YouTube, X) trebuie să evalueze și să reducă riscurile sistemice pentru procesele electorale (art. 34–35). Ghidul Comisiei pentru alegeri, adoptat la 26 martie 2024, le cere echipe dedicate alegerilor, etichetarea reclamelor politice și a deepfake-urilor, cooperare cu verificatorii de fapte și analize după alegeri [neverificat acum].
 - **Procedura Comisiei împotriva TikTok** (deschisă la 17 decembrie 2024): vizează sistemele de recomandare, în special riscul de „coordinated inauthentic manipulation or automated exploitation”, și politicile TikTok privind reclamele politice și conținutul politic plătit; încălcările suspectate privesc art. 34 alin. 1, art. 34 alin. 2 și art. 35 alin. 1 DSA. Ordinul de păstrare a datelor a fost emis la 5 decembrie 2024 și a acoperit alegerile naționale din UE dintre 24 noiembrie 2024 și 31 martie 2025. Ursula von der Leyen: „Whenever we suspect such interference, especially during elections, we have to act swiftly and firmly.” [verificat: comunicatul Comisiei IP/24/6487]. La data cercetării nu am putut verifica dacă procedura s-a încheiat; în aprilie 2025, comisarul Henna Virkkunen spunea că rezultatul este încă așteptat [verificat: Euronews].
 - **Instrumente pentru campanie:** sesizarea conținutului ilegal (art. 16, „notice and action”), sistemul intern de contestare a deciziilor de moderare (art. 20), organismele de soluționare extrajudiciară a litigiilor (art. 21), semnalizatorii de încredere (art. 22) și plângerea la coordonatorul național, ANCOM (art. 53). Detalii operaționale în secțiunea 8.
 
@@ -116,8 +116,8 @@ Ce s-a putut verifica:
 
 - **Cadrul aplicat la prezidențialele din 2025:** EFOR enumeră drept reglementări aplicabile campaniei online „OUG 1/2025, Legea 334/2006 și Hotărârea AEP 9/2025” și semnalează pagini care au rulat reclame după începerea campaniei (4 aprilie 2025) „cu posibila încălcare” a acestora [verificat: EFOR, policy brief 204].
 - **Marcarea materialelor de publicitate politică online,** așa cum a aplicat-o BEC în 2025 [verificat: Digi24, 5 aprilie 2025]: (1) mențiunea că este „material publicitar politic”; (2) identitatea candidatului sau a partidului care l-a comandat, cu date de contact (pentru candidați: nume, email, adresă poștală dacă este publică; pentru partide: sediul); (3) mențiunea că s-au folosit tehnici de targetare sau de livrare, dacă este cazul; (4) declarația că banii provin exclusiv din surse permise de Legea 334/2006; (5) mențiunea că a fost o promovare electorală plătită, dacă este cazul; (6) **codul unic de identificare al mandatarului financiar**, înregistrat la AEP.
-- **Volum:** în ședința din 4 aprilie 2025, BEC a analizat 69 de materiale online și a decis că „39 dintre acestea încalcă prevederile legale în vigoare şi trebuie înlăturate” [verificat: Digi24]. La 12 aprilie, BEC a ordonat înlăturarea unor materiale ale USR care îl promovau pe Nicușor Dan, pe motiv că USR avea propriul candidat în primul tur [verificat: Wikipedia în română].
-- **Doctrina BEC despre persoanele fizice:** persoanele fără funcții publice devin „actori politici cu potențial de influențare a electoratului” atunci când postează pe platformele foarte mari, „în mod preponderent şi repetitiv”, materiale de propagandă electorală; lipsa etichetării califică materialul drept conținut ilegal. Comunicările jurnalistice și opiniile persoanelor care nu sunt actori politici nu au fost înlăturate, iar afirmațiile despre activitatea aleșilor nu sunt publicitate politică dacă nu conțin un îndemn la vot sau la nevot [verificat: HotNews, 15 aprilie 2025].
+- **Volum:** în ședința din 4 aprilie 2025, BEC a analizat 69 de materiale online și a decis că „39 dintre acestea încalcă prevederile legale în vigoare și trebuie înlăturate” [verificat: Digi24]. La 12 aprilie, BEC a ordonat înlăturarea unor materiale ale USR care îl promovau pe Nicușor Dan, pe motiv că USR avea propriul candidat în primul tur [verificat: Wikipedia în română].
+- **Doctrina BEC despre persoanele fizice:** persoanele fără funcții publice devin „actori politici cu potențial de influențare a electoratului” atunci când postează pe platformele foarte mari, „în mod preponderent și repetitiv”, materiale de propagandă electorală; lipsa etichetării califică materialul drept conținut ilegal. Comunicările jurnalistice și opiniile persoanelor care nu sunt actori politici nu au fost înlăturate, iar afirmațiile despre activitatea aleșilor nu sunt publicitate politică dacă nu conțin un îndemn la vot sau la nevot [verificat: HotNews, 15 aprilie 2025].
 - **Criticile:** Nicușor Dan a afirmat că peste 150 de cetățeni neafiliați politic au avut postări șterse și a numit BEC „Biroul Electoral al Cenzurii” [verificat: HotNews]. Plângerea în cazul fostului judecător Cristi Danileț a fost depusă de AUR.
 
 Ce nu s-a putut verifica și trebuie lămurit de jurist înainte de 2028:
@@ -139,7 +139,7 @@ Articolul 50 [verificat: textul de pe artificialintelligenceact.eu]:
 - **Alin. 4:** cei care folosesc un sistem care generează sau manipulează imagini, sunete sau video de tip deepfake trebuie să dezvăluie că acel conținut este generat sau manipulat artificial; pentru operele evident artistice, satirice sau fictive, obligația se reduce la o dezvăluire potrivită, care să nu strice opera. Textul generat cu IA și publicat pentru a informa publicul despre chestiuni de interes public se dezvăluie, cu excepția cazului în care a trecut printr-o revizuire umană sau un control editorial și o persoană poartă răspunderea editorială.
 - **Alin. 5:** informarea se face „in a clear and distinguishable manner”, cel târziu la prima expunere.
 
-Calendar [verificat: cronologia de implementare de pe același site]: art. 50 se aplică de la **2 august 2026**; sistemele lansate pe piață înainte de această dată trebuie să respecte art. 50 alin. 2 până la **2 decembrie 2026**; obligațiile pentru sistemele cu risc ridicat din anexa III se aplică de la **2 decembrie 2027**, iar pentru cele din anexa I de la 2 august 2028. Datele reflectă amânările discutate în pachetul „Digital Omnibus”; forma finală a pachetului nu a fost verificată în această cercetare.
+Calendar [verificat: cronologia de implementare de pe același site]: art. 50 se aplică de la **2 august 2026**; sistemele lansate pe piață înainte de această dată trebuie să respecte art. 50 alin. 2 până la **2 decembrie 2026**; obligațiile pentru sistemele cu risc ridicat din anexa III se aplică de la **2 decembrie 2027**, iar pentru cele din anexa I de la 2 august 2028. Aceste date par să reflecte amânările din pachetul „Digital Omnibus” propus de Comisie la sfârșitul lui 2025; forma finală a pachetului nu a fost verificată în această cercetare.
 
 Consecința pentru 2028: anexa III, punctul 8 litera b, clasifică drept risc ridicat sistemele de IA destinate să influențeze rezultatul alegerilor sau comportamentul de vot, cu excepția instrumentelor de organizare și logistică ale campaniilor, la ale căror rezultate oamenii nu sunt expuși direct [neverificat acum: formularea, din memorie]. Un chatbot de campanie care discută cu alegătorii despre program ar putea intra aici ⚠️. Sancțiunile pentru încălcarea obligațiilor de transparență ajung, pentru companii, la 15 milioane de euro sau 3% din cifra de afaceri mondială (art. 99) [neverificat acum].
 
@@ -190,7 +190,7 @@ Campania electorală pentru locale începe cu 30 de zile înainte de ziua votăr
 
 ### 3.2 Trump 2016: viteză, volum, media câștigată
 
-- Brad Parscale (director de media digitală din iunie 2016) a folosit liste încărcate în Facebook, Lookalike Audiences și testarea a zeci de mii de variante de reclame (50.000–60.000 pe zi, după propriile declarații) [verificat de modulul 05]; angajați Facebook, Google și Twitter au lucrat alături de campanie („embeds”) [verificat de modulul 05].
+- Brad Parscale a folosit liste încărcate în Facebook, Lookalike Audiences și 50.000–60.000 de variante de reclame pe zi (după propriile declarații), cu angajați Facebook, Google și Twitter alături de campanie („embeds”) [verificat de modulul 05].
 - Twitter a fost motorul agendei: fiecare postare provocatoare devenea știre la TV, adică media câștigată gratuit; în octombrie 2016, campania a difuzat seara emisiuni live pe Facebook din Trump Tower [anecdotic].
 - ⛔ **Partea întunecată:** un oficial al campaniei a descris pentru Bloomberg Businessweek (27 octombrie 2016) „three major voter suppression operations”, cu „dark posts” țintite spre alegători democrați ca să rămână acasă; în 2020, Channel 4 News a relatat că baza de date din 2016 încadra 3,5 milioane de afro-americani în categoria „Deterrence” [anecdotic: jurnalism de investigație]. În UE 2028, targetarea pe date sensibile și fără consimțământ explicit este interzisă de TTPA și GDPR.
 - **Ce se transferă legal:** ritmul de iterație al creativelor organice (aceeași idee în 3–5 variante de hook), reacția în aceeași zi la subiectele locale ✅; provocarea calculată pentru media câștigată este ⚠️ (poate mobiliza adversarul).
@@ -204,7 +204,7 @@ Campania electorală pentru locale începe cu 30 de zile înainte de ziua votăr
 
 ### 3.4 Alexandria Ocasio-Cortez: autenticitate nativă
 
-- A câștigat primarele din 26 iunie 2018 cu circa 57%, contra lui Joe Crowley, unul dintre liderii democrați din Cameră [anecdotic: cifră din memorie]. Clipul de lansare „The Courage to Change” (realizat de colectivul Means of Production) a circulat masiv pentru că arăta viața ei reală, nu un spot clasic [anecdotic].
+- A câștigat primarele din 26 iunie 2018 cu circa 57% contra lui Joe Crowley [anecdotic: cifră din memorie]; clipul de lansare „The Courage to Change” (colectivul Means of Production) a circulat masiv pentru că arăta viața ei reală [anecdotic].
 - Ca aleasă, a explicat politici publice în live-uri pe Instagram din bucătărie și a jucat *Among Us* pe Twitch în octombrie 2020, cu peste 400.000 de spectatori simultan la vârf [anecdotic: presă].
 - **Lecția:** formatul nativ al platformei și conversația directă bat producția scumpă ✅.
 
@@ -215,7 +215,7 @@ Fapte verificate (Wikipedia, articolele despre primare și despre alegerile gene
 - **Primarele democrate (24 iunie 2025):** Mamdani 43,82% în primul tur, Andrew Cuomo 36,12%, Brad Lander 11,26%; după redistribuirea voturilor preferențiale, 56,39% la 43,61%. Cele mai mari primare din istoria orașului.
 - **Alianță declarată:** la 13 iunie 2025, Mamdani și Lander și-au cerut reciproc susținătorilor să-l treacă pe celălalt pe locul doi.
 - **Teren:** până la final, peste 10.000 de voluntari au bătut la peste un milion de uși, în mare parte coordonați cu filiala locală a Democratic Socialists of America.
-- **Gesturi-eveniment:** la 20 iunie a străbătut pe jos Manhattanul de la un capăt la altul, timp de șapte ore, întâlnind susținători; în aceeași zi, la Astor Place, a organizat imprimare gratuită de tricouri.
+- **Gesturi-eveniment:** la 20 iunie a străbătut pe jos Manhattanul de la un capăt la altul, timp de șapte ore, întâlnind susținători; în aceeași zi, la Astor Place, campania a organizat un eveniment gratuit de serigrafie (imprimarea materialelor de campanie).
 - **Identitate vizuală:** culori vii în loc de roșu-alb-albastru, inspirate din bodegi, taxiuri și vânzători stradali, create de designerul Aneesh Bhoopathy.
 - **Multilingvism:** reclame în hindi și muzică de Bollywood pentru alegătorii sud-asiatici.
 - **Risc de proprietate intelectuală:** în octombrie 2025, un spot cu un logo asemănător celui al echipei New York Knicks a atras o somație: echipa a precizat că nu îl susține.
@@ -246,7 +246,6 @@ Transferul pentru 2028 ✅: alegeți o temă-umbrelă locală (de exemplu „ora
 ### 3.9 ⛔ Jair Bolsonaro, Brazilia 2018: mesageria în masă
 
 - Folha de S.Paulo (Patrícia Campos Mello, 18 octombrie 2018) a relatat că firme au cumpărat pachete de mesaje WhatsApp în masă împotriva PT, cu contracte de până la 12 milioane de reali [anecdotic: investigație de presă]. WhatsApp a interzis sute de mii de conturi în acea perioadă și a recunoscut în 2019 că s-au trimis mesaje în masă ilegale prin sisteme automate; autoritatea electorală braziliană a interzis ulterior expres trimiterile în masă [anecdotic, neverificat acum].
-- Un studiu citat în New York Times (Tardáguila, Benevenuto, Ortellado, octombrie 2018) a găsit că, dintre cele mai distribuite 50 de imagini din grupuri politice publice, majoritatea erau false sau înșelătoare [anecdotic; cifrele exacte nereverificate].
 - Mecanismul: conținut nevizibil pentru presă și pentru verificatori, distribuit în grupuri de încredere (familie, biserică), cu ritm industrial.
 - Apărare: un canal propriu de informații verificate, prebunking (avertizarea din timp asupra falsurilor probabile), voluntari care răspund calm în grupurile de familie cu un link oficial. Mesageria în masă fără consimțământ este ⛔ (GDPR, Legea 506/2004, termenii WhatsApp).
 
@@ -263,7 +262,6 @@ Transferul pentru 2028 ✅: alegeți o temă-umbrelă locală (de exemplu „ora
 ### 3.12 Deepfake-urile în alegeri
 
 - Slovacia (septembrie 2023): înregistrare audio falsă cu liderul opoziției, lansată în tăcerea electorală (modulul 03).
-- Statele Unite (ianuarie 2024): apel automat cu vocea clonată a lui Joe Biden, care îndemna alegătorii din New Hampshire să nu voteze în primare; consultantul Steve Kramer a primit o amendă de 6 milioane de dolari de la FCC; un juriu din New Hampshire l-a achitat în 2025 de acuzațiile penale [anecdotic: presă, neverificat acum].
 - România 2025: MAI a avertizat asupra clipurilor deepfake de pe TikTok, iar Bitdefender a semnalat reclame-înșelătorie cu deepfake-uri ale lui Nicușor Dan și George Simion (modulul 03).
 - Lecția: deepfake-ul vine târziu în campanie, când nu mai e timp de demontare. Răspunsul se pregătește dinainte (secțiunea 8.5).
 
@@ -311,7 +309,7 @@ Transferul pentru 2028 ✅: alegeți o temă-umbrelă locală (de exemplu „ora
 
 - **Rețeaua de conturi:** peste 25.000 de conturi au promovat clipurile [verificat: Wikipedia, cu trimitere la BBC]. Modulul 03 notează că ele au devenit foarte active cu circa două săptămâni înainte de vot.
 - **Coordonarea:** prin canale de Telegram și Discord, unde participanții primeau sfaturi despre cum să ocolească mecanismele de securitate ale TikTok, geoblocarea și interdicțiile de spam în comentarii [verificat: Wikipedia, cu trimitere la BBC].
-- **Banii:** contul „bogpr”, înregistrat de Bogdan Peșchir, a făcut donații de peste un milion către alte conturi TikTok, din care circa 381.000 către conturi implicate direct în promovarea lui Georgescu (Wikipedia redă sumele în euro; documentele declasificate, citate de modulele 02 și 03, în dolari) [verificat, cu nepotrivirea de monedă semnalată]. DIICOT a susținut ulterior că Peșchir a cheltuit 4,4 milioane de lei pentru influențarea votului [verificat: Digi24, aprilie 2025].
+- **Banii:** contul „bogpr”, înregistrat de Bogdan Peșchir, a făcut donații de peste un milion către alte conturi TikTok, din care circa 381.000 către conturi implicate direct în promovarea lui Georgescu (Wikipedia redă sumele în euro; documentele declasificate, citate de modulele 02 și 03, în dolari) [verificat, cu nepotrivirea de monedă semnalată]. Potrivit Digi24, Peșchir, urmărit penal de DIICOT alături de alți influenceri, ar fi cheltuit 4,4 milioane de lei pentru influențarea votului [verificat: Digi24, aprilie 2025].
 - **Influencerii:** o agenție (FA Agency) le-ar fi oferit influencerilor câte 1.000 de euro pentru promovarea clipurilor [verificat: Wikipedia, cu trimitere la BBC].
 - **Campania deturnată:** potrivit Snoop.ro (pe baza unor surse din ANAF), PNL a finanțat prin agenția Kensington Communication o campanie care a trimis un scenariu către 130 de influenceri prin platforma nou creată FameUp; hashtagul inițial („echilibru și seriozitate”) a devenit „echilibru și verticalitate”, iar unii influenceri au adăugat numele lui Georgescu în comentarii; Kensington spune că nu a aprobat schimbarea [verificat: Wikipedia, cu trimitere la Snoop]. Documentele serviciilor au comparat metoda sloganului cu o campanie anterioară a unor actori ruși care viza Ucraina [verificat: Wikipedia].
 - **Finanțarea declarată:** Georgescu a declarat zero venituri și zero cheltuieli de campanie [verificat: Wikipedia, cu trimitere la Europa Liberă].
@@ -342,7 +340,7 @@ Transferul pentru 2028 ✅: alegeți o temă-umbrelă locală (de exemplu „ora
 
 - Donații: până la 6 aprilie 2025, aproape 3 milioane de lei din circa 9.600 de donații prin formularul de pe site; donațiile erau afișate public în timp real (anonim sau cu nume), iar donatorilor li se cerea un act de identitate [verificat: EFOR].
 - Buget estimat de candidat: circa 500.000 de euro pentru online și 200.000 pentru afișaj [verificat: EFOR, cu trimitere la HotNews].
-- Cel mai mare cheltuitor pe Meta în ianuarie–martie 2025: 1,22 milioane de lei, 277 de reclame [verificat: EFOR].
+- Cel mai mare cheltuitor pe Meta în primele luni ale lui 2025 (ianuarie–aprilie, în graficul EFOR): 1,22 milioane de lei, 277 de reclame [verificat: EFOR].
 - Rezultat: 20,99% în primul tur, 53,60% în turul doi; prezența a urcat de la 53,21% la 64,72% [verificat: Wikipedia].
 - Conflictul cu BEC asupra postărilor susținătorilor (secțiunea 2.5) arată riscul pentru campaniile bazate pe voluntari online.
 - Lecția ✅: transparența banilor (donații vizibile, raport de cheltuieli) este ea însăși conținut. Atenție: la primărie există un singur tur, deci mobilizarea „anti-adversar” din turul doi trebuie construită înainte de unica zi de vot (modulul 02).
@@ -410,7 +408,6 @@ Structura de bază a unui clip: hook (0–2 secunde) → context (3–10) → do
 - Sunetul contează mai mult decât imaginea: microfon wireless cu clips.
 - Muzică: doar din bibliotecile licențiate ale platformei sau fără muzică; conturile politice au restricții la muzica comercială ⚠️.
 - Fără sigle, mascote sau personaje protejate (vezi somația Knicks din cazul Mamdani) ⚠️.
-- Durate maxime orientative: Shorts până la 3 minute, Reels până la 3 minute [neverificat acum: limite schimbate des de platforme].
 
 ### 5.5 Cadența pe faze
 
@@ -619,4 +616,111 @@ Scara: privitor → urmăritor → abonat → participant (live, întâlnire) �
 - Organizare relațională ✅: voluntarul își invită singur prietenii; campania nu le colectează datele fără acord.
 - Ce arată cercetarea: mesajul Facebook de tip „am votat”, cu fețele prietenilor, a crescut prezența într-un experiment pe 61 de milioane de oameni, estimat la circa 340.000 de voturi în plus (Bond și colegii, 2012) [dovedit experimental]; în schimb, o campanie de reclame digitale de 2 milioane de oameni nu a crescut prezența în medie (Aggarwal și colegii, 2023) [dovedit experimental]. Presiunea socială dintre prieteni bate reclama.
 
-<!-- CONTINUARE -->
+## 10. Calendare de conținut
+
+### 10.1 Precampania: 90 de zile (săptămânile 1–13)
+
+| Săpt. | Obiectiv | Conținut principal | Acțiune cerută |
+| --- | --- | --- | --- |
+| 1 | fundația | profiluri curățate, bio, site minim, politica de moderare | urmărește pagina |
+| 2 | prezentarea | „De ce candidez” (60 de secunde) și „Cine sunt” | intră în canalul WhatsApp |
+| 3 | ascultarea | turul cartierelor, 5 clipuri „Am mers să văd” | trimite problema străzii tale |
+| 4 | prima dovadă | harta problemelor primite (date agregate) | completează formularul |
+| 5 | seria-semnătură | lansarea seriei săptămânale (cronometrul, cifra zilei) | distribuie |
+| 6 | comunitatea | primul live de întrebări și răspunsuri | pune o întrebare |
+| 7 | oamenii locului | 3 portrete de vecini | recomandă un om |
+| 8 | recrutarea | prima întâlnire de voluntari, transmisă parțial | înscrie-te voluntar |
+| 9 | soluțiile I | „Cum repar” pentru primele 3 teme | votează prioritatea |
+| 10 | soluțiile II | încă 3 teme, cu exemple din alte orașe | propune o soluție |
+| 11 | credibilitatea | echipa, susținerile, transparența banilor | donează prin mandatar |
+| 12 | programul | lansarea programului co-creat, pe cartiere | citește-l pe site |
+| 13 | pregătirea campaniei | marcaj, cod de mandatar, arhivă, plan de răspuns rapid | rezervă-ți o tură de voluntariat |
+
+### 10.2 Campania: 30 de zile
+
+| Zilele | Temă | Formate | Acțiune cerută |
+| --- | --- | --- | --- |
+| 30–28 | lansarea | eveniment transmis în direct, clipul de lansare | vino la lansare |
+| 27–22 | programul pe cartiere | un cartier pe zi: walk-and-talk, live seara | adu un vecin la întâlnire |
+| 21–15 | contrastul | comparații documentate cu bilanțul adversarului | distribuie dovada |
+| 14–10 | oamenii | susțineri ale unor vecini, creatori locali neplătiți | spune-ne de ce votezi |
+| 9–5 | dezbateri | clipuri din dezbateri, răspunsuri la întrebări | urmărește dezbaterea |
+| 4–2 | mobilizarea | secția de votare, programul, transportul legal | confirmă că votezi |
+| 1 (vineri) | ultimul apel | mesajul final al candidatului, ultimul live | spune la trei prieteni |
+| sâmbătă de la 7:00 și duminică | tăcere | nimic partizan | nimic |
+
+## 11. Idei concrete de postări și clipuri
+
+### 11.1 Patruzeci de idei pentru contracandidat
+
+1. Cronometrez autobuzul de la ora 7:30 din cartierul X.
+2. Factura la apă a unei familii, explicată rând cu rând.
+3. Bugetul primăriei pe o coală A4.
+4. Cele mai mari 5 contracte ale primăriei, din SEAP, pe înțelesul tuturor.
+5. O zi la ghișeul de urbanism: cât durează un aviz.
+6. Harta gropilor trimise de oameni.
+7. „Am mers să văd” parcul închis de doi ani.
+8. Lista de așteptare la creșă, cu un părinte.
+9. Noaptea cu echipele de deszăpezire sau de salubrizare.
+10. Trei orașe de mărime apropiată care au rezolvat problema X.
+11. Răspuns video la cel mai dur comentariu al săptămânii.
+12. „Ce aș face în primele 100 de zile.”
+13. Interviu cu un antreprenor local despre taxe și avize.
+14. Plimbarea pe jos prin tot orașul, filmată în direct.
+15. Școala fără sală de sport: vorbim cu profesorul de sport.
+16. Cât costă parcarea și unde nu există locuri.
+17. Iluminatul stradal: harta străzilor întunecate.
+18. Programul, explicat în 60 de secunde pentru fiecare cartier.
+19. Live „Bugetul pe înțelesul tuturor”.
+20. Portretul unui voluntar: de ce vine.
+21. Banii campaniei: de unde vin și pe ce se duc.
+22. Promisiunile neîndeplinite ale mandatului, cu documente.
+23. Ce spun hotărârile consiliului local din ultima lună.
+24. Drumul spre spital, cronometrat.
+25. Transportul elevilor din satele aparținătoare.
+26. Piața agroalimentară dimineața, cu producătorii.
+27. Ce am învățat dintr-o vizită într-un oraș-model.
+28. Întrebările copiilor despre oraș.
+29. Accesibilitatea: traseul unui om în scaun cu rotile.
+30. Gunoiul: cine ridică, cât plătim, cât reciclăm.
+31. Un minut cu un pensionar despre ce s-a schimbat în 30 de ani.
+32. „Mă întrebați de ce candidez.”
+33. Greșeala mea de care îmi pare rău și ce am învățat.
+34. Dezbaterea pe care o propun adversarului.
+35. Ce nu promit și de ce.
+36. Proiecte europene pierdute sau neaccesate, cu date publice.
+37. Livestream de la o ședință publică a consiliului (unde regulile permit).
+38. Clip în limba minorității locale, verificat de un vorbitor nativ.
+39. Răspunsuri la 10 întrebări strânse pe canalul WhatsApp.
+40. Ultimul mesaj: „Ce se schimbă luni dacă votezi duminică.”
+
+### 11.2 Douăzeci de idei pentru primarul în funcție
+
+Toate pe pagina de candidat, produse cu bani de campanie, nu cu resursele primăriei ⛔.
+
+1. Înainte și după: aceeași stradă, la distanță de patru ani.
+2. Raportul mandatului în 60 de secunde, cu cifre verificabile.
+3. Lucrarea întârziată: ce s-a întâmplat și când se termină.
+4. Răspuns la critica cea mai frecventă.
+5. O zi din agenda primarului, fără regie.
+6. Echipele care lucrează noaptea.
+7. Banii europeni atrași, pe proiecte.
+8. Ce n-am reușit și de ce.
+9. Planul pentru următorii patru ani, pe cartiere.
+10. Locuitori care vorbesc despre o investiție.
+11. Live cu întrebări libere, inclusiv cele incomode.
+12. Harta investițiilor pe cartiere.
+13. Taxele locale: cât au crescut sau scăzut și de ce.
+14. Comparație cu orașe de mărime apropiată.
+15. Ce urmează în primele 100 de zile ale noului mandat.
+16. Voluntarii campaniei, nu angajații primăriei.
+17. Lecțiile unei crize gestionate (inundație, avarie).
+18. Răspuns documentat la un fals care circulă.
+19. Proiectele începute care au nevoie de încă un mandat.
+20. Mesajul final: „Continuăm ce am început, iată dovezile.”
+
+## 12. Limitări și puncte neverificate
+
+- Căutarea web a fost indisponibilă în această cercetare (limita sesiunii fusese atinsă de alți agenți). Verificările s-au făcut prin citirea directă a unor pagini cunoscute (lista în surse.md) și prin preluarea faptelor verificate de modulele 01, 02, 03 și 05.
+- Neverificate: textul și aplicabilitatea la alegerile locale ale OUG 1/2025 și ale Hotărârii AEP 9/2025; autoritatea națională TTPA; stadiul procedurii Comisiei împotriva TikTok în 2026; politicile X, Snapchat și Spotify pentru 2028; lista semnalizatorilor de încredere din România; cifrele exacte din cazurile Bolsonaro, Moldova și AOC; numărul voluntarilor lui Mamdani în alegerile generale.
+- Regulile se pot schimba până în 2028 (proiectul AEP din 2026, propunerile de alegere a primarilor în două tururi menționate în modulul 05). Agentul reverifică secțiunea 2 la începutul precampaniei.

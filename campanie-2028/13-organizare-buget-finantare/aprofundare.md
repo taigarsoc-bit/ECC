@@ -490,7 +490,7 @@ Reguli de numerar:
 | Plafonul de cheltuieli (secțiunea 9.4) | monitorizare săptămânală |
 | Rambursarea după prag: 3% la prezidențialele din 2025 [verificat: HotNews]; la locale, de verificat | se recuperează doar cheltuieli documentate, plătite prin mandatar |
 | Raportul în 15 zile, cererea de rambursare în 30 de zile (prezidențialele din 2024) [verificat: Europa Liberă] | echipa financiară mai lucrează o lună după vot |
-| Bunurile cu valoare simbolică, inscripționate cu însemnele formațiunii, nu sunt corupere a alegătorilor (Codul penal, art. 386 alin. 2: „bunurile cu valoare simbolică, inscripţionate cu însemnele unei formaţiuni politice”) [verificat: textul articolului] | pixuri și insigne da; alimente, obiecte de uz casnic, vouchere nu ⛔ |
+| Bunurile cu valoare simbolică, inscripționate cu însemnele formațiunii, nu sunt corupere a alegătorilor (Codul penal, art. 386 alin. 2: „bunurile cu valoare simbolică, inscripționate cu însemnele unei formațiuni politice”) [verificat: textul articolului] | pixuri și insigne da; alimente, obiecte de uz casnic, vouchere nu ⛔ |
 | Meta, Google și TikTok nu acceptă reclame politice în UE [verificat de modulul 06] | bugetul digital se mută în producție și comunitate |
 
 ### 10.2 Fluxul de lucru al mandatarului financiar ✅

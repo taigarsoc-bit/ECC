@@ -4,7 +4,7 @@ Al doilea fișier al dosarului agentului `axelrod`. Conține: (a) cărțile și 
 
 Etichete: ✅ legal și etic · ⚠️ legal, dar riscant sau zonă gri (cu explicație) · ⛔ ilegal în România sau în UE (doar ca știință și apărare). Regulile juridice apar într-un singur rând, doar acolo unde schimbă o tactică; detaliile juridice sunt în modulele echipei (04, 05, 06, 10).
 
-**Notă de metodă.** Cartea nu a putut fi citită integral (drepturi de autor), iar recenziile marilor publicații nu au fost accesibile: New York Times, Guardian, The Economist și Chicago Tribune au refuzat accesul automat, Publishers Weekly nu a recenzat cartea, iar bugetul de căutări web al sesiunii s-a epuizat devreme. Rezumatul este construit din fișa bibliografică (Open Library), din descrierea editorului, din interviul lung cu Bill Kristol (2017), din Wikipedia și din relatări publice. Ce nu am putut confirma direct este marcat **[neverificat]**.
+**Notă de metodă.** Cartea nu a putut fi citită integral (drepturi de autor), iar recenziile marilor publicații nu au fost accesibile: New York Times, Guardian, The Economist și Chicago Tribune au refuzat accesul automat, Publishers Weekly nu a recenzat cartea. Rezumatul este construit din fișa bibliografică (Open Library), din descrierea editorului, din interviul lung cu Bill Kristol (2017), din Wikipedia și din relatări publice. Ce nu am putut confirma direct este marcat **[neverificat]**.
 
 ## Partea (a): cărțile și lucrările lui
 
@@ -37,7 +37,7 @@ Memoriile urmează cronologic viața autorului: copilăria din Manhattan, formar
 
 #### Dezvăluirea cea mai comentată
 
-Potrivit relatărilor din februarie 2015, Axelrod scrie că Obama susținea în privat căsătoria între persoane de același sex, dar în 2008 s-a declarat public împotrivă, acceptând sfatul consilierilor mai pragmatici, între care și autorul; Obama și-a anunțat public susținerea în mai 2012 [neverificat direct]. Pentru dosar, episodul contează de două ori: arată poziționarea tactică pe o temă sensibilă (tehnica T19 de mai jos) și arată că astfel de poziționări ies, în cele din urmă, la iveală.
+Axelrod scrie că Obama susținea în privat căsătoria între persoane de același sex, dar în 2008 a susținut public doar uniunile civile, la sfatul autorului, care recunoaște că l-a îndemnat să-și ascundă poziția; Obama era stânjenit de compromis și i-ar fi spus după un eveniment: „I'm just not very good at bullshitting” (Time, Zeke Miller, 10 februarie 2015: „Axelrod: Obama Misled Nation When He Opposed Gay Marriage in 2008”). Obama și-a anunțat public susținerea în mai 2012. Pentru dosar, episodul contează de două ori: arată poziționarea tactică pe o temă sensibilă (tehnica T19 de mai jos) și arată că astfel de poziționări ies, în cele din urmă, la iveală.
 
 #### Lecțiile cele mai utile pentru o campanie de primar
 
@@ -52,7 +52,7 @@ Potrivit relatărilor din februarie 2015, Axelrod scrie că Obama susținea în 
 
 #### Citate și recepție
 
-Nu am putut verifica direct citate din carte; citatele lui Axelrod din acest dosar vin din interviuri și articole cu sursă accesibilă. Cartea a fost discutată pe larg în presa americană și britanică la apariție, dar recenziile nu au fost accesibile pentru această rundă [de completat].
+Singurul citat din carte verificat prin presă este replica lui Obama despre căsătoria între persoane de același sex (Time, 2015); celelalte citate ale lui Axelrod din acest dosar vin din interviuri și articole cu sursă accesibilă. Cartea a fost discutată pe larg în presa americană și britanică la apariție, dar recenziile nu au fost accesibile pentru această rundă [de completat].
 
 ### The Obama Theory of Trump (The New York Times, ianuarie 2016)
 
@@ -89,7 +89,7 @@ Ce reține agentul: teoria este despre **calități personale și stil**, nu des
 
 ### Cărți despre campaniile lui
 
-- **David Plouffe, *The Audacity to Win* (Viking, 2009).** Campania din 2008 văzută de managerul ei. Arată diviziunea muncii: Plouffe la organizare și aritmetică, Axelrod la mesaj și media; decizia din criza Wright luată în trei, de Obama, Plouffe și Axelrod; tonul relației (Axelrod îl tachina pe Plouffe că e „a terrible businessman”). Rezumatul detaliat este în dosarul `plouffe`.
+- **David Plouffe, *The Audacity to Win* (Viking, 2009).** Campania din 2008 văzută de managerul ei. Arată diviziunea muncii: Plouffe la organizare și aritmetică, Axelrod la mesaj și media; decizia din criza Wright luată în trei, de Obama, Plouffe și Axelrod; tonul relației dintre ei [anecdotele, neverificate în extrasele accesibile]. Rezumatul detaliat este în dosarul `plouffe`.
 - **John Heilemann și Mark Halperin, *Game Change* (2010) și *Double Down* (2013).** Culisele campaniilor din 2008 și 2012, inclusiv pregătirea dezbaterilor; detaliile despre Axelrod nu le-am verificat în această rundă [neverificat].
 - **Harvard Institute of Politics, *Campaign for President: The Managers Look at 2012* (2013).** Transcrierile conferinței din 29–30 noiembrie 2012, la care echipele Obama și Romney și-au explicat deciziile; participarea și intervențiile lui Axelrod nu le-am verificat.
 - **Sasha Issenberg, *The Victory Lab* (2012), și articolul lui din MIT Technology Review (19 decembrie 2012).** Partea de date a campaniilor lui Obama: experimente, modele de persuasiune, cumpărarea spațiului TV după alegătorii-țintă.
@@ -256,7 +256,7 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 - **Cazurile documentate.** Illinois, 2004. Blair Hull, favorit în sondaje și autofinanțat, s-a prăbușit după ce presa a publicat, la sfârșitul lui februarie 2004, detalii din dosarul lui de divorț [neverificat direct]; rolul taberei Obama a rămas disputat, iar afirmațiile că presa ar fi fost încurajată discret nu au o dovadă publică pe care s-o fi putut verifica. În alegerile generale, republicanul Jack Ryan s-a retras după ce dosarele lui de custodie au fost făcute publice de un judecător din Los Angeles, pe 22 iunie 2004, la cererea ziarului Chicago Tribune și a postului WLS-TV.
 - **De ce funcționează.** Viața privată domină ciclul de știri; beneficiarul pare curat.
 - **Consecințe.** Victoria rămâne umbrită de suspiciune; tehnica devine precedent împotriva ta.
-- **România 2028.** ✅ Contrast din surse publice: contracte în SEAP, hotărâri de consiliu, rapoarte ale Curții de Conturi, promisiunile din campania trecută, declarațiile publice (atenție: declarațiile de avere nu mai sunt publice după decizia CCR din mai 2025). ⚠️ Viața privată, chiar adevărată: risc mare de recul și de proces. ⛔ Accesul la dosare sigilate, medicale, fiscale sau de familie, scurgerea de date personale, supravegherea, accesul în conturi sau dispozitive.
+- **România 2028.** ✅ Contrast din surse publice: contracte în SEAP, hotărâri de consiliu, rapoarte ale Curții de Conturi, promisiunile din campania trecută, declarațiile publice (atenție: regimul de publicare a declarațiilor de avere a fost afectat de o decizie CCR din 2025, semnalată de modulul juridic; se confirmă înainte de folosire [neverificat aici]). ⚠️ Viața privată, chiar adevărată: risc mare de recul și de proces. ⛔ Accesul la dosare sigilate, medicale, fiscale sau de familie, scurgerea de date personale, supravegherea, accesul în conturi sau dispozitive.
 - **Apărare.** Cercetarea despre tine însuți, înaintea adversarului (agentul `atwater`): tot ce poate ieși, cu răspuns pregătit. Dacă iese ceva privat, răspunzi o singură dată, calm, și pui o limită; accesul ilegal la date se sesizează la poliție și la ANSPDCP.
 
 ### T18. Mobilizarea „cetățenească” fabricată (astroturf) ⛔ · varianta legală ✅
@@ -271,7 +271,7 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 ### T19. Poziționarea tactică pe teme sensibile ⚠️
 
 - **Ce este.** Candidatul afirmă public o poziție mai prudentă decât convingerea lui privată, ca să nu piardă un grup-cheie.
-- **Cazul documentat.** Căsătoria între persoane de același sex, 2008: potrivit relatărilor despre *Believer*, Obama a declarat public o poziție contrară convingerii private, la sfatul consilierilor pragmatici, între care Axelrod; în mai 2012 și-a anunțat public susținerea [neverificat direct].
+- **Cazul documentat.** Căsătoria între persoane de același sex, 2008: potrivit propriei mărturisiri din *Believer* (relatată de Time, februarie 2015), Obama a declarat public o poziție contrară convingerii private, la sfatul lui Axelrod; în mai 2012 și-a anunțat public susținerea.
 - **De ce funcționează.** Pe termen scurt, evită pierderea unor alegători conservatori.
 - **Consecințe.** Când adevărul iese la iveală, costă tocmai capitalul de autenticitate pe care Axelrod îl consideră decisiv; „evoluția” publică trebuie apoi explicată.
 - **România 2028.** ⚠️ Legal, dar riscant pe teme precum relația cu Biserica, minoritățile, refugiații, drepturile LGBT. Varianta onestă: candidatul spune ce va face ca primar (aplică legea, tratează pe toată lumea egal) și, dacă e întrebat, ce crede, fără să mintă; are dreptul să nu transforme campania locală într-o dispută ideologică națională.
@@ -306,7 +306,7 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 ### T23. Testarea mesajelor și a spoturilor ✅ · ⛔ sondajele false
 
 - **Ce este.** Niciun spot important nu se difuzează fără test: grupuri de discuție pentru cuvinte și reacții, teste online pentru variante, sondaje pentru alegerea temelor.
-- **Cazul documentat.** În 2012, campania a testat online peste 500 de reclame, iar specialistul în grupuri de discuție David Binder a lucrat cu un grup privat online de 100 de alegători nehotărâți (MIT Technology Review, 2012). Detaliile sunt în partea (d).
+- **Cazul documentat.** În 2012, campania a creat și testat peste 500 de reclame, iar specialistul în grupuri de discuție David Binder a lucrat cu un grup privat online de 100 de alegători nehotărâți (MIT Technology Review, 2012). Detaliile sunt în partea (d).
 - **De ce funcționează.** Intuiția echipei prezice slab ce convinge; diferențele dintre spoturi pot fi mari.
 - **România 2028.** ✅ Teste ieftine: 2–4 grupuri de discuție, panel online, postări organice A/B, „testul cartonașelor” pe stradă. ⚠️ Sondajele de influențare (push polls), întrebări care strecoară acuzații sub forma unui sondaj: manipulare ușor de expus. ⛔ Sondaje inventate sau publicate fără metodologia cerută de regulile electorale.
 - **Apărare.** Cere metodologia completă a oricărui sondaj publicat de adversar; documentează și sesizează sondajele fără metodologie.
@@ -326,7 +326,7 @@ Din cariera lui reiese o ordine constantă, pe care agentul o păstrează:
 
 ### Sondajele și grupurile de discuție
 
-- **Echipa de cercetare.** În 2008 și 2012, sondajele lui Obama au fost conduse de Joel Benenson [neverificat direct], iar grupurile de discuție de David Binder; în 2012, Binder a lucrat cu un grup privat online de 100 de alegători nehotărâți, iar campania a testat online peste 500 de reclame (MIT Technology Review, decembrie 2012).
+- **Echipa de cercetare.** Joel Benenson a fost pollsterul principal (confirmat pentru 2012 de MIT Technology Review; pentru 2008, neverificat aici), iar grupurile de discuție le-a condus David Binder; în 2012, Binder a lucrat cu un grup privat online de 100 de alegători nehotărâți, iar campania a creat și testat peste 500 de reclame (MIT Technology Review, decembrie 2012).
 - **Volumul în 2012.** În fiecare stat-cheie, 5.000–10.000 de interviuri scurte pe săptămână, plus 1.000 de interviuri lungi; centrul de apeluri putea plasa 1,2 milioane de apeluri pe zi (detaliile sunt în dosarul `messina` și în modulul 05).
 - **Ce căuta Axelrod în cercetare.** Nu doar procente, ci cuvintele oamenilor și calitățile personale pe care le asociază cu candidații: materia primă pentru remediu și pentru povestea candidatului [interpretare din practica lui].
 - **Limita, spusă de el.** În 2016 vedea panouri Trump în fiecare curte din Michiganul rural, iar sondajele spuneau altceva; ochii au avut dreptate (Kristol, 2017). Regula: cercetarea se verifică pe teren, nu se venerează.
@@ -339,7 +339,7 @@ Aici răspundem direct la întrebarea „cum au folosit campaniile americane dat
 - **2012, Narwhal.** Proiectul care a legat bazele de date separate (e-mail, donații, voluntariat, teren), astfel încât mesajele să țină cont de istoricul fiecărui susținător; manager de produs: Carol Davidsen.
 - **2012, modelele de persuasiune.** Experimentele au arătat ce tipuri de alegători pot fi convinși și cu ce mesaje; fiecare alegător primea scoruri de sprijin, de participare și de persuasiune (detaliile în dosarul `messina`).
 - **2012, Optimizer.** Ziua era împărțită în 96 de sferturi de oră, iar intervalele de pe 60 de canale erau ordonate după numărul de alegători persuadabili atinși pe dolar. Printr-un contract de 350.000 de dolari, firma Rentrak a potrivit lista alegătorilor persuadabili cu datele de vizionare de la decodoarele operatorilor de cablu, folosind identificatori de gospodărie care mascau datele personale; din septembrie, campania a avut și date secundă cu secundă de la un operator de cablu din Toledo, Ohio. Rezultatul: spoturile lui Axelrod ajungeau și în emisiuni ieftine, de divertisment, urmărite de alegătorii-țintă, nu doar la știri.
-- **2012, Facebook „targeted sharing”.** Circa un milion de susținători au dat aplicației campaniei acces la datele lor de Facebook, inclusiv la listele de prieteni; aplicația le arăta prietenii pe care campania voia să-i convingă sau să-i mobilizeze, iar susținătorul le trimitea personal mesajul. Carol Davidsen a scris în martie 2018: „Facebook was surprised we were able to suck out the whole social graph” (Facebook a fost surprins că am reușit să extragem întregul graf social), adăugând că platforma nu i-a oprit. Rayid Ghani, fost șef al echipei științifice, a replicat că nu au obținut datele de contact ale prietenilor și nu i-au contactat direct (AP, 21 martie 2018). Prietenii nu își dăduseră acordul.
+- **2012, Facebook „targeted sharing”.** Circa un milion de susținători au dat aplicației campaniei acces la datele lor de Facebook, inclusiv la listele de prieteni; aplicația le arăta prietenii pe care campania voia să-i convingă sau să-i mobilizeze, iar susținătorul le trimitea personal mesajul. Carol Davidsen a scris pe Twitter, în martie 2018, că Facebook a fost surprins că echipa a reușit să extragă întregul graf social („suck out the whole social graph”) și că platforma nu i-a oprit, „because they were on our side” (pentru că erau de partea noastră) [formularea despre graful social nu apare în articolul AP; textul exact al tweetului, neverificat direct]. Rayid Ghani, fost șef al echipei științifice, a replicat că campania nu a extras tot ce era disponibil și a contactat doar oameni care îi dăduseră acces la adresele lor de e-mail (AP, 21 martie 2018). Prietenii nu își dăduseră acordul.
 
 ### Ce se poate face legal în România și în UE în 2028
 

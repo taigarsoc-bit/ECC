@@ -4,7 +4,7 @@ Dosar de studiu pentru agentul `axelrod`, strategul de mesaj și narativ al echi
 
 Legenda etichetelor folosite în toate fișierele dosarului: ✅ legal și etic · ⚠️ legal, dar riscant sau zonă gri (cu explicație) · ⛔ ilegal în România sau în UE (doar ca știință și apărare).
 
-Citatele sunt redate exact, în engleză, cu traducere; fiecare are cel mult două fraze și sursa indicată. Marcajul **[neverificat]** arată o afirmație pe care nu am putut-o confirma direct în această rundă: bugetul de căutări web al sesiunii s-a epuizat devreme, iar mai multe surse-cheie (New York Times, Chicago Tribune, The Economist, The Guardian, MasterClass) au refuzat accesul automat. Agentul tratează aceste puncte ca ipoteze și le reverifică înainte de orice folosire publică. Lista surselor este în `surse.md`.
+Citatele sunt redate exact, în engleză, cu traducere; fiecare are cel mult două fraze și sursa indicată. Marcajul **[neverificat]** arată o afirmație pe care nu am putut-o confirma direct într-o sursă accesibilă (mai multe surse-cheie, ca New York Times, Chicago Tribune, The Economist, The Guardian și MasterClass, refuză accesul automat). Agentul tratează aceste puncte ca ipoteze și le reverifică înainte de orice folosire publică. Lista surselor este în `surse.md`.
 
 ## Fișa pe scurt
 
@@ -43,7 +43,7 @@ Citatele sunt redate exact, în engleză, cu traducere; fiecare are cel mult dou
 - **1985.** Fondează Axelrod & Associates.
 - **1986, Illinois.** Este angajat întâi de Neil Hartigan, apoi trece la Adlai Stevenson III, candidatul democrat la funcția de guvernator, care pierde în fața guvernatorului republican Jim Thompson.
 - **1987, Harold Washington.** Realegerea primului primar afro-american al orașului Chicago, după un mandat blocat de „Council Wars” (războiul cu majoritatea ostilă din consiliu): 53,78% pe 7 aprilie 1987, față de 41,96% pentru Ed Vrdolyak și 4,26% pentru republicanul Donald Haider.
-- **1989, Richard M. Daley.** După moartea lui Washington (noiembrie 1987), orașul organizează alegeri speciale. Daley câștigă pe 4 aprilie 1989 cu 55,43%, față de 41,11% pentru Timothy Evans și 3,46% pentru Ed Vrdolyak. Axelrod devine strategul lui de lungă durată („longtime strategist”, Wikipedia); rolul lui în fiecare realegere ulterioară nu l-am verificat.
+- **1989, Richard M. Daley.** După moartea lui Washington (noiembrie 1987), orașul organizează alegeri speciale. Daley câștigă pe 4 aprilie 1989 cu 55,43%, față de 41,11% pentru Timothy Evans și 3,46% pentru Ed Vrdolyak. Campania lui Daley a fost condusă de doi consultanți tineri veniți din campania lui Simon din 1984, David Wilhelm și David Axelrod (Wikipedia, articolul despre alegerile din 1989). Axelrod devine strategul lui de lungă durată („longtime strategist”, Wikipedia); rolul lui în fiecare realegere ulterioară nu l-am verificat.
 - **1989–1999, primarii marilor orașe.** Consultant pentru o serie de candidați afro-americani la primăria unor orașe mari: Michael R. White (Cleveland, ales în 1989), Dennis Archer (Detroit, 1993), Lee P. Brown (Houston, 1997), Anthony A. Williams (Washington, D.C., 1998) și John F. Street (Philadelphia, 1999). Anii sunt cei ai primei alegeri a fiecăruia; implicarea lui Axelrod în fiecare ciclu electoral nu am verificat-o separat. The Economist l-a descris în 2008 drept specialist în „packaging black candidates for white voters” (ambalarea candidaților de culoare pentru alegătorii albi).
 - **1992.** Bettylu Saltzman, activistă democrată din Chicago, i-l prezintă pe Barack Obama, pe atunci tânăr avocat care conducea o campanie de înregistrare a alegătorilor (Project Vote).
 
@@ -57,24 +57,24 @@ Citatele sunt redate exact, în engleză, cu traducere; fiecare are cel mult dou
 - **2002–2003, Ontario.** I-a ajutat pe liberalii din Ontario și pe Dalton McGuinty să câștige alegerile provinciale din octombrie 2003.
 - **2004, John Edwards.** A pornit ca autor al reclamelor în campania prezidențială a lui Edwards; a pierdut responsabilitatea pentru reclame, dar a rămas purtător de cuvânt. Concluzia lui ulterioară: candidatul „has to close the deal” (trebuie să încheie vânzarea), lucru care „never happened with John” (nu s-a întâmplat niciodată cu John — Wikipedia).
 - **2004, Barack Obama.** Din toamna lui 2002, Obama îl avea deja pe Axelrod pentru media campaniei de Senat (Wikipedia). Obama câștigă primarele democrate pe 16 martie 2004 cu 52,8% (Dan Hynes 23,7%, Blair Hull 10,8%) și alegerile generale cu 69,97%, față de 27,05% pentru Alan Keyes. Pe 27 iulie 2004, discursul principal de la Convenția Națională Democrată îl face cunoscut în toată țara.
-- **2006, trei fronturi.** Consultant pentru Eliot Spitzer (guvernator, New York) și Deval Patrick (guvernator, Massachusetts, câștigat cu 55,03%, față de 34,95% pentru Kerry Healey); consilier politic principal al comitetului democraților pentru Camera Reprezentanților (DCCC), condus de Rahm Emanuel, într-un an în care democrații au câștigat 31 de locuri și majoritatea. Prin AKPD, și campania de Senat a lui Herb Kohl (Wisconsin).
+- **2006, trei fronturi.** Consultant pentru Eliot Spitzer (guvernator, New York) și Deval Patrick (guvernator, Massachusetts, câștigat cu 55,03%, față de 34,95% pentru Kerry Healey); consilier politic principal al comitetului democraților pentru Camera Reprezentanților (DCCC), condus de Rahm Emanuel, într-un an în care democrații au câștigat 31 de locuri și majoritatea.
 
 ### Obama 2008 (februarie 2007 – noiembrie 2008)
 
 - **Rolul.** Strateg-șef și consultant media: mesajul zilnic, discursurile-cheie, reclamele, poziționarea față de adversari; managerul campaniei era David Plouffe. Titlul din The New York Times din 26 octombrie 2008: „Long by Obama's Side, an Adviser Fills a Role That Exceeds His Title” (de mult timp alături de Obama, un consilier ocupă un rol care îi depășește titlul).
 - **Teza.** Înainte de 2008, Axelrod i-a spus lui Obama că oamenii „never pick the replica of what they had” (nu aleg niciodată replica a ceea ce au avut — Kristol, 2017). După George W. Bush, remediul era un candidat calm, deliberativ, din afara Washingtonului.
 - **Încadrarea contra lui Hillary Clinton.** Schimbare contra experienței: „being the consummate Washington insider is not where you want to be” (să fii omul Washingtonului prin excelență nu e poziția în care vrei să fii), într-un an al schimbării. Cursa a fost grea și personal: Clinton strânsese fonduri pentru CURE.
-- **Sloganurile.** „Change We Can Believe In” (schimbare în care putem crede) și refrenul „Yes We Can”, rostit în discursul de după înfrângerea din New Hampshire (8 ianuarie 2008). „Yes we can” fusese sloganul campaniei de Senat din 2004; relatările spun că Obama l-a găsit inițial prea simplu și că Michelle Obama l-a convins să-l păstreze [anecdotic, neverificat direct].
+- **Sloganurile.** „Change We Can Believe In” (schimbare în care putem crede) și refrenul „Yes We Can”, rostit în discursul de după înfrângerea din New Hampshire (8 ianuarie 2008). „Yes we can” fusese sloganul campaniei de Senat din 2004; relatările spun că Obama l-a găsit inițial prea simplu și că Michelle Obama l-a convins să-l păstreze [anecdotic, neverificat direct; Wikipedia nu menționează originea din 2004].
 - **Criza Wright (martie 2008).** După difuzarea predicilor incendiare ale pastorului Jeremiah Wright, decizia a fost luată de Obama, Plouffe și Axelrod: un discurs amplu despre rasă, „A More Perfect Union” (Philadelphia, 18 martie 2008), scris în mare parte de Obama, fără sondaj prealabil (detaliile sunt în dosarul `plouffe`).
 - **Reclamele biografice.** Între 6 iunie și 26 iulie 2008: spoturi despre biografia și patriotismul lui Obama în 18 state, inclusiv Alaska și Carolina de Nord, în valoare de 27 de milioane de dolari (McCain și republicanii: 24,6 milioane).
 - **Filmul de o jumătate de oră.** Pe 29 octombrie 2008, „American Stories, American Solutions” (povești americane, soluții americane), difuzat simultan pe șapte rețele, cu 30,1 milioane de telespectatori (detalii în `carti-metode-tehnici.md`).
-- **Rezultatul.** 52,9% față de 45,7% și 365 de voturi electorale față de 173. Campania a încasat 670,7 milioane de dolari până la 24 noiembrie 2008.
+- **Rezultatul.** 52,9% față de 45,7% și 365 de voturi electorale față de 173. Încasările campaniei raportate până la 24 noiembrie 2008: 670,7 milioane de dolari (Wikipedia).
 
 ### Casa Albă (2009–2011)
 
 - Numit consilier principal al președintelui (Senior Advisor) pe 20 noiembrie 2008; în funcție de la 20 ianuarie 2009 până la sfârșitul lui ianuarie 2011 (Wikipedia dă două date diferite, 10 și 28 ianuarie). Succesorul lui a fost Plouffe.
 - **Lecția de guvernare.** „Keeping your head about you, not overreacting to any given event” (să-ți păstrezi cumpătul și să nu reacționezi exagerat la niciun eveniment — Kristol, 2017), spune că este lecția învățată la Casa Albă.
-- **Gafa despre executările silite (octombrie 2010).** La *Face the Nation*, a spus că speranța administrației este ca situația să „gets unwound very, very quickly” (să se rezolve foarte, foarte repede). A fost criticat că minimalizează o dramă care lovea milioane de familii. Lecția de mesaj: tonul tehnic, liniștitor, sună a indiferență când oamenii suferă.
+- **Gafa despre executările silite (octombrie 2010).** La *Face the Nation*, a spus: „hope is this moves rapidly and that this gets unwound very, very quickly” (speranța este ca lucrurile să avanseze repede și ca situația să se rezolve foarte, foarte repede), adăugând că nu e sigur că un moratoriu național e necesar. A fost criticat că minimalizează o dramă care lovea milioane de familii. Lecția de mesaj: tonul tehnic, liniștitor, sună a indiferență când oamenii suferă.
 - **Episodul Blagojevich (2008).** Presa a relatat că Axelrod a spus la o televiziune din Chicago că Obama vorbise cu guvernatorul Rod Blagojevich despre locul de senator rămas liber, apoi, după arestarea guvernatorului (9 decembrie 2008), că s-a înșelat [neverificat direct]. Lecția: nu vorbi din memorie despre contactele candidatului.
 - **Alegerile de la jumătatea mandatului.** În noiembrie 2010, democrații au pierdut 63 de locuri în Camera Reprezentanților.
 
@@ -90,7 +90,7 @@ Citatele sunt redate exact, în engleză, cu traducere; fiecare are cel mult dou
 
 - **2013, Italia.** Potrivit ziarului La Stampa (23 ianuarie 2013), l-a consiliat pe premierul Mario Monti în campania pentru alegerile parlamentare; coaliția lui Monti a terminat pe locul patru.
 - **2013–2023, Institutul de Politică.** În ianuarie 2013 fondează la Universitatea din Chicago un institut nepartizan dedicat depășirii „political, ideological, and geographical divides” (diviziunilor politice, ideologice și geografice). Până în 2022 oferise peste 2.500 de stagii plătite și programul Bridging the Divide, creat după 2016 pentru a apropia studenții de la oraș de cei din zonele rurale. Pe 15 februarie 2022 își anunță retragerea de la conducere, efectivă în ianuarie 2023: „This is a bittersweet moment for me. I'm so very proud of what we've built over the last decade.” (Este un moment dulce-amar pentru mine. Sunt foarte mândru de ce am construit în ultimul deceniu.)
-- **2014–2015, laburiștii britanici.** Din aprilie 2014 (The Guardian, 17 aprilie), consilier strategic principal al lui Ed Miliband, contra conservatorilor sfătuiți de Lynton Crosby și de fostul lui coleg Jim Messina. Pe 7 mai 2015, conservatorii au luat majoritatea absolută (330 de locuri), laburiștii 232.
+- **2014–2015, laburiștii britanici.** Din aprilie 2014 (The Guardian, 17 aprilie), consilier strategic principal al lui Ed Miliband, contra conservatorilor sfătuiți de Lynton Crosby și de fostul lui coleg Jim Messina. Pe 7 mai 2015, conservatorii au luat majoritatea absolută (330 de locuri), laburiștii 232, cu 26 mai puține decât în 2010.
 - **Media.** Analist NBC/MSNBC (2013–2015), apoi comentator la CNN; *The Axe Files*, interviuri lungi cu politicieni din ambele tabere.
 - **Ianuarie 2016.** Publică în The New York Times teza „remediului” aplicată lui Trump (secțiunea despre doctrină).
 - **Februarie 2017.** Interviul cu Bill Kristol, în care își recunoaște eroarea despre Trump: „I feel deficient because I didn't treat it seriously enough early enough.” (Mă simt deficitar pentru că nu l-am luat suficient de în serios suficient de devreme.)
@@ -149,7 +149,7 @@ Specialitatea lui din anii 1990 a fost candidatul care trebuie să câștige vot
 
 ### Laburiștii, 2015: modelul care nu s-a exportat
 
-Miliband a făcut campanie pe „costul vieții”, iar conservatorii pe stabilitate economică și pe frica de o coaliție a laburiștilor cu naționaliștii scoțieni [neverificat direct]. Jim Messina, din tabăra adversă, a spus după vot: „To this day I can't tell you what Labour's message was other than I guess we don't like the Tories” (nici azi nu pot spune care era mesajul laburiștilor, în afară de faptul că nu le plac conservatorii). Lecția: remediul are nevoie de un mesager credibil, iar un consilier care zboară periodic peste ocean nu citește o cultură politică străină ca pe cea de acasă.
+Miliband a făcut campanie pe „costul vieții”, iar conservatorii pe stabilitate economică și pe frica de o coaliție a laburiștilor cu naționaliștii scoțieni [neverificat direct]. Jim Messina, din tabăra adversă, ar fi spus după vot că nici azi nu poate spune care era mesajul laburiștilor, în afară de faptul că nu le plac conservatorii [citat neverificat într-o sursă primară; nu se folosește ca citat exact]. Lecția: remediul are nevoie de un mesager credibil, iar un consilier care zboară periodic peste ocean nu citește o cultură politică străină ca pe cea de acasă.
 
 ## Doctrina, în cuvintele lui
 
@@ -193,7 +193,7 @@ Miliband a făcut campanie pe „costul vieții”, iar conservatorii pe stabili
 - **Specialistul în biografie.** Alegătorii votează un om, nu un program, iar autenticitatea nu se fabrică pe termen lung.
 - **Școala orașelor.** Campaniile de primar în orașe divizate i-au dat meseria coalițiilor improbabile, de care avea nevoie Obama.
 - **Încrederea candidatului.** Relația cu Obama, din 1992, i-a permis să spună adevăruri incomode.
-- **Echipa.** Plouffe la organizare, parteneri de producție stabili (Kupper, Del Cecato, Grisolano) și un pollster de încredere (Joel Benenson, în 2008 și 2012 [neverificat direct]).
+- **Echipa.** Plouffe la organizare, parteneri de producție stabili (Kupper, Del Cecato, Grisolano) și un pollster de încredere (Joel Benenson, pollsterul principal; confirmat pentru 2012 de MIT Technology Review).
 - **Umorul și calmul.** Un strateg care glumește despre propria mustață ține echipa departe de panică.
 
 ## Eșecuri, controverse și lecțiile lor
@@ -205,7 +205,7 @@ Miliband a făcut campanie pe „costul vieții”, iar conservatorii pe stabili
 - **Trump, 2016.** Propria lui recunoaștere: nu l-a luat în serios destul de devreme (Kristol, 2017).
 - **ASK și clienții corporativi.** Criticii au folosit munca pentru utilități și acuzațiile de campanii „cetățenești” finanțate din spate ca dovadă de dublu discurs [detaliile, neverificate direct].
 - **Dosarele de divorț din 2004.** Rolul taberei Obama în apariția detaliilor despre Hull a rămas disputat; afirmațiile că presa ar fi fost încurajată discret nu au o dovadă publică pe care s-o fi putut verifica.
-- **Căsătoria între persoane de același sex.** Potrivit presei din februarie 2015 despre *Believer*, Axelrod scrie că Obama o susținea în privat, dar în 2008 s-a declarat public împotrivă, la sfatul consilierilor pragmatici, între care și el; Obama și-a anunțat susținerea în mai 2012 [neverificat direct]. Poziția tactică ascunsă iese la iveală și costă capital de autenticitate.
+- **Căsătoria între persoane de același sex.** În *Believer*, Axelrod scrie că Obama o susținea în privat, dar în 2008 s-a declarat public doar pentru uniunile civile, la sfatul lui Axelrod, care a recunoscut că l-a îndemnat să-și ascundă poziția; Obama i-ar fi spus după un eveniment: „I'm just not very good at bullshitting” (pur și simplu nu mă pricep să vrăjesc lumea — Time, 10 februarie 2015). Obama și-a anunțat susținerea în mai 2012. Poziția tactică ascunsă iese la iveală și costă capital de autenticitate.
 - **Republicanii din spoturile lui Obama.** Se simte vinovat față de republicanii apăruți în mărturiile video pentru Obama din 2008: „they ended up destroying their careers by doing it” (și-au distrus carierele făcând asta — Kristol, 2017). Validatorul plătește un preț; trebuie informat și protejat.
 
 ## Cum îl descriu colegii și criticii
@@ -213,7 +213,7 @@ Miliband a făcut campanie pe „costul vieții”, iar conservatorii pe stabili
 - **The Economist (2008):** specialistul în „packaging black candidates for white voters”, formulare care admiră meseria, dar sugerează și calcul.
 - **Chicago Magazine (decembrie 1987):** chiar titlul profilului, „Hatchet Man: The Rise of David Axelrod” (omul cu toporul), arată că, înainte de „povestitorul speranței”, avea reputația unui luptător dur din politica orașului; articolul nu l-am putut citi.
 - **The New York Times (2008):** consilierul al cărui rol îi depășește titlul.
-- **Plouffe, în *The Audacity to Win* (2009):** un partener ironic și cald, care îl tachina pe Plouffe că e „a terrible businessman” (un om de afaceri groaznic), fiindcă recruta oameni pentru un candidat cu șanse mici (vezi dosarul `plouffe`).
+- **Plouffe, în *The Audacity to Win* (2009):** un partener ironic și cald (vezi dosarul `plouffe`); anecdota despre „a terrible businessman” nu am găsit-o în extrasele accesibile [neverificat].
 - **Paul Alivisatos, președintele Universității din Chicago (2022):** „David's leadership of the IOP has driven its incredible growth and success over the past decade.” (Conducerea lui David a dus la creșterea și succesul incredibil al institutului în ultimul deceniu.)
 - **Karl Rove,** strategul lui George W. Bush, i-a devenit partener de curs la MasterClass: respect profesional între tabere.
 - **Criticii.** De la stânga: consultantul corporativ din spatele idealismului. De la dreapta: produsul politicii dure din Chicago.

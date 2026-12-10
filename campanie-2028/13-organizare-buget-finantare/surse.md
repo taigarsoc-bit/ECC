@@ -109,6 +109,12 @@ Pe lângă cele cinci articole de presă și ghidul Belfer de mai sus, am citit 
 - [Wikipedia: e-mailurile Podesta](https://en.wikipedia.org/wiki/Podesta_emails): data și mecanismul atacului de phishing, atribuirea, publicarea.
 - [Wikipedia: ActBlue](https://en.wikipedia.org/wiki/ActBlue): înființarea în 2004, totalul de 16 miliarde de dolari, comisionul de 3,95%, cifrele campaniei Harris, memorandumul prezidențial din 24 aprilie 2025.
 - [Wikipedia: campania lui Bernie Sanders din 2016](https://en.wikipedia.org/wiki/Bernie_Sanders_2016_presidential_campaign): media de 27 de dolari, un milion de donații până în septembrie 2015, refuzul super PAC-urilor.
+- [Wikipedia: Luca Niculescu](https://en.wikipedia.org/wiki/Luca_Niculescu): desemnarea de către președinte la 5 octombrie 2026 și depunerea jurământului la 20 octombrie 2026 [consultat la verificare].
+- [Wikipedia: scurgerile de e-mailuri din campania Macron, 2017](https://en.wikipedia.org/wiki/2017_Macron_e-mail_leaks): data de 5 mai 2017, cel puțin 9 GB, falsurile amestecate, afirmația contestată despre documentele-capcană [consultat la verificare].
+- [Wikipedia: Adrian Năstase](https://en.wikipedia.org/wiki/Adrian_N%C4%83stase): condamnarea la doi ani pentru folosirea unei conferințe finanțate din bani publici în campania din 2004 [consultat la verificare].
+- [Wikipedia: Regulamentul (UE) 2024/900](https://en.wikipedia.org/wiki/Transparency_and_Targeting_of_Political_Advertising_Regulation): aplicarea majorității prevederilor din 10 octombrie 2025, retragerea Google și suspendarea reclamelor politice de către Meta din octombrie 2025 [consultat la verificare].
+- [Codul penal, art. 386, pe legeaz.net](https://legeaz.net/noul-cod-penal/art-386): excepția pentru bunurile cu valoare simbolică inscripționate cu însemnele unei formațiuni politice [consultat la verificare].
+- [Expert Forum, policy brief 204](https://expertforum.ro/wp-content/uploads/2025/04/PB-204_precampanie_aprilie25.pdf): confidențialitatea donatorilor posibilă doar sub 10 salarii minime pe an (40.500 de lei) [consultat la verificare].
 - Încercări fără rezultat: pagina Wikipedia despre alegerile locale din 2028 (inexistentă la 10 decembrie 2026); [analiza Expert Forum despre cheltuielile partidelor pe social media în 2024](https://expertforum.ro/cheltuieli-partide-socialmedia-2024/) (conținut dinamic, neextras); portalul legislativ oficial (fără răspuns); proiectul AEP din august 2026 (blocat).
 
 ## Surse preluate din modulele-soră (neconsultate direct de mine)
@@ -120,3 +126,9 @@ Pe lângă cele cinci articole de presă și ghidul Belfer de mai sus, am citit 
 - **Modulul 10 (politica românească):** guvernul condus de Luca Niculescu (caracterizarea „cabinet minoritar PSD” a modulului 10 nu a fost confirmată de Wikipedia la 10 decembrie 2026), prezența de 50,02% la localele din 2024, scorul AUR (circa 15% la europarlamentare, 6,26% la primari, în 2024), anularea alegerilor prezidențiale la 6 decembrie 2024, TVA de 21% din 1 august 2025.
 - **Modulul 15 (campaniile lui Trump):** documentele CSAT desecretizate (Agerpres, 4 decembrie 2024); donația mică ca test de angajament (împreună cu modulul 02).
 - **Modulul Parscale:** returnarea de 122,7 milioane de dolari după căsuțele precompletate (New York Times, aprilie 2021); cartea lui Joe Trippi.
+
+## Notă de verificare
+
+Verificare adversarială la 10 decembrie 2026: 36 de afirmații verificate (WebFetch pe Wikipedia, HotNews, Europa Liberă, Spotmedia, Belfer Center, HuffPost, Expert Forum, textul art. 386 Cod penal; datele calendarului din 2028 recalculate). Căutarea web și portalul legislativ oficial nu au fost disponibile, deci multiplicatorii plafoanelor, limita pentru persoane juridice, lista surselor interzise și pragul de rambursare la locale rămân [de verificat].
+Corecturi principale: Luca Niculescu nu mai e descris drept șef al unui „cabinet minoritar PSD” (neconfirmat); regula pragului de 40.500 de lei reformulată (sub prag donatorul poate cere confidențialitatea); citatul Europa Liberă redat exact; Macron Leaks („cel puțin 9 GB”, documentele-capcană contestate); cazul Năstase și art. 386 confirmate; programul DCCC datat corect (noiembrie 2012); rezerva de la București armonizată.
+Dubii rămase: data alegerilor din 2028, durata campaniei și termenul candidaturilor (calculate, nu confirmate), numărul DNSC 1911, debutul mandatelor din 2024, cifrele Obama și WinRed preluate din alte module.

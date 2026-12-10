@@ -1,6 +1,6 @@
 # Surse: campanii de primar și programul local credibil
 
-Bibliografie adnotată pentru agentul specializat pe campanii de primar și pe programul local. În această sesiune, bugetul comun de căutări web era epuizat; paginile din secțiunea „URL-uri consultate" au fost citite direct, iar restul referințelor provin din cunoașterea de specialitate și sunt marcate [de verificat] acolo unde detaliile (an, ediție, titlu exact) pot fi greșite.
+Bibliografie adnotată pentru agentul specializat pe campanii de primar și pe programul local. La redactare, bugetul comun de căutări web era epuizat; paginile din secțiunea „URL-uri consultate" au fost citite direct, iar restul referințelor provin din cunoașterea de specialitate și sunt marcate [de verificat] acolo unde detaliile (an, ediție, titlu exact) pot fi greșite.
 
 ## Ce să citești primul
 
@@ -117,6 +117,19 @@ Bibliografie adnotată pentru agentul specializat pe campanii de primar și pe p
 - [Wikipedia: Elena Lasconi](https://ro.wikipedia.org/wiki/Elena_Lasconi) — mandatul de la Câmpulung și bilanțul declarat.
 - [Wikipedia: Cătălin Cherecheș](https://ro.wikipedia.org/wiki/Cătălin_Cherecheș) — mandatul, traseul politic și condamnarea definitivă din 2023.
 
+### Pagini citite la revizuirea din 10 decembrie 2026
+
+- **Legea 115/2015, forma consolidată** — art. 49–50 (listele de susținători: 1%, minimum 100/500/1.000), art. 101 (turul unic, turul nou doar la balotaj), durata campaniei și pragurile pentru consiliu; textul a fost citit dintr-o copie consolidată, fiindcă portalul legislatie.just.ro răspundea cu eroare 502.
+- **Codul penal, art. 386** — coruperea alegătorilor: închisoare de la 6 luni la 3 ani și interzicerea unor drepturi; bunurile cu valoare simbolică inscripționate cu însemnele partidului sunt exceptate.
+- [Expert Forum, policy brief 174](https://expertforum.ro/wp-content/uploads/2024/05/PB-174-migratie.pdf) — citit direct: 415 cazuri (13% din 3.187 de circumscripții), 91% la comune.
+- [Wikipedia: alegerile municipale de la Paris din 2020](https://en.wikipedia.org/wiki/2020_Paris_municipal_election) — scorurile Hidalgo, Dati și Buzyn din ambele tururi.
+- [Wikipedia: Anne Hidalgo](https://en.wikipedia.org/wiki/Anne_Hidalgo) — 1,75% la prezidențialele din 2022.
+- [Wikipedia: Rafał Trzaskowski](https://en.wikipedia.org/wiki/Rafa%C5%82_Trzaskowski) — 56,67% la Varșovia în 2018; 48,97% (2020) și 49,11% (2025) în turul doi al prezidențialelor.
+- [Wikipedia: Ekrem İmamoğlu](https://en.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu) — realegerea din 2024, arestarea din martie 2025, rechizitoriul din noiembrie 2025.
+- [Wikipedia: alegerile pentru primăria New Yorkului din 2001](https://en.wikipedia.org/wiki/2001_New_York_City_mayoral_election) — Bloomberg 50,3%, Green 47,9%.
+- [Wikipedia: alegerile pentru primăria South Bend din 2011](https://en.wikipedia.org/wiki/2011_South_Bend_mayoral_election) — Buttigieg, 73,85% la 29 de ani.
+- [Wikipedia: Sergio Fajardo](https://en.wikipedia.org/wiki/Sergio_Fajardo) — profesia și alegerea din 2003 ca primul primar independent al Medellínului.
+
 ## Surse preluate din alte module ale echipei
 
 Faptele de mai jos au fost verificate de alte module și sunt folosite aici cu trimitere; agentul le poate reverifica în fișierele respective:
@@ -138,3 +151,9 @@ Neconsultate în această sesiune, dar folosite curent de practicieni:
 - **Monitorul Oficial Local de pe site-ul primăriei** — hotărârile consiliului, dispozițiile primarului, documentele financiare.
 - **INS Tempo Online și rezultatele recensământului din 2021 pe UAT** — profilul demografic.
 - **Listele MDLPA pentru Programul Anghel Saligny** și **rapoartele Curții de Conturi** — stadiul investițiilor și abaterile constatate.
+
+## Notă de verificare
+
+- Data: 2026-12-10. Am verificat 42 de afirmații pe pagini citite direct (Wikipedia EN și RO, Expert Forum PB 174, textul consolidat al Legii 115/2015 și al Codului penal). Căutările web nu au mai fost disponibile, bugetul comun fiind epuizat.
+- Corecturi principale: pragul de semnături (regula legală de 1%, cu minimum 100/500/1.000), scorurile Hidalgo și Dati din 2020 (48,49% și 36,13%, nu circa 34%), Trzaskowski, Bloomberg și Buttigieg confirmați cu cifre exacte, stadiul İmamoğlu actualizat, Baia Mare 2024 scos din exemple pentru că atribuirea procentelor era nesigură, Ciucu 2020 (locul doi era PSD, cu 34,55%).
+- Rămân îndoieli asupra: rezultatului de la Baia Mare (2024), scorurilor lui Boc din 2004–2016, scorului lui Jaki (2018), detaliilor „iubirii radicale", datei susținerii reciproce Mamdani–Lander (preluată din modulul 06), caracterizării prezenței din 2025 drept minim istoric, articolelor exacte din Codul administrativ și formei Legii 273/2006 în 2028.

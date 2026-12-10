@@ -52,28 +52,31 @@ Bibliografie adnotată pentru modulul 06. Notă de metodă: în această cerceta
 
 ## Jurnalism de investigație și rapoarte
 
-- **Snoop.ro (decembrie 2024):** campania finanțată de PNL prin Kensington Communication și FameUp, cu hashtagul deturnat; cea mai importantă investigație românească despre mecanica 2024.
-- **BBC (decembrie 2024):** rețeaua de peste 25.000 de conturi, coordonarea prin Telegram și Discord, plățile contului „bogpr”, oferta de 1.000 de euro pentru influenceri.
-- **G4Media (4 decembrie 2024):** prima relatare a documentelor desecretizate.
+- **Snoop.ro (20 decembrie 2024):** campania finanțată de PNL prin Kensington Communication și FameUp (130 de influenceri), cu hashtagul schimbat în platformă; cea mai importantă investigație românească despre mecanica 2024.
+- **G4Media (4 decembrie 2024):** textul documentelor desecretizate de CSAT: rețeaua de circa 25.000 de conturi, coordonarea prin Telegram și Discord, donațiile contului „bogpr” (peste un milion de euro, potrivit SRI), plățile de 381.000 de dolari confirmate de TikTok, oferta FA Agency de 1.000 de euro pentru influenceri, comparația MAI cu campania „Frate lângă frate”.
+- **BBC (Sarah Rainsford, 4 decembrie 2024):** relatarea în engleză a documentelor: plățile de 381.000 de dolari într-o lună, conținutul plătit nemarcat ca electoral.
 - **Europa Liberă:** cheltuielile declarate ale candidaților din 2024 (zero pentru Georgescu).
 - **Expert Forum, policy brief 204 (8 aprilie 2025, autor Septimius Pârvu):** cheltuielile de precampanie pe Meta și Google, rețeaua de pagini anonime redenumite, donațiile lui Nicușor Dan. Model de analiză pentru monitorizarea unei campanii locale.
-- **Digi24 (aprilie 2025):** rapoartele TikTok și Meta despre România, deciziile BEC privind materialele online, campania de pagini pro-Ponta.
-- **HotNews (aprilie 2025):** justificarea BEC pentru înlăturarea postărilor cetățenilor.
+- **Digi24 (1–9 aprilie 2025):** rapoartele TikTok și Meta despre România, deciziile BEC privind materialele online, campania de pagini pro-Ponta și sesizarea EFOR la BEC.
+- **HotNews (Andrei Georgescu, 15 aprilie 2025, și 1 mai 2025):** justificarea BEC pentru înlăturarea postărilor cetățenilor; fotografiile contestate publicate de Elena Lasconi.
+- **Meta, raportul privind amenințările adversariale pe primul trimestru din 2025:** rețeaua de 658 de conturi Facebook cu origine în România și semnalele ei (personaje pe mai multe platforme, IP-uri proxy).
 - **Folha de S.Paulo (Patrícia Campos Mello, 18 octombrie 2018):** contractele pentru mesageria în masă pe WhatsApp în Brazilia.
 - **Bloomberg Businessweek (Joshua Green și Sasha Issenberg, 27 octombrie 2016):** relatarea din interiorul campaniei digitale Trump, inclusiv operațiunile de demobilizare.
 - **Channel 4 News (2020):** categoria „Deterrence” din baza de date a campaniei Trump 2016.
-- **Time (Michael Scherer, noiembrie 2012) și Bloomberg Businessweek (Joshua Green, noiembrie 2012):** echipa de date Obama și testarea emailurilor.
+- **Time (Michael Scherer, noiembrie 2012) și Bloomberg Businessweek (Joshua Green, noiembrie 2012):** echipa de date Obama și testarea emailurilor [paginile nu au putut fi deschise în verificare; cifrele preluate sunt marcate ca neverificate sau anecdotice].
+- **Dan Siroker, blogul Optimizely (29 noiembrie 2010):** experimentul paginii de înscriere Obama din decembrie 2007, cu cifrele și estimările autorului.
 
 ## Documente oficiale
 
-- **Regulamentul (UE) 2024/900 privind transparența și targetarea publicității politice (TTPA)**, actul de punere în aplicare privind etichetele și notele de transparență (9 iulie 2025), actul privind repozitoriul (9 aprilie 2026) și ghidurile Comisiei (octombrie 2025).
-- **Regulamentul (UE) 2022/2065 (DSA)** și ghidul Comisiei pentru platformele foarte mari privind riscurile electorale (martie 2024).
-- **Regulamentul (UE) 2024/1689 (AI Act)**, art. 50 și anexa III.
-- **Comunicatul Comisiei IP/24/6487 (17 decembrie 2024):** procedura formală împotriva TikTok.
+- **Regulamentul (UE) 2024/900 privind transparența și targetarea publicității politice (TTPA)**, Regulamentul de punere în aplicare (UE) 2025/1410 privind etichetele și notele de transparență (9 iulie 2025), Regulamentul de punere în aplicare (UE) 2026/818 privind repozitoriul (9 aprilie 2026) și ghidurile Comisiei (octombrie 2025).
+- **Regulamentul (UE) 2022/2065 (DSA)** și ghidul Comisiei pentru platformele foarte mari privind riscurile electorale (26 martie 2024); versiunea revizuită, pusă în consultare în noiembrie 2026.
+- **Regulamentul (UE) 2024/1689 (AI Act)**, art. 50, art. 99, art. 113 și anexa III.
+- **Comunicatul Comisiei IP/24/6487 (17 decembrie 2024):** procedura formală împotriva TikTok; **IP/25/2503 (octombrie 2025):** constatările preliminare privind Meta și TikTok (accesul cercetătorilor, mecanismele de sesizare ale Meta).
+- **ANCOM:** comunicatul din 11 noiembrie 2026 despre consultarea pe ghidul DSA revizuit, formularul de plângeri DSA și ghidul de depunere a plângerilor (iunie 2026).
 - **Legea 115/2015** (alegerile locale), **Legea 334/2006** (finanțarea partidelor și a campaniilor), **OUG 1/2025**, **Hotărârea AEP 9/2025** [textele ultimelor două nu au fost consultate direct].
-- **Legea 190/2018** (aplicarea GDPR), **Legea 506/2004** (comunicații electronice și cookie-uri), **Legea 50/2024** (ANCOM drept coordonator al serviciilor digitale), **Legea 504/2002** (audiovizualul).
+- **Legea 190/2018** (aplicarea GDPR), **Legea 506/2004** (comunicații electronice și cookie-uri), legea română de aplicare a DSA, citată ca **Legea 50/2024** (ANCOM drept coordonator al serviciilor digitale) [numărul legii neverificat], **Legea 504/2002** (audiovizualul).
 - **Codul penal, Titlul IX** (infracțiuni contra drepturilor electorale) și **Hotărârea CCR nr. 32/2024**.
-- **Politica de mesagerie WhatsApp Business** (interdicția pentru partide, politicieni, candidați și campanii).
+- **Politicile platformelor:** politica de mesagerie WhatsApp Business (interdicția pentru partide, politicieni, candidați și campanii), politica TikTok de branded content (interdicția plății creatorilor pentru conținut politic), anunțul Meta din 25 iulie 2025.
 
 ## URL-uri consultate direct în această cercetare
 
@@ -96,27 +99,44 @@ Bibliografie adnotată pentru modulul 06. Notă de metodă: în această cerceta
 - [Wikipedia: Călin Georgescu](https://en.wikipedia.org/wiki/C%C4%83lin_Georgescu): documentele desecretizate, rețeaua, plățile, consecințele juridice.
 - [Wikipedia: alegerea pentru Primăria Generală a Bucureștiului din decembrie 2025](https://en.wikipedia.org/wiki/2025_Bucharest_mayoral_election): rezultate, prezență, retrageri.
 - [Wikipedia: alegerile prezidențiale din 2014](https://en.wikipedia.org/wiki/2014_Romanian_presidential_election): rezultate, protestele organizate pe Facebook.
-- [Wikipedia: Zohran Mamdani](https://en.wikipedia.org/wiki/Zohran_Mamdani): alianța cu Lander, rezultatele generale.
+- [Wikipedia: Zohran Mamdani](https://en.wikipedia.org/wiki/Zohran_Mamdani): alianța cu Lander, rezultatele generale, limbile în care s-a adresat alegătorilor.
 - [Wikipedia: primarele democrate din New York, 2025](https://en.wikipedia.org/wiki/2025_New_York_City_Democratic_mayoral_primary): voluntari, uși, mers pe jos prin Manhattan, identitate vizuală.
-- [Wikipedia: alegerile pentru primarul New York-ului, 2025](https://en.wikipedia.org/wiki/2025_New_York_City_mayoral_election): rezultate certificate, prezență, reclame în hindi, somația Knicks.
+- [Wikipedia: alegerile pentru primarul New York-ului, 2025](https://en.wikipedia.org/wiki/2025_New_York_City_mayoral_election): rezultate certificate, prezență, somația Knicks.
 
-Încercări eșuate: pagina de legislație a AEP și proiectul legislativ AEP din august 2026 (blocate de verificarea anti-robot); două articole Wikipedia dedicate campaniei Mamdani (inexistente).
+Adăugate la verificarea din 10 decembrie 2026 (citite direct):
+
+- [G4Media: documentele desecretizate despre Călin Georgescu](https://www.g4media.ro/breaking-presedintele-iohannis-a-declasificat-informatiile-de-la-serviciile-secrete-despre-calin-georgescu-activitatea-conturilor-de-tiktok-ar-fi-fost-coordonata-de-un-actor-statal-tipar-de-campani.html): rețeaua de conturi, „bogpr”, FA Agency, comparația MAI.
+- [BBC despre rețeaua TikTok din România](https://www.bbc.co.uk/news/articles/cgq18w507dko): plățile de 381.000 de dolari.
+- [Snoop.ro: ANAF a descoperit că PNL a plătit o campanie care l-a promovat pe Călin Georgescu pe TikTok](https://snoop.ro/anaf-a-descoperit-ca-pnl-a-platit-o-campanie-care-l-a-promovat-masiv-pe-calin-georgescu-pe-tiktok/): Kensington, FameUp, hashtagul schimbat.
+- [Digi24 despre campania pe rețele în favoarea lui Victor Ponta](https://www.digi24.ro/alegeri-prezidentiale-2025/campanie-murdara-pe-retelele-de-socializare-in-beneficiul-lui-victor-ponta-zeci-de-mii-de-euro-pentru-atacarea-contracandidatilor-3188919) și [sesizarea EFOR la BEC](https://www.digi24.ro/alegeri-prezidentiale-2025/alegeri-prezidentiale-2025-reclamatie-depusa-la-bec-in-cazul-campaniei-murdare-in-beneficiul-lui-victor-ponta-3191885).
+- [HotNews despre fotografiile publicate de Elena Lasconi](https://hotnews.ro/elena-lasconi-publica-fotografii-cu-nicusor-dan-florian-coldea-si-victor-ponta-avem-cu-totii-nevoie-de-niste-explicatii-1961557): reacțiile lui Dan și Ponta.
+- [Lista Comisiei cu platformele foarte mari și pașii de investigație DSA](https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-slops): stadiul dosarului TikTok la 10 decembrie 2026.
+- [Comunicatul Comisiei IP/25/2503](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2503): constatările preliminare privind Meta și TikTok.
+- [Ghidul Comisiei pentru alegeri în baza DSA](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-under-dsa-mitigation-systemic-risks-online-elections): data adoptării.
+- [ANCOM: consultarea privind ghidul DSA revizuit pentru alegeri](https://www.ancom.ro/despre-noi/media/comunicate-de-presa/ancom-comisia-europeana-lanseaza-in-consultare-versiunea-revizuita-a-orientarilor-privind-atenuarea-riscurilor-sistemice-la-adresa-proceselor-electorale/): cele cinci direcții ale revizuirii.
+- [ANCOM: furnizorii de servicii intermediare și plângerile DSA](https://www.ancom.ro/reglementare-ro-10001/servicii-digitale/furnizori-servicii-intermediare/), [formularul de plângeri DSA](https://infocentru.ancom.ro/formular-dsa/) și [ghidul de depunere a plângerilor](https://www.ancom.ro/wp-content/uploads/2026/06/GHID-depunere-plangere-iunie-2026.pdf).
+- [AI Act, anexa III](https://artificialintelligenceact.eu/annex/3/), [articolul 99](https://artificialintelligenceact.eu/article/99/) și [articolul 113](https://artificialintelligenceact.eu/article/113/): riscul ridicat electoral, sancțiunile, datele de aplicare.
+- [TikTok: politica privind reclamele plătite (2019)](https://newsroom.tiktok.com/en-us/understanding-our-policies-around-paid-ads) și [politica de branded content](https://www.tiktok.com/legal/page/global/bc-policy/en): interdicția reclamelor politice și a plății creatorilor.
+- [Anunțul Meta despre oprirea reclamelor politice în UE](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/): data și actualizarea din 6 octombrie 2025.
+- [Raportul Meta privind amenințările adversariale, primul trimestru din 2025](https://transparency.meta.com/sr/Q1-2025-Adversarial-threat-report/): rețeaua cu origine în România.
+- [Meta Content Library](https://transparency.meta.com/researchtools/meta-content-library): cine are acces.
+- [WhatsApp: limitarea redirecționării](https://blog.whatsapp.com/more-changes-to-forwarding): cinci conversații, India 2018, global 2019.
+- [Dan Siroker: experimentul de 60 de milioane de dolari](https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/): data și cifrele testului.
+- [Folha de S.Paulo despre mesageria în masă pe WhatsApp (2018)](https://www1.folha.uol.com.br/poder/2018/10/empresarios-bancam-campanha-contra-o-pt-pelo-whatsapp.shtml): contractele și listele de numere.
+- [Wikipedia: alegerile prezidențiale din Moldova, 2024](https://en.wikipedia.org/wiki/2024_Moldovan_presidential_election): schema de cumpărare a voturilor, după declarațiile poliției.
+- [Wikipedia: Alexandria Ocasio-Cortez](https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez): rezultatul primarelor din 2018, transmisia de pe Twitch.
+
+Încercări eșuate: pagina de legislație a AEP și proiectul legislativ AEP din august 2026 (blocate de verificarea anti-robot); două articole Wikipedia dedicate campaniei Mamdani (inexistente); la verificarea din decembrie 2026, portalurile legislatie.just.ro și cdep.ro și site-ul BEC pentru 2025 nu au răspuns, Time a răspuns cu eroare de server, Bloomberg și Nature au refuzat accesul, iar domeniul CrowdTangle nu a mai răspuns. Paginile ANCOM au fost citite cu instrumentul de citire web; un client fără lanțul complet de certificate le poate raporta drept inaccesibile.
 
 ## Surse citate în paginile consultate (necitite direct)
 
-- [Snoop.ro: ANAF a descoperit că PNL a plătit o campanie care l-a promovat pe Călin Georgescu pe TikTok](https://snoop.ro/anaf-a-descoperit-ca-pnl-a-platit-o-campanie-care-l-a-promovat-masiv-pe-calin-georgescu-pe-tiktok/)
-- [BBC despre rețeaua TikTok din România](https://www.bbc.co.uk/news/articles/cgq18w507dko)
-- [G4Media despre documentele desecretizate](https://www.g4media.ro/breaking-presedintele-iohannis-a-declasificat-informatiile-de-la-serviciile-secrete-despre-calin-georgescu-activitatea-conturilor-de-tiktok-ar-fi-fost-coordonata-de-un-actor-statal-tipar-de-campani.html)
 - [Europa Liberă despre cheltuielile candidaților din 2024](https://romania.europalibera.org/a/cheltuieli-candidati-campanie/33217746.html)
 - [Reuters despre respingerea candidaturii lui Georgescu](https://www.reuters.com/world/europe/romanian-far-right-candidate-barred-may-presidential-vote-2025-03-09/)
 - [Wired despre accesul cercetătorilor la date și rețeaua de 27.000 de conturi](https://www.wired.com/story/european-researchers-want-to-study-social-medias-harms-but-cant-get-the-data/)
 - [France 24 despre tacticile TikTok din România](https://www.france24.com/en/live-news/20241128-tiktok-tactics-shake-up-politics-in-romania)
 - [The Guardian despre anularea primului tur](https://www.theguardian.com/world/2024/dec/06/romanian-court-annuls-first-round-of-presidential-election)
-- [Digi24 despre campania pe rețele în favoarea lui Victor Ponta](https://www.digi24.ro/alegeri-prezidentiale-2025/campanie-murdara-pe-retelele-de-socializare-in-beneficiul-lui-victor-ponta-zeci-de-mii-de-euro-pentru-atacarea-contracandidatilor-3188919)
-- [Digi24 despre plângerea la BEC în cazul campaniei pro-Ponta](https://www.digi24.ro/alegeri-prezidentiale-2025/alegeri-prezidentiale-2025-reclamatie-depusa-la-bec-in-cazul-campaniei-murdare-in-beneficiul-lui-victor-ponta-3191885)
 - [Digi24 despre măsurile TikTok înaintea alegerilor din 2025](https://www.digi24.ro/alegeri-prezidentiale-2025/nicu-stefanuta-si-victor-negrescu-detalii-despre-masurile-luate-de-tiktok-inaintea-alegerilor-prezidentiale-din-romania-3191567)
 - [Digi24 despre cheltuielile candidaților cu promovarea online](https://www.digi24.ro/alegeri-prezidentiale-2025/sute-de-mii-de-euro-investiti-de-principalii-candidati-la-prezidentiale-in-promovarea-online-nicusor-dan-si-victor-ponta-sunt-in-top-3182901)
-- [HotNews despre fotografiile publicate de Elena Lasconi](https://hotnews.ro/elena-lasconi-publica-fotografii-cu-nicusor-dan-florian-coldea-si-victor-ponta-avem-cu-totii-nevoie-de-niste-explicatii-1961557)
 - [HotNews despre retragerea influencerului Makaveli în favoarea Ancăi Alexandrescu](https://hotnews.ro/influencerul-makaveli-isi-retrage-candidatura-la-primaria-capitalei-in-favoarea-ancai-alexandrescu-anuntul-in-emisie-live-la-realitatea-plus-2113751)
 - [HotNews despre bugetul estimat al campaniei lui Nicușor Dan](https://hotnews.ro/psd-ii-cere-lui-nicusor-dan-sa-spuna-cine-ii-finanteaza-campania-in-numele-transparentei-si-al-romaniei-oneste-1937504)
 - [Expert Forum despre cheltuielile partidelor pe rețele în 2024](https://expertforum.ro/cheltuieli-partide-socialmedia-2024/)
@@ -124,7 +144,6 @@ Bibliografie adnotată pentru modulul 06. Notă de metodă: în această cerceta
 
 ## Surse preluate din modulul 05 (verificate acolo)
 
-- [Anunțul Meta despre oprirea reclamelor politice în UE (25 iulie 2025)](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/)
 - [Tech Policy Press despre efectele interdicțiilor Meta și Google](https://techpolicy.press/meta-and-googles-ad-ban-upends-political-campaigning-in-europe)
 - [Ghidul TTPA pentru societatea civilă (European Partnership for Democracy)](https://epd.eu/content/uploads/2026/05/TTPA-Cheatsheet.pdf)
 - [MIT Technology Review despre datele campaniei Obama 2012](https://www.technologyreview.com/2012/12/19/114510/how-obamas-team-used-big-data-to-rally-voters/)
@@ -142,3 +161,9 @@ Bibliografie adnotată pentru modulul 06. Notă de metodă: în această cerceta
 8. Kalla și Broockman (2018) împreună cu Bond și colegii (2012): de ce mobilizarea bate persuasiunea prin reclame.
 9. Renée DiResta, *Invisible Rulers* (2024): cum funcționează rețelele de influență și cum te aperi.
 10. [Digital 2026: Romania](https://datareportal.com/reports/digital-2026-romania): cifrele platformelor, de actualizat în 2027 și 2028.
+
+## Notă de verificare
+
+- Verificare făcută la 10 decembrie 2026, fără motor de căutare (limita sesiunii era consumată), prin citirea directă a surselor primare: circa 60 de afirmații verificate, dintre care circa 20 corectate sau nuanțate.
+- Corecturi principale: eliminată cifra de „133.000 de conturi” (dublă numărare); citatul atribuit greșit comisarului Virkkunen, înlocuit cu stadiul real al procedurii DSA împotriva TikTok; prezența de 49,95% din 2024 era națională, nu a Bucureștiului (41,31%); sumele „bogpr” (peste un milion de euro, potrivit SRI; 381.000 de dolari, potrivit TikTok); atribuirea BBC și G4Media; AOC 56,7%; experimentul Siroker datat decembrie 2007; spoturile Mamdani în hindi trecute la neverificat.
+- Îndoieli rămase: textul și aplicabilitatea la locale ale OUG 1/2025 și ale Hotărârii AEP 9/2025, autoritatea TTPA și sancțiunile din România, numărul legii române de aplicare a DSA, forma finală a ghidului DSA revizuit, actul care a modificat calendarul AI Act, numărul de tururi la alegerea primarilor în 2028, data închiderii CrowdTangle și politicile de etichetare a IA ale platformelor.

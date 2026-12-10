@@ -20,7 +20,7 @@ Citatele sunt exacte, în engleză, cu traducere, de cel mult două fraze și cu
 
 ### Origini (1967–1989)
 
-Plouffe a crescut în Wilmington, într-o familie catolică de muncitori: tatăl a lucrat într-o fabrică, apoi în marketing. A urmat liceul St. Mark's și științe politice la Universitatea Delaware, pe care a părăsit-o în anul al patrulea ca să facă politică full-time. Și-a terminat licența abia în mai 2010.
+Plouffe a crescut în Wilmington (detaliile despre familie, date de unele portrete, nu au fost reverificate). A urmat liceul St. Mark's și științe politice la Universitatea Delaware, pe care a părăsit-o în anul al patrulea ca să facă politică full-time. Și-a terminat licența abia în mai 2010.
 
 Este fan al echipei de baseball Philadelphia Phillies, moștenire a copilăriei din Delaware. Portretul publicat de John McCormick în Chicago Tribune (12 iunie 2008) îl compară cu un antrenor de baseball care plănuiește pentru un sezon lung și evită euforiile și disperările.
 
@@ -36,7 +36,7 @@ Este fan al echipei de baseball Philadelphia Phillies, moștenire a copilăriei 
 ### Aparatul de partid (1997–2000)
 
 - **1997–1998:** șef adjunct de cabinet al liderului democrat din Camera Reprezentanților, Dick Gephardt.
-- **1999–2000:** director executiv al DCCC (comitetul democraților pentru alegerile din Camera Reprezentanților), care a finanțat cursele din toată țara cu un buget record de 95 de milioane de dolari. Majoritatea a fost ratată la limită.
+- **1999–2000:** director executiv al DCCC (comitetul democraților pentru alegerile din Camera Reprezentanților), care a finanțat cursele din toată țara (cifra de 95 de milioane de dolari pentru buget, neverificată). Majoritatea a fost ratată la limită.
 
 ### AKPD și întâlnirea cu Obama (2000–2006)
 
@@ -44,7 +44,7 @@ Este fan al echipei de baseball Philadelphia Phillies, moștenire a copilăriei 
 - **2003–începutul lui 2004:** consilier principal în campania prezidențială a lui Gephardt, care iese a patra în caucusurile din Iowa (după Kerry, Edwards și Dean) și se retrage.
 - **2004:** prin AKPD, lucrează la campania pentru Senat a lui Barack Obama, în Illinois (câștigată cu circa 70%; managerul campaniei era Jim Cauley).
 - **2006:** prin AKPD, lucrează la campania lui Deval Patrick pentru funcția de guvernator, în Massachusetts (câștigată).
-- **Sfârșitul lui 2006:** face parte din cercul care cântărește candidatura prezidențială a lui Obama. În 2009 a recunoscut că, la început, „I wasn't sure he had the potential to be a great candidate” (nu eram sigur că are potențialul de a fi un mare candidat — interviu NPR, noiembrie 2009).
+- **Sfârșitul lui 2006:** face parte din cercul care cântărește candidatura prezidențială a lui Obama. În 2009 a recunoscut că, la început, credea că Obama poate fi un președinte puternic, dar nu era sigur că va fi un mare candidat (parafrază după interviul NPR Fresh Air, noiembrie 2009).
 
 ### Obama 2008 (ianuarie 2007–noiembrie 2008)
 
@@ -65,7 +65,7 @@ Manager al campaniei Obama for America, cu sediul în Chicago. A construit strat
 ### Harris 2024 și după (2024–2026)
 
 - **2024:** din 2 august, senior adviser al campaniei Harris pentru strategie și pentru statele care decid Colegiul Electoral, raportând șefei campaniei, Jen O'Malley Dillon (NBC a relatat că Obama i-a recomandat lui Harris să-l aducă).
-- **2025–2026:** consiliul consultativ global Coinbase (iunie 2025); partener la Orchestra (august 2025); istoria orală Miller Center (13 octombrie 2025); eseul din The New York Times „Democrats Will Lose in 2028 Unless They Change Course Now” (democrații vor pierde în 2028 dacă nu schimbă direcția acum — 22 ianuarie 2026); forumul de la Harvard de a doua zi după alegerile de la mijlocul mandatului (4 noiembrie 2026), unde a numit rezultatul „a vote against Trump more than a vote for the Democratic Party” (un vot împotriva lui Trump mai mult decât pentru Partidul Democrat).
+- **2025–2026:** consiliul consultativ global Coinbase (iunie 2025); partener la Orchestra (august 2025); istoria orală Miller Center (13 octombrie 2025); eseul din The New York Times în care susține că democrații vor pierde în 2028 dacă nu schimbă direcția (mijlocul lui ianuarie 2026, adresa articolului indică 15 ianuarie; titlul exact neverificat); forumul de la Harvard de a doua zi după alegerile de la mijlocul mandatului (4 noiembrie 2026), unde a numit rezultatul „a vote against Trump more than a vote for the Democratic Party” (un vot împotriva lui Trump mai mult decât pentru Partidul Democrat).
 
 ## Campaniile conduse sau consiliate
 
@@ -78,7 +78,7 @@ Manager al campaniei Obama for America, cu sediul în Chicago. A construit strat
 | 1994 | Charles Oberly, Senat (Delaware) | Manager de campanie | Pierdut în fața lui William Roth | An de val republican |
 | 1995 | DSCC | Director de campanie | Fără rezultat propriu | Vederea de ansamblu asupra curselor pentru Senat |
 | 1996 | Robert Torricelli, Senat (New Jersey) | Manager de campanie | Câștigat | Loc liber, cursă scumpă și dură |
-| 1999–2000 | DCCC | Director executiv | Majoritatea ratată la limită | Buget record de 95 de milioane de dolari |
+| 1999–2000 | DCCC | Director executiv | Majoritatea ratată la limită | Alocarea banilor pe harta curselor din toată țara |
 | 2003–2004 | Dick Gephardt, primare prezidențiale | Consilier principal | Pierdut (locul 4 în Iowa) | Experiența unui favorit care cade în Iowa |
 | 2004 | Barack Obama, Senat (Illinois) | Consultant (AKPD) | Câștigat (circa 70%) | Prima colaborare cu Obama |
 | 2006 | Deval Patrick, guvernator (Massachusetts) | Consultant (AKPD) | Câștigat | Campanie de outsider cu bază largă de voluntari |
@@ -92,9 +92,9 @@ Manager al campaniei Obama for America, cu sediul în Chicago. A construit strat
 
 ### Iowa 2007–2008: „Iowa or bust”
 
-Echipa Obama pornea în 2007 cu mult în urma lui Hillary Clinton, favorita aparatului de partid, a donatorilor mari și a sondajelor naționale. Plouffe a ales o singură poartă de intrare: caucusurile din Iowa (adunări locale de partid, unde contează câți susținători aduci fizic într-o sală, într-o seară de ianuarie). Testul fiecărei decizii, povestește Dan Pfeiffer în istoria orală publicată de Crooked Media, era dacă ajută la câștigarea Iowei.
+Echipa Obama pornea în 2007 cu mult în urma lui Hillary Clinton, favorita aparatului de partid, a donatorilor mari și a sondajelor naționale. Plouffe a ales o singură poartă de intrare: caucusurile din Iowa (adunări locale de partid, unde contează câți susținători aduci fizic într-o sală, într-o seară de ianuarie). Testul fiecărei decizii, povestește Dan Pfeiffer în istoria orală publicată de Crooked Media, era „How does this help us win Iowa?” (cum ne ajută asta să câștigăm Iowa?).
 
-- **Organizarea:** directorul de stat Paul Tewes, directorul caucusurilor Mitch Stewart și directoarea de teren Anne Filipic au scris pe peretele birourilor principiile „Respect, Empower, Include”. O organigramă din decembrie 2007 număra 37 de birouri în stat.
+- **Organizarea:** directorul de stat Paul Tewes, directorul caucusurilor Mitch Stewart și directoarea de teren Anne Filipic au scris pe peretele birourilor principiile „Respect, Empower, Include”. Campania avea zeci de birouri în stat (cifra de 37 de birouri la 10 decembrie 2007 este neverificată).
 - **Ținta:** oamenii care nu mai participaseră niciodată la un caucus (tineri, independenți, alegători noi), pregătiți prin programul „Caucus Education” (educația pentru caucus), urmărit ca metrică.
 - **Metoda:** fiecare organizator avea o țintă, un deficit și un plan de acoperire.
 - **Rezultatul (3 ianuarie 2008):** Obama 37,6% din delegații de stat, Clinton a treia. Organizatorii partidului estimaseră circa 175.000 de participanți; au venit circa 240.000 (Norm Sterzenbach, directorul caucusurilor Partidului Democrat din Iowa). Jon Carson, directorul de teren: „The bright, shiny object in Iowa was the organization itself” (obiectul strălucitor din Iowa a fost organizarea însăși).
@@ -107,7 +107,7 @@ Echipa Obama pornea în 2007 cu mult în urma lui Hillary Clinton, favorita apar
 Regulile democraților împart delegații proporțional, pe state și pe circumscripții. Plouffe l-a adus în aprilie 2007 pe Jeff Berman, „probabil cea mai respectată autoritate a partidului în arta obscură a matematicii delegaților” (Noam Scheiber, The New Republic, mai 2008). Berman a petrecut cea mai mare parte a anului 2007 analizând circumscripție cu circumscripție unde se poate câștiga sau pierde un delegat.
 
 - **Super Marțea (5 februarie 2008):** Clinton viza o lovitură decisivă. Plouffe a tratat ziua ca pe o remiză care îl favoriza pe Obama și a păstrat bani pentru ce urma.
-- **Statele cu caucus și cele 11 victorii la rând (9–19 februarie):** campania investise de luni de zile în statele cu caucus — Idaho, Kansas, Colorado, Dakota de Nord (votate de Super Marți), apoi Nebraska, Washington, Maine — unde Clinton aproape nu exista. Jon Carson: „We kept waiting for the Clinton people to send people into the caucus states” (tot așteptam ca oamenii lui Clinton să trimită oameni în statele cu caucus). După Super Marțea, Obama a câștigat 11 confruntări la rând și a luat un avans de delegați pe care nu l-a mai pierdut.
+- **Statele cu caucus și cele 11 victorii la rând (9–19 februarie):** campania investise de luni de zile în statele cu caucus — Idaho, Kansas, Colorado, Dakota de Nord (votate de Super Marți), apoi Nebraska, Washington, Maine — unde Clinton aproape nu exista. Jon Carson își amintea calculul: „we could win more delegates in Idaho than in New Jersey” (puteam câștiga mai mulți delegați în Idaho decât în New Jersey — Lizza, The New Yorker). După Super Marțea, Obama a câștigat 11 confruntări la rând și a luat un avans de delegați pe care nu l-a mai pierdut.
 - **Pierderi controlate:** în statele mari câștigate de Clinton (Ohio, Pennsylvania), Obama a ținut diferența mică. Victoria lui mare în Kansas a anulat victoria ei în New Jersey, deși New Jersey avea de trei ori mai mulți delegați (CBS/AP, mai 2008).
 - **Tabela de scor:** Plouffe a impus în presă numărul delegaților aleși prin vot (pledged delegates) ca măsură oficială a cursei. Un consilier citat de Scheiber: „His thought was that we need to cement that into the conventional wisdom” (ideea lui era să cimentăm asta în percepția generală).
 - **Contrastul:** potrivit lui Karen Tumulty (Time, mai 2008), strategul lui Clinton, Mark Penn, ar fi crezut că o victorie în California aduce toți delegații statului, deși regula era proporțională; Penn a negat.
@@ -123,21 +123,21 @@ Regulile democraților împart delegații proporțional, pe state și pe circums
 
 ### Alegerile generale 2008: harta, banii, terenul
 
-- **Harta:** în iunie 2008, Plouffe a explicat strategia printr-un videoclip trimis celor 1,7 milioane de donatori: „You have a lot of ways to get to 270” (există multe drumuri spre 270 de voturi electorale — AP, 16 iunie 2008). Lista statelor disputate a ajuns la 18; Obama a câștigat Indiana și Virginia (prima dată pentru un democrat din 1964) și Carolina de Nord (prima dată din 1976).
-- **Banii:** la 19 iunie 2008, Obama a renunțat la finanțarea publică, primul candidat al unui partid mare care o refuza de la Watergate încoace. Asta a permis cheltuieli mult peste McCain, inclusiv filmul de 30 de minute din 29 octombrie 2008, pentru care Messina a găsit circa 7 milioane de dolari în plus (Lizza).
-- **Bugetul „terenul întâi”:** „Our first priority was the ground operation because we thought that was essential to us winning” (prima noastră prioritate a fost operațiunea de teren, pentru că o credeam esențială pentru victorie). Reclamele au primit „under 50 percent” (sub 50%) din buget, față de 70–75% într-o campanie obișnuită (Plouffe către Lloyd Grove, Portfolio, decembrie 2008).
-- **Terenul:** peste 700 de birouri, față de mai puțin de 400 ale lui McCain. Studiul lui Seth Masket (Public Opinion Quarterly, 2009) a găsit circa 0,6 puncte procentuale în plus pentru Obama în comitatele în care avea birou.
+- **Harta:** în iunie 2008, Plouffe a explicat strategia hărții într-un videoclip pentru susținători (numărul destinatarilor, dat uneori ca 1,7 milioane de donatori, este neverificat) și la un eveniment de strângere de fonduri din Washington: „You have a lot of ways to get to 270” (există multe drumuri spre 270 de voturi electorale — AP, 16 iunie 2008). Lista statelor disputate a ajuns la 18; Obama a câștigat Indiana și Virginia (prima dată pentru un democrat din 1964) și Carolina de Nord (prima dată din 1976).
+- **Banii:** la 19 iunie 2008, Obama a renunțat la finanțarea publică pentru alegerile generale, primul candidat al unui partid mare care o refuza de la introducerea sistemului (1976). Asta a permis cheltuieli mult peste McCain, inclusiv filmul de 30 de minute din 29 octombrie 2008, pentru care Messina a găsit circa 7 milioane de dolari în plus (Lizza).
+- **Bugetul „terenul întâi”:** „Our first priority was the ground operation because we thought that was essential to us winning” (prima noastră prioritate a fost operațiunea de teren, pentru că o credeam esențială pentru victorie). Reclamele au primit „under 50 percent” (sub 50%) din buget, față de „70 to 75 percent” în manualul obișnuit al campaniilor (Plouffe către Lloyd Grove, Portfolio, decembrie 2008).
+- **Terenul:** peste 700 de birouri, față de mai puțin de 400 ale lui McCain. Studiul lui Seth Masket (Public Opinion Quarterly, 2009) a găsit un câștig mic, de ordinul unui punct procentual sau mai puțin, pentru Obama în comitatele în care avea birou (cifra exactă de 0,6 puncte nu a fost verificată în original).
 
 ### Uber 2015: campania politică pentru un produs
 
-În iulie 2015, când primarul New York-ului, Bill de Blasio, propunea un plafon pentru mașinile de transport cu șofer, Plouffe a dus conflictul în opinia publică cu instrumente de campanie: un buton „de Blasio” în aplicație, spoturi TV, materiale poștale. A spus că plafonul era „less about traffic congestion than it is about political contributions” (mai puțin despre aglomerație decât despre contribuții politice). Primăria a renunțat după o săptămână și a numit tacticile „ugly and disingenuous” (urâte și necinstite). Analiza tehnicii este în `carti-metode-tehnici.md` (C24).
+În iulie 2015, când primarul New York-ului, Bill de Blasio, propunea un plafon pentru mașinile de transport cu șofer, Plouffe a dus conflictul în opinia publică cu instrumente de campanie: un buton „de Blasio” în aplicație, care arăta timpii de așteptare prognozați dacă plafonul trecea (Fortune, 16 iulie 2015), spoturi TV, materiale poștale, apeluri automate și o întâlnire publică organizată de el la restaurantul Sylvia's din Harlem (WNYC). Primăria a renunțat la plafon după circa o săptămână (Bloomberg, 22 iulie 2015), în schimbul unui studiu de trafic. Citatele atribuite des acestui episod (Plouffe despre „political contributions”, primăria despre tactici „ugly and disingenuous”) nu au fost reverificate (neverificat). Analiza tehnicii este în `carti-metode-tehnici.md` (C24).
 
 ### Harris 2024: limitele managerului
 
 Plouffe a intrat într-o campanie începută pe 21 iulie 2024, după retragerea lui Biden: 107 zile, fără primare, cu structura moștenită.
 
-- **Sondajele:** pe 14 octombrie 2024 numea cursa „margin-of-error race” (cursă în marja de eroare). După alegeri a spus că sondajele interne nu au arătat-o niciodată pe Harris în avantaj (Pod Save America, 26 noiembrie 2024) și a scris pe X: „We dug out of a deep hole but not enough” (am ieșit dintr-o groapă adâncă, dar nu destul — postare citată de The Hill).
-- **Diagnosticul lui:** în *107 Days* (septembrie 2025), Harris povestește că Plouffe i-a spus: „People hate Joe Biden” (oamenii îl detestă pe Joe Biden). În *Original Sin* (mai 2025), el dă vina pe Biden: „it's all Biden”. Concluzia din 2025: „We should never again have a nominee that isn't fully vetted by the voters and chosen by the voters” (să nu mai avem niciodată un candidat care nu a fost verificat și ales de alegători — Miller Center).
+- **Sondajele:** în octombrie 2024 (relatare din 14 octombrie) numea cursa „margin-of-error race” (cursă în marja de eroare) într-un episod Pod Save America. După alegeri a spus, tot la Pod Save America (episod relatat pe 26–27 noiembrie 2024), că sondajele interne nu au arătat-o niciodată pe Harris în avantaj și a scris pe X: „We dug out of a deep hole but not enough” (am ieșit dintr-o groapă adâncă, dar nu destul — postare citată de The Hill; contul a fost ulterior șters).
+- **Diagnosticul lui:** în *107 Days* (septembrie 2025), Harris povestește că Plouffe i-a spus: „People hate Joe Biden” (oamenii îl detestă pe Joe Biden). În *Original Sin* (Jake Tapper și Alex Thompson, 20 mai 2025), el dă vina pe Biden: „It's all Biden” (totul e din cauza lui Biden). Concluzia din 2025: „We should never again have a nominee that isn't fully vetted by the voters and chosen by the voters” (să nu mai avem niciodată un candidat care nu a fost verificat și ales de alegători — Miller Center).
 - **Verdictul partidului:** autopsia DNC din 21 mai 2026 (192 de pagini) a criticat campania pentru că a „wrote off rural America” (a abandonat America rurală) și pentru lipsa de „negative firepower” (forță de atac) contra lui Trump.
 - **Lecția:** un manager excelent nu compensează un calendar comprimat, un candidat intrat târziu și un val advers. Organizarea lui Plouffe cere timp; în 2008 avusese aproape doi ani.
 
@@ -152,7 +152,7 @@ Citate verificate, grupate pe teme.
 - **Conducere și echipă:**
   - „The most important thing for me as a manager was the senior staff.” (Cel mai important lucru pentru mine ca manager a fost echipa de conducere — Portfolio, 2008.)
   - „Down to the entry-level staffer, we measured their job performance based on metrics.” (Până la ultimul angajat, am măsurat performanța pe bază de metrici — idem.)
-  - Sfatul primit de la Karl Rove și aplicat: „If you want to add somebody, you've got to get rid of somebody.” (Dacă vrei să adaugi pe cineva în cercul de decizie, trebuie să scoți pe cineva — Miller Center, 2025.)
+  - Lecția luată de la nucleul restrâns de strategi al campaniilor Bush (Karl Rove și ceilalți): „If you want to add somebody, you've got to get rid of somebody.” (Dacă vrei să adaugi pe cineva în cercul de decizie, trebuie să scoți pe cineva — formularea lui Plouffe, Miller Center, 2025.)
   - Despre Obama ca șef care deleagă: „To give that up is a pretty big sacrifice, but it's the only way you can really run a campaign.” (Să renunți la control e un sacrificiu mare, dar e singurul fel în care poți conduce o campanie — NPR, 2009.)
 - **Teren și voluntari:**
   - „They're not out there to serve headquarters.” (Ei nu sunt acolo ca să servească sediul central — despre organizatorii din Iowa, Crooked Media.)
@@ -164,8 +164,8 @@ Citate verificate, grupate pe teme.
 - **Criză:**
   - „There was no playbook for how to handle something like this.” (Nu exista niciun manual pentru așa ceva — despre criza Wright, fragment Time.)
 - **Lecții târzii:**
-  - „It's really important to go to places where you're going to get your ass kicked.” (E foarte important să mergi și în locurile unde o să iei bătaie — Miller Center, 2025.)
-  - „You want as many shots as possible on goal.” (Vrei cât mai multe șuturi pe poartă — despre harta pentru 2028, Harvard, noiembrie 2026.)
+  - „It's really important to go to places where you're going to get your ass kicked, but just try and keep that margin down.” (E foarte important să mergi și în locurile unde o să iei bătaie, dar să încerci să ții diferența mică — Miller Center, 2025.)
+  - „You want as many shots on goal” (vrei cât mai multe șuturi pe poartă — despre harta pentru 2028, transcrierea The Singju Post a forumului de la Harvard, noiembrie 2026.)
 
 ## Cele 22 de principii după care lucrează
 
@@ -197,7 +197,7 @@ Fiecare principiu are în spate un episod din cariera lui; unde formularea este 
 ## Ce l-a făcut cel mai bun
 
 - **Combinația rară de teren și aritmetică.** Venea din operațiunile de teren (Harkin, Iowa), dar trecuse prin aparatul de partid (DCCC), unde a învățat să aloce bani pe o hartă. Sasha Issenberg îl descrie drept managerul „who loved metrics, spreadsheets, and performance reports” (care iubea metricile, tabelele și rapoartele de performanță — MIT Technology Review, 2012).
-- **Temperamentul.** Steve Elmendorf: „He's the most disciplined and focused person I have ever met in politics” (cel mai disciplinat și concentrat om pe care l-am întâlnit în politică). În campanii unde șefii sunt adesea „screamers and yellers” (oameni care țipă), Plouffe era opusul.
+- **Temperamentul.** Steve Elmendorf: „He's the most disciplined and focused person I have ever met in politics” (cel mai disciplinat și concentrat om pe care l-am întâlnit în politică — Chicago Tribune, 2008). În campanii unde șefii sunt adesea „screamers and yellers” (oameni care țipă — tot Elmendorf, în Fortune), Plouffe era opusul.
 - **Încrederea totală a candidatului.** Jim Cauley, citat de Scheiber: întrebarea „What does Plouffe think about this?” (ce crede Plouffe despre asta?) devenise refrenul discuțiilor interne. Obama decidea, delega și nu revenea asupra deciziilor.
 - **Sistemul care se autoalimenta:** banii online au plătit organizatori, organizatorii au recrutat voluntari, voluntarii au adus alegători noi, victoriile au adus din nou bani — un „start-up de 1 miliard de dolari”, în formularea editurii.
 - **Răbdarea strategică:** a acceptat săptămâni de titluri proaste pentru o organizare invizibilă în sondaje.
@@ -205,18 +205,18 @@ Fiecare principiu are în spate un episod din cariera lui; unde formularea este 
 
 ## Eșecuri, scandaluri și lecțiile lor
 
-- **Memo-ul „D-Punjab” (iunie 2007)** ⚠️: un document care o ironiza pe Hillary Clinton a fost dat presei fără semnătură și apoi pus pe seama campaniei Obama. Plouffe: „It was stupid and snarky” (a fost stupid și răutăcios). Lecția: orice document intern poate ajunge public (analiza în `carti-metode-tehnici.md`, C21).
-- **Mailerele din Ohio (februarie 2008)** ⚠️: un citat inexact despre NAFTA i-a dat lui Clinton replica „Shame on you, Barack Obama” (rușine să-ți fie) și rolul de victimă; Clinton a câștigat Ohio (C22).
+- **Memo-ul „D-Punjab” (iunie 2007)** ⚠️: un document care o ironiza pe Hillary Clinton a fost dat presei fără semnătură și apoi pus pe seama campaniei Obama. Obama l-a numit „a dumb mistake” (o greșeală prostească — CBS News); Plouffe, în carte: „As a result, we were sloppy” (prin urmare, am fost neglijenți — fragment HNN). Formularea „It was stupid and snarky”, atribuită uneori lui Plouffe, nu a fost reverificată (neverificat). Lecția: orice document intern poate ajunge public (analiza în `carti-metode-tehnici.md`, C21).
+- **Mailerele din Ohio (februarie 2008)** ⚠️: cuvântul „boon” (avantaj) despre NAFTA, pus între ghilimele ca și cum ar fi fost al lui Clinton, era de fapt o caracterizare a ziarului Newsday (FactCheck.org); episodul i-a dat lui Clinton replica „Shame on you, Barack Obama” (rușine să-ți fie) și rolul de victimă; Clinton a câștigat Ohio (C22).
 - **Promisiunea încălcată privind finanțarea publică (iunie 2008)** ⚠️: Obama spusese că va urmări un acord cu McCain, apoi a renunțat la finanțarea publică (schimbare de poziție confirmată de PolitiFact). Câștig financiar uriaș, cost de imagine mic, dar real.
-- **Mesajul text despre vicepreședinte (23 august 2008)** ⚠️: abonaților li se promisese că vor afla primii numele lui Biden; presa a aflat cu câteva ore înainte. Lecția: nu promite exclusivitate pe care nu o poți garanta.
-- **Amenda FEC (ianuarie 2013)** ⚠️: comitetul de campanie din 2008 a plătit 375.000 de dolari, una dintre cele mai mari amenzi aplicate unei campanii prezidențiale, între altele pentru că nu raportase la timp 1.266 de donații de câte 1.000 de dolari sau mai mult (circa 1,9 milioane în total), primite în ultimele 20 de zile. Lecția: creșterea explozivă a donațiilor cere un sistem de conformitate proporțional.
+- **Mesajul text despre vicepreședinte (23 august 2008)** ⚠️: abonaților li se promisese că vor afla primii numele lui Biden; mesajele au plecat în jurul orei 3 dimineața, iar presa avea vestea de pe la ora 1, după o scurgere (Route Fifty). Lecția: nu promite exclusivitate pe care nu o poți garanta.
+- **Amenda FEC (ianuarie 2013)** ⚠️: comitetul de campanie din 2008 a plătit 375.000 de dolari, în principal pentru că nu trimisese notificările obligatorii în 48 de ore pentru circa 1.300 de donații de câte 1.000 de dolari sau mai mult, primite în ultimele 20 de zile înainte de vot (peste 1,8 milioane de dolari în total — Talking Points Memo, după Politico). Lecția: creșterea explozivă a donațiilor cere un sistem de conformitate proporțional.
 - **Videoclipul despre scandalul Keating Five (octombrie 2008)** ⚠️: Plouffe a publicat un material de atac despre trecutul lui McCain fără o discuție completă cu Obama, care a fost nemulțumit; a ales să ceară iertare după, nu permisiune înainte (Miller Center, 2025).
 - **Alegerile din 2010**: „no bed-wetting” nu a oprit pierderea a 63 de locuri. Lecția: organizarea nu mută singură un val național.
 - **Discursurile plătite (2009–2010)** ⚠️: 50.000 de dolari la Baku, de la un sponsor apropiat guvernului azer (donați apoi National Democratic Institute, după critici), și 100.000 de dolari în Nigeria, de la o filială a grupului MTN, criticat pentru afacerile din Iran.
 - **Atacul pe Twitter la Darrell Issa (iunie 2013)** ⚠️: l-a numit pe congresman „suspected arsonist/insurance swindler” (bănuit de incendiere și fraudă la asigurări), pe baza unor episoade vechi fără condamnare. Lecția: insinuarea penală are recul.
-- **Lobby neînregistrat (2015–2017)** ⛔ în Chicago: a scris primarului despre regulile de preluare a clienților din aeroport, fără să fie înregistrat ca lobbyist; amenda: 90.000 de dolari (vot 5–0 al comisiei de etică), Uber a plătit 2.000.
-- **Uber Files (iulie 2022)**: documentele scurse, analizate de ICIJ și The Guardian, îl arată ca pe una dintre figurile centrale ale lobby-ului global al companiei, cu întâlniri nepublicate cu oficiali americani, și ca participant la discuții despre cel puțin două percheziții în timpul cărora compania a folosit un „kill switch” (oprirea de la distanță a accesului la date) ⛔. Plouffe a declarat: „I did my best to object when I thought lines would be crossed” (am făcut tot ce am putut să obiectez când credeam că se trec anumite limite).
-- **Asocieri de imagine** ⚠️: consiliul consultativ global Binance (septembrie 2022), companie care a pledat vinovată în SUA în noiembrie 2023 pentru încălcarea legilor împotriva spălării banilor (fapt citat din memorie). Lecția: asocierile de afaceri devin muniție pentru adversari.
+- **Lobby neînregistrat (2015–2016)** ⛔ în Chicago: în noiembrie 2015 l-a contactat pe primarul Rahm Emanuel despre regulile pentru Uber în aeroporturi (taxele de preluare, afișarea plăcuțelor), dar s-a înregistrat ca lobbyist abia în aprilie 2016; amenda din februarie 2017: 90.000 de dolari (vot unanim al comisiei de etică), Uber a plătit 2.000 (CNBC, Fortune).
+- **Uber Files (iulie 2022)**: documentele scurse, analizate de ICIJ și The Guardian, îl arată ca pe una dintre figurile centrale ale lobby-ului global al companiei, cu întâlniri nepublicate cu oficiali americani, și ca participant la discuții, în timp real, despre cel puțin două percheziții ale autorităților, într-un context în care i s-a spus că se folosise „kill switch” (oprirea de la distanță a accesului la date) ca să blocheze anchetatorii ⛔ (ICIJ). Plouffe nu a răspuns la întrebări despre acest punct. Plouffe a declarat: „I did my best to object when I thought lines would be crossed” (am făcut tot ce am putut să obiectez când credeam că se trec anumite limite).
+- **Asocieri de imagine** ⚠️: consiliul consultativ global Binance (septembrie 2022), companie care a pledat vinovată în SUA la 21 noiembrie 2023 pentru încălcarea legii împotriva spălării banilor (Bank Secrecy Act) și a sancțiunilor, cu o penalitate de circa 4,3 miliarde de dolari. Lecția: asocierile de afaceri devin muniție pentru adversari.
 
 ## Cum îl descriu colegii și criticii
 
@@ -236,4 +236,4 @@ Fiecare principiu are în spate un episod din cariera lui; unde formularea este 
 - **2011–2013:** Consilier principal la Casa Albă; realegerea din 2012; amenda FEC pentru campania din 2008 (ianuarie 2013).
 - **2014–2017:** Uber (din 19 august 2014); New York (iulie 2015); amenda din Chicago (februarie 2017).
 - **2017–2022:** Chan Zuckerberg Initiative (din ianuarie 2017); a doua carte (3 martie 2020); Precision Strategies (martie 2021); Uber Files (iulie 2022); Binance (septembrie 2022).
-- **2024–2026:** Campania Harris (august–noiembrie 2024); Coinbase și Orchestra (2025); istoria orală Miller Center (13 octombrie 2025); eseul din The New York Times (22 ianuarie 2026); forumul de la Harvard (4 noiembrie 2026).
+- **2024–2026:** Campania Harris (august–noiembrie 2024); Coinbase și Orchestra (2025); istoria orală Miller Center (13 octombrie 2025); eseul din The New York Times (ianuarie 2026); forumul de la Harvard (4 noiembrie 2026).

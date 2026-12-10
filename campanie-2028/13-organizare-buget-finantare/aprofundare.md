@@ -259,7 +259,7 @@ Ghidul *Cybersecurity Campaign Playbook* (proiectul Defending Digital Democracy 
 Două cazuri de referință:
 
 - **Podesta, 2016.** La 19 martie 2016, John Podesta, președintele campaniei lui Hillary Clinton, a primit un e-mail care imita o alertă de securitate Google, cu un link Bitly spre o pagină falsă de autentificare. Trimis la IT ca suspect, e-mailul a fost declarat „legitimate” de un angajat care voia, a spus ulterior, să scrie „illegitimate”. Atacul a fost atribuit grupului Fancy Bear, legat de informațiile militare ruse; WikiLeaks a publicat peste 20.000 de pagini din 7 octombrie 2016 [verificat: Wikipedia].
-- **„Macron Leaks”, 2017.** La 5 mai 2017, cu puțin înaintea tăcerii electorale, au fost publicați circa 9 GB de documente sustrase din campania lui Emmanuel Macron, amestecate, potrivit campaniei, cu falsuri. Echipa se pregătise dinainte [verificat de modulele 02 și 03].
+- **„Macron Leaks”, 2017.** La 5 mai 2017, cu puțin înaintea tăcerii electorale, au fost publicați cel puțin 9 GB de documente (peste 21.000 de e-mailuri) sustrase din campania lui Emmanuel Macron, amestecate, potrivit campaniei, cu falsuri. Echipa a susținut că plantase dinainte documente-capcană, afirmație pusă ulterior la îndoială [verificat: Wikipedia, „2017 Macron e-mail leaks”].
 
 Lecția: atacul nu are nevoie de tehnologie sofisticată, ci de un singur om grăbit. România a fost ținta unor acțiuni hibride documentate în 2024 (documentele CSAT desecretizate, Agerpres, 4 decembrie 2024) [verificat de modulul 15].
 
@@ -322,7 +322,7 @@ Testul unui plan bun: un om nou citește rezumatul și capitolele 3–6 în 20 d
 - **Mandatele câștigate în iunie 2024 au început în multe localități abia în toamna lui 2024,** după expirarea mandatelor din 2020 [de verificat]. O dată de toamnă și o comasare cu parlamentarele sunt deci plauzibile.
 - **Precedentul 2024:** coaliția a anunțat comasarea cu europarlamentarele la 21 februarie 2024, iar votul a avut loc la 9 iunie [verificat: Wikipedia]. Termenul de depunere a candidaturilor a fost în jurul datei de 30 aprilie (T−40), iar campania a durat de la 10 mai la 8 iunie, ora 07:00 (T−30) [de verificat].
 - **Precedentul 2025:** la parțialele din 7 decembrie 2025, campania a durat de la 22 noiembrie, ora 00:00, la 6 decembrie, ora 07:00, adică 15 zile [verificat: Spotmedia].
-- **Guvernul Luca Niculescu** (cabinet minoritar PSD, învestit la 20 octombrie 2026) va fixa data prin hotărâre [verificat de modulul 10], de regulă cu cel puțin 90 de zile înainte [de verificat].
+- **Guvernul Luca Niculescu** (diplomat desemnat de președinte la 5 octombrie, învestit la 20 octombrie 2026, după căderea guvernului Bolojan prin moțiune de cenzură la 5 mai 2026) [verificat: Wikipedia; componența politică a cabinetului (neverificat)] va fixa data prin hotărâre de guvern, de regulă cu cel puțin 90 de zile înainte [de verificat].
 - **Sistemul electoral:** un singur tur; proiectele pentru două tururi nu fuseseră adoptate [verificat de modulul 05]. Proiectul legislativ publicat de AEP în august 2026 nu a putut fi citit de echipă [de verificat].
 - **Salariul minim** de 4.325 lei (de la 1 iulie 2026) [verificat: Wikipedia] intră în calculul plafoanelor.
 
@@ -410,7 +410,7 @@ Toate prețurile sunt [estimare] de practician pentru 2026, cu TVA, fără o sur
 | Avocat, abonament pe campanie | o campanie | 2.000–15.000 lei |
 | Delegați: instruire, kit, masă, transport | o secție | 100–250 lei |
 
-Repere verificate: sediul campaniei prezidențiale a lui Nicușor Dan costa în 2025 1.000–1.500 de euro pe lună, iar candidatul a declarat 200.000 de euro pe panouri și 500.000 de euro pe publicitate online în precampanie [verificat: HotNews, 31 martie 2025]. La nivel de partid național, PSD a avut în 2018 un contract de cercetare sociologică de 1.932.454 lei și a plătit circa 250.000 de lei pentru cercetare calitativă descrisă ca „două focus-grupuri pe lună” [verificat: Europa Liberă, 28 august 2020].
+Repere verificate: sediul campaniei prezidențiale a lui Nicușor Dan costa în 2025 1.000–1.500 de euro pe lună, iar candidatul a declarat 200.000 de euro pe panouri și 500.000 de euro pe publicitate online în precampanie [verificat: HotNews, 31 martie 2025]. La nivel de partid național, PSD a avut în 2018 un contract de cercetare sociologică de 1.932.454 lei și a plătit circa 250.000 de lei pentru cercetare calitativă descrisă drept „două focus grupuri lunar” [verificat: Europa Liberă, 28 august 2020].
 
 ### 9.3 Patru bugete-șablon
 
@@ -470,7 +470,7 @@ Reguli de numerar:
 
 ### 9.6 Rezerva
 
-- 10% din total (15% la București), blocată până la T−21 de zile, cu excepția urgențelor juridice sau de securitate.
+- 10% din total (la București se poate urca la 15%, peste cei 700.000 de lei din șablon), blocată până la T−21 de zile, cu excepția urgențelor juridice sau de securitate.
 - Se folosește pentru: răspuns rapid, retipărirea unui material, contestații, ziua votului.
 - Nu se folosește pentru „reclame de panică” fără date care să arate că ar muta voturi.
 - La T−7 zile, ce a rămas merge în mobilizare și în ziua votului.
@@ -484,13 +484,13 @@ Reguli de numerar:
 | Toți banii campaniei trec prin mandatarul financiar înregistrat la AEP [verificat de modulele 02 și 06] | furnizorii facturează mandatarului |
 | Materialele poartă codul mandatarului și eticheta de publicitate politică, după modelele din Regulamentul de punere în aplicare (UE) 2025/1410 [verificat: Spotmedia; modulele 04 și 06] | machetele lasă loc pentru marcaj |
 | O persoană fizică poate dona cel mult 200 de salarii minime pe an: 810.000 de lei în 2025 [verificat indirect: HotNews] | un donator mare este legal, dar toxic politic; stabiliți un plafon intern mult mai mic |
-| Donatorii peste 10 salarii minime (40.500 de lei în 2025) devin publici [verificat indirect: HotNews] | cereți acordul pentru publicare în momentul donației |
+| Doar donatorii sub 10 salarii minime pe an (40.500 de lei în 2025) pot cere confidențialitatea; peste prag, identitatea se publică [verificat: HotNews; Expert Forum, policy brief 204] | cereți acordul pentru publicare în momentul donației |
 | Persoanele juridice au o limită anuală mai mare (500 de salarii minime) [de verificat] | politica proprie de integritate (secțiunea 10.5) |
-| Sunt interzise sursele străine, autoritățile și instituțiile publice, companiile cu capital de stat, sindicatele și cultele [de verificat lista exactă] | fiecare donator se verifică înainte de încasare |
+| Sunt interzise sursele străine, autoritățile și instituțiile publice, companiile cu capital de stat, sindicatele și cultele (neverificat: lista exactă se confirmă cu mandatarul) | fiecare donator se verifică înainte de încasare |
 | Plafonul de cheltuieli (secțiunea 9.4) | monitorizare săptămânală |
 | Rambursarea după prag: 3% la prezidențialele din 2025 [verificat: HotNews]; la locale, de verificat | se recuperează doar cheltuieli documentate, plătite prin mandatar |
 | Raportul în 15 zile, cererea de rambursare în 30 de zile (prezidențialele din 2024) [verificat: Europa Liberă] | echipa financiară mai lucrează o lună după vot |
-| Bunurile cu valoare simbolică, inscripționate cu însemnele formațiunii, nu sunt corupere a alegătorilor (Codul penal, art. 386) [de verificat formularea] | pixuri și insigne da; alimente, obiecte de uz casnic, vouchere nu ⛔ |
+| Bunurile cu valoare simbolică, inscripționate cu însemnele formațiunii, nu sunt corupere a alegătorilor (Codul penal, art. 386 alin. 2: „bunurile cu valoare simbolică, inscripţionate cu însemnele unei formaţiuni politice”) [verificat: textul articolului] | pixuri și insigne da; alimente, obiecte de uz casnic, vouchere nu ⛔ |
 | Meta, Google și TikTok nu acceptă reclame politice în UE [verificat de modulul 06] | bugetul digital se mută în producție și comunitate |
 
 ### 10.2 Fluxul de lucru al mandatarului financiar ✅
@@ -523,7 +523,7 @@ Reguli de numerar:
 
 ### 10.5 Zona periculoasă: bani de la firme cu contracte publice
 
-Riscurile sunt infracțiunile de corupție (mită, trafic de influență), conflictul de interese după alegeri și scandalul. Cazul de referință: Adrian Năstase, condamnat definitiv în iunie 2012 în dosarul „Trofeul Calității”, pentru bani strânși de la firme și instituții prin taxele unui simpozion, în folosul campaniei prezidențiale din 2004 [de verificat detaliile]. În 2025, PSD i-a reproșat lui Nicușor Dan că firma unui donator din 2020 ar fi primit contracte de la instituții subordonate Primăriei Capitalei: acuzație neverificată, dar exemplu de folosire a subiectului [verificat ca afirmație: HotNews].
+Riscurile sunt infracțiunile de corupție (mită, trafic de influență), conflictul de interese după alegeri și scandalul. Cazul de referință: Adrian Năstase, condamnat definitiv în iunie 2012, la doi ani de închisoare, în dosarul „Trofeul Calității”, pentru folosirea unei conferințe finanțate din bani publici ca să strângă bani pentru campania prezidențială din 2004 [verificat: Wikipedia, „Adrian Năstase”]. În 2025, PSD i-a reproșat lui Nicușor Dan că firma unui donator din 2020 ar fi primit contracte de la instituții subordonate Primăriei Capitalei: acuzație neverificată, dar exemplu de folosire a subiectului [verificat ca afirmație: HotNews].
 
 Semnale de alarmă: oferte în numerar; „plătim noi direct tipografia”; „consultanță” prin terți; multe donații de la angajații aceleiași firme în aceeași zi; reduceri prea generoase; cereri de întâlniri „după alegeri”.
 
@@ -623,7 +623,7 @@ Reguli: șase zile de lucru pe săptămână până la T−30; șapte ore de som
 
 ### 12.2 Orele de telefon, în versiune românească
 
-În SUA, modelul de program recomandat noilor congresmeni democrați în 2013 prevedea patru ore pe zi de apeluri pentru strângerea de fonduri la Washington și trei ore în circumscripție; congresmanul republican Reid Ribble spunea: „An hour and a half is about as much as I can tolerate.” [verificat: HuffPost, 8 ianuarie 2013]. În România, banii sunt plafonați, iar donatorii mari sunt un risc, așa că orele de telefon (call time) servesc altor ținte: susținători-cheie, lideri de opinie, viitori coordonatori, voluntari, partid și, în limitele politicii de integritate, donatori. Ritm: o oră pe zi, 3–4 zile pe săptămână în precampanie. Un voluntar pregătește lista, cu o notă pe fiecare nume, formează numerele și trece rezultatul în baza de date în aceeași oră. Țintă de lucru: 12–15 apeluri pe oră, din care 5–6 conversații [estimare].
+În SUA, programul-model prezentat de DCCC noilor congresmeni democrați, la orientarea din noiembrie 2012, prevedea circa patru ore pe zi de apeluri pentru strângerea de fonduri la Washington și trei ore în circumscripție; congresmanul republican Reid Ribble spunea: „An hour and a half is about as much as I can tolerate.” [verificat: HuffPost, 8 ianuarie 2013]. În România, banii sunt plafonați, iar donatorii mari sunt un risc, așa că orele de telefon (call time) servesc altor ținte: susținători-cheie, lideri de opinie, viitori coordonatori, voluntari, partid și, în limitele politicii de integritate, donatori. Ritm: o oră pe zi, 3–4 zile pe săptămână în precampanie. Un voluntar pregătește lista, cu o notă pe fiecare nume, formează numerele și trece rezultatul în baza de date în aceeași oră. Țintă de lucru: 12–15 apeluri pe oră, din care 5–6 conversații [estimare].
 
 ### 12.3 Sănătate, familie, stres
 

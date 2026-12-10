@@ -1,6 +1,6 @@
 # Masterminds: surse și bibliografie adnotată
 
-Lista susține aprofundare.md și sinteza.md. Notă metodologică: documentarea s-a făcut în decembrie 2026; o parte din pagini au fost citite integral, altele doar prin rezumatele returnate de motorul de căutare (sunt separate mai jos). Bugetul de căutări al sesiunii s-a epuizat înainte de verificarea tuturor detaliilor, de aceea unele afirmații din aprofundare.md poartă marcajul [de verificat]. Nu am găsit nicio carte verificabilă de doctrină electorală scrisă de un strateg român care a condus campanii majore; pentru România, sursele sunt presa, interviurile și documentele oficiale.
+Lista susține aprofundare.md și sinteza.md. Notă metodologică: documentarea s-a făcut în decembrie 2026; o parte din pagini au fost citite integral, altele doar prin rezumatele returnate de motorul de căutare (sunt separate mai jos). La 10 decembrie 2026, textele au trecut printr-o verificare a faptelor pe pagini citite direct (Wikipedia, presă, documente oficiale); afirmațiile care nu au putut fi confirmate poartă marcajul (neverificat), iar cele cu sursă unică, marcajul [de verificat]. O pagină inaccesibilă la verificare (eroare 403, blocare sau expirare) nu a fost considerată inexistentă. Nu am găsit nicio carte verificabilă de doctrină electorală scrisă de un strateg român care a condus campanii majore; pentru România, sursele sunt presa, interviurile și documentele oficiale.
 
 ## Cărți
 
@@ -67,30 +67,33 @@ Lista susține aprofundare.md și sinteza.md. Notă metodologică: documentarea 
 ## Jurnalism de investigație, interviuri, documentare
 
 - **PBS Frontline, *The Architect* (2005).** Interviuri cu Rove, Dowd, Mehlman, Matalin, Whitman: strategia bazei din 2004.
-- **Time, Michael Scherer, „Inside the Secret World of the Data Crunchers Who Helped Obama Win” (7 noiembrie 2012).** Simulările zilnice, eșantioanele mari, testarea emailurilor, programul Quick Donate (citit prin rezumate și extrase).
-- **Fast Company (2012) și MIT Technology Review (2012).** Campania Obama 2012 ca „startup”, baza de date unică, datele în teren.
-- **Blogul lui Dominic Cummings, seria „On the referendum” (ianuarie 2017).** Sursă primară despre mesajul și datele Vote Leave (de citit critic, autorul fiind parte).
-- **Comisia Electorală britanică, raportul privind Vote Leave (iulie 2018).** Amenda de 61.000 de lire și sesizarea poliției.
-- **Michael Lewis, interviu cu Steve Bannon (Bloomberg, 2018).** Doctrina „inundării zonei”; util pentru apărarea împotriva dezinformării (citat din memorie, nereverificat în această sesiune).
-- **Bloomberg Businessweek, „How to Hack an Election” (2016).** Afirmațiile hackerului Andrés Sepúlveda despre campaniile din America Latină (citat din memorie, de verificat).
-- **HotNews, Cristian Pantazi și Dan Tapalaga (22 septembrie 2017).** Consultanții israelieni ai PSD și Asaf Eisin.
-- **Adevărul, „Cine sunt sfetnicii candidaților la Președinție” (18 august 2014) și „Cine sunt oamenii din spatele candidaților la prezidențiale” (2025).** Echipele campaniilor prezidențiale românești.
-- **Iqads, interviu cu Felix Tătaru (2014).** Strategia campaniei Iohannis, greșelile adversarului, rolul online-ului.
-- **Snoop (decembrie 2024).** Campania TikTok plătită de PNL și deturnată în favoarea lui Călin Georgescu, pe baza documentelor ANAF.
+- **Time, Michael Scherer, „Inside the Secret World of the Data Crunchers Who Helped Obama Win” (7 noiembrie 2012).** Simulările zilnice („66,000 times every night”), cele circa 29.000 de interviuri din Ohio, campania de email „metric-driven”, programul Quick Donate, sesiunea de pe Reddit (citit prin rezumatul KDnuggets și extrase; site-ul Time a răspuns cu eroare la verificare).
+- **Fast Company (2012) și MIT Technology Review (2012).** Campania Obama 2012 ca „startup”, baza de date unică, datele în teren (afirmația despre baza de date unică, neverificată la 10 decembrie 2026).
+- **Blogul lui Dominic Cummings, seria „On the referendum” (ianuarie 2017).** Sursă primară despre mesajul și datele Vote Leave: ponderea digitalului, voluntarii, VICS, discuția despre cifra de 350 de milioane de lire (de citit critic, autorul fiind parte).
+- **Comisia Electorală britanică, raportul privind Vote Leave (iulie 2018).** Amenda de 61.000 de lire, rolul grupului BeLeave și sesizarea poliției (cunoscut prin Wikipedia; raportul original nu a fost citit direct).
+- **Michael Lewis, interviu cu Steve Bannon (Bloomberg, 2018).** Doctrina „inundării zonei”; util pentru apărarea împotriva dezinformării (neverificat: articolul nu a putut fi consultat).
+- **Bloomberg Businessweek, „How to Hack an Election” (martie 2016).** Afirmațiile hackerului Andrés Sepúlveda despre campaniile din America Latină; existența articolului și negarea lui Rendón, care a dat Bloomberg în judecată, sunt confirmate prin Wikipedia.
+- **HotNews, Cristian Pantazi și Dan Tapalaga (22 septembrie 2017).** Consultanții israelieni ai PSD și Asaf Eisin, pe surse anonime; contractul a fost confirmat ulterior de Liviu Dragnea (Digi24, 2018), iar rezilierea, de Viorica Dăncilă (Europa Liberă, 2019).
+- **Adevărul, „Cine sunt sfetnicii candidaților la Președinție” (18 august 2014) și „Cine sunt oamenii din spatele candidaților la prezidențiale” (27 aprilie 2025).** Echipele campaniilor prezidențiale românești.
+- **Iqads, interviu cu Felix Tătaru (10 decembrie 2014).** Strategia campaniei Iohannis, greșelile adversarului, rolul online-ului, „Guerrilla Digitală” din 2004.
+- **Snoop (20 decembrie 2024).** Campania de influenceri plătită cu bani PNL prin Kensington Communication și FameUp, preluată în favoarea lui Călin Georgescu, potrivit unor surse ANAF; Kensington confirmă campania pentru PNL, dar neagă implicarea în modificarea hashtagului; neconfirmat oficial.
+- **Europa Liberă România, Cristian Andrei (28 august 2020).** Cheltuielile PSD pentru consultanță și sondaje (IRES, Avangarde, CURS, firmele lui Anton Pisaroglu, consultanții israelieni).
+- **Digi24 (25 aprilie 2025 și 2 iunie 2026).** Documentul FARA de 1,5 milioane de dolari care numea AUR (BGD Legal & Consulting) și respingerea în Senat a alegerii primarilor în două tururi.
 - **Documentare:** *The War Room* (1993, D. A. Pennebaker și Chris Hegedus); *Our Brand Is Crisis* (2005, Rachel Boynton); *Boogie Man: The Lee Atwater Story* (2008, Stefan Forbes); *The Great Hack* (2019, despre Cambridge Analytica). Dramatizarea *Brexit: The Uncivil War* (2019) nu este o sursă factuală.
 
 ## Documente oficiale
 
 - **Legea nr. 115/2015** pentru alegerea autorităților administrației publice locale (alegerea primarului într-un singur tur, campania, propaganda, ziua votului).
 - **Legea nr. 334/2006** privind finanțarea activității partidelor politice și a campaniilor electorale (mandatar financiar, plafoane, raportări).
-- **Codul penal (Legea nr. 286/2009), infracțiunile electorale** (art. 385 și următoarele: împiedicarea exercitării drepturilor electorale, coruperea alegătorilor, frauda la vot, nerespectarea regimului urnei de vot, falsificarea documentelor electorale) — numerotarea trebuie reverificată pe textul consolidat.
+- **Codul penal (Legea nr. 286/2009), infracțiunile electorale** (Titlul IX, art. 385–393: împiedicarea exercitării drepturilor electorale — art. 385, coruperea alegătorilor — art. 386, frauda la vot — art. 387, frauda la votul electronic — art. 388, violarea confidențialității votului — art. 389, nerespectarea regimului urnei de vot — art. 390, falsificarea documentelor și evidențelor electorale — art. 391, faptele legate de referendum — art. 392, sancționarea tentativei — art. 393) — numerotarea a fost verificată la 10 decembrie 2026 pe textul publicat de lege5.ro; agentul juridic verifică forma consolidată în vigoare în 2028.
 - **Regulamentul (UE) 2016/679 (GDPR)**, **Legea nr. 190/2018** (măsuri de punere în aplicare în România) și **Legea nr. 506/2004** (comunicațiile electronice, mesajele nesolicitate).
-- **Regulamentul (UE) 2024/900 privind transparența și targetarea publicității politice (TTPA)**, în special etichetarea, notificarea de transparență și art. 18 (targetarea pe baza datelor personale).
+- **Regulamentul (UE) 2024/900 privind transparența și targetarea publicității politice (TTPA)**, aplicabil în cea mai mare parte din 10 octombrie 2025, în special etichetarea, notificarea de transparență și art. 18 (targetarea pe baza datelor personale); textul oficial nu a putut fi citit direct la verificare (EUR-Lex a blocat accesul automat), deci descrierea art. 18 trebuie confirmată de jurist.
 - **Regulamentul (UE) 2022/2065 (DSA)**: mecanismele de notificare și obligațiile platformelor; ANCOM este coordonatorul serviciilor digitale în România.
-- **Regulamentul (UE) 2024/1689 (AI Act)**, art. 50: obligațiile de transparență pentru conținutul generat sau manipulat cu inteligență artificială.
+- **Regulamentul (UE) 2024/1689 (AI Act)**, art. 50: obligațiile de transparență pentru conținutul generat sau manipulat cu inteligență artificială, aplicabile din 2 august 2026 (art. 113); calendarul altor obligații a fost modificat ulterior, deci eventualele tranziții se verifică.
 - **Curtea Constituțională a României, Hotărârea nr. 32 din 6 decembrie 2024**, privind anularea procesului electoral pentru alegerea Președintelui.
 - **Comitetul European pentru Protecția Datelor, Declarația 2/2019** privind utilizarea datelor personale în campaniile politice, și **ghidul Comisiei Europene din 2018** privind aplicarea legislației UE în materie de protecție a datelor în context electoral.
-- **Comisia Electorală Federală a SUA, dosarul MUR 4407** (finanțarea reclamelor din 1995–1996).
+- **Comisia Electorală Federală a SUA, dosarul MUR 4407** (finanțarea reclamelor din 1995–1996); documentul consultat este o imagine scanată, așa că sumele nu au putut fi verificate.
+- **Anunțurile Meta (25 iulie 2025, actualizat la 6 octombrie 2025) și Google (14 noiembrie 2024)** privind oprirea reclamelor politice, electorale și pe teme sociale în UE, ca urmare a TTPA.
 
 ## URL-uri consultate (decembrie 2026)
 
@@ -122,22 +125,53 @@ Lista susține aprofundare.md și sinteza.md. Notă metodologică: documentarea 
 - [Wikipedia: campania prezidențială Trump 2024](https://en.wikipedia.org/wiki/Donald_Trump_2024_presidential_campaign)
 - [Wikipedia: Lee Atwater](https://en.wikipedia.org/wiki/Lee_Atwater)
 - [Wikipedia: Lynton Crosby](https://en.wikipedia.org/wiki/Lynton_Crosby)
+- [Wikipedia: Isaac Levido](https://en.wikipedia.org/wiki/Isaac_Levido)
+- [Wikipedia: alegerile parțiale pentru Primăria Capitalei din 2025](https://en.wikipedia.org/wiki/2025_Bucharest_mayoral_election)
+- [Wikipedia: alegerile prezidențiale din România, 2014](https://en.wikipedia.org/wiki/2014_Romanian_presidential_election)
+- [Wikipedia: alegerile prezidențiale din România, 2025](https://en.wikipedia.org/wiki/2025_Romanian_presidential_election)
+- [Wikipedia: alegerea specială pentru Senat din Pennsylvania, 1991](https://en.wikipedia.org/wiki/1991_United_States_Senate_special_election_in_Pennsylvania)
+- [Wikipedia: Harris Wofford](https://en.wikipedia.org/wiki/Harris_Wofford)
+- [Wikipedia: Stephen Miller](https://en.wikipedia.org/wiki/Stephen_Miller_%28political_advisor%29)
+- [Wikipedia: spotul „Kamala is for they/them”](https://en.wikipedia.org/wiki/Kamala_is_for_they/them)
+- [Wikipedia: America PAC](https://en.wikipedia.org/wiki/America_PAC)
+- [Wikipedia: Kellyanne Conway](https://en.wikipedia.org/wiki/Kellyanne_Conway)
+- [Wikipedia: Steve Bannon](https://en.wikipedia.org/wiki/Steve_Bannon)
+- [Wikipedia: Mark Penn](https://en.wikipedia.org/wiki/Mark_Penn)
+- [Wikipedia: Frank Luntz](https://en.wikipedia.org/wiki/Frank_Luntz)
+- [Wikipedia: Jen O'Malley Dillon](https://en.wikipedia.org/wiki/Jen_O%27Malley_Dillon)
+- [Wikipedia: Robby Mook](https://en.wikipedia.org/wiki/Robby_Mook)
+- [Wikipedia: George Birnbaum](https://en.wikipedia.org/wiki/George_Birnbaum)
+- [Wikipedia: Arthur Finkelstein](https://en.wikipedia.org/wiki/Arthur_Finkelstein)
+- [Wikipedia: J. J. Rendón](https://en.wikipedia.org/wiki/J._J._Rend%C3%B3n)
+- [Wikipedia: Beny Steinmetz](https://en.wikipedia.org/wiki/Beny_Steinmetz)
+- [Wikipedia: alegerile generale din Bolivia, 2002](https://en.wikipedia.org/wiki/2002_Bolivian_general_election)
+- [Spotmedia: coordonatoarea strategiei digitale și de voluntariat a lui Nicușor Dan, numită consilier de stat](https://spotmedia.ro/stiri/politica/nicusor-dan-si-a-numit-un-nou-consilier-i-a-coordonat-strategia-de-digital-si-voluntari-din-campanie)
+- [Snoop: ANAF a descoperit că PNL a plătit campania TikTok care l-a promovat pe Georgescu](https://snoop.ro/anaf-a-descoperit-ca-pnl-a-platit-o-campanie-care-l-a-promovat-masiv-pe-calin-georgescu-pe-tiktok/)
+- [Săptămâna Financiară: Felix Tătaru și sloganul „Să trăiți bine!”](https://www.sfin.ro/felix-tataru-traian-basescu-sa-traiti-bine/)
+- [Digi24: analiza sloganurilor prezidențiale din 2004, 2009 și 2014](https://digi24.ro/special/dosare/cotroceni-2014/analiza-sloganurilor-de-la-alegerile-prezidentiale-din-2004-2009-si-2014-315122)
+- [Antena 3: profilul lui Tal Silberstein](https://www.antena3.ro/actualitate/tal-silberstein-345485.html)
+- [Antena 3: Mitch Stewart, consilier al lui Victor Ponta (2014)](https://www.antena3.ro/en/politics/barack-obama-s-strategist-the-adviser-of-victor-ponta-you-have-an-unpopular-president-and-people-266516.html)
+- [Digi24: Liviu Dragnea despre consultanții israelieni plătiți de PSD](https://www.digi24.ro/stiri/actualitate/politica/dragnea-interventie-nocturna-la-tv-pe-tema-consultantilor-israelieni-platiti-de-psd-932911)
+- [Europa Liberă: Viorica Dăncilă reziliază contractul cu consilierii israelieni](https://romania.rferl.org/a/viorica-d%C4%83ncil%C4%83-am-reziliat-contractul-cu-consilierii-israelieni-toate-contractele-psd-sunt-suspendate-/30012075.html)
+- [Europa Liberă: cheltuielile PSD pentru consultanță și sondaje (2020)](https://romania.europalibera.org/a/psd-a-pl%C4%83tit-zeci-de-milioane-de-lei-pentru-consultan%C8%9B%C4%83-%C8%99i-sondaje-dou%C4%83-firme-au-avut-leg%C4%83tur%C4%83-cu-v-d%C3%AEncu-/30809305.html)
+- [Digi24: contractul de 1,5 milioane de dolari pentru promovarea AUR în SUA (2025)](https://www.digi24.ro/alegeri-prezidentiale-2025/controversa-contractului-de-1-5-milioane-de-dolari-pentru-promovarea-aur-in-sua-ce-stim-pana-acum-in-acest-caz-3213313)
+- [Digi24: Senatul a respins alegerea primarilor în două tururi (2026)](https://www.digi24.ro/stiri/actualitate/politica/senatul-a-respins-alegerea-primarilor-in-doua-tururi-aur-si-usr-au-votat-pentru-psd-si-pnl-au-fost-impotriva-proiectului-3797165)
+- [Conversations with Bill Kristol: transcrierea interviului cu David Axelrod](https://conversationswithbillkristol.org/transcript/david-axelrod-transcript/)
+- [PBS Frontline: memoriul lui Morris din 16 mai 1995](https://www.pbs.org/wgbh/pages/frontline/shows/scandal/inside/may16.html)
+- [New Statesman (2015): sfârșitul „strategiei gogoașei” a lui Boris Johnson](https://www.newstatesman.com/politics/2015/10/why-boris-johnsons-donut-strategy-dead-and-buried)
+- [Meta: încetarea reclamelor politice, electorale și pe teme sociale în UE](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/)
+- [Google: publicitatea politică în UE](https://blog.google/company-news/inside-google/around-the-globe/google-europe/political-advertising-in-eu/)
+- [Codul penal din 2009 (lege5)](https://lege5.ro/Gratuit/gezdmnrzgi/codul-penal-din-2009)
+- [Codul penal, art. 386, coruperea alegătorilor (lege5)](https://lege5.ro/Gratuit/gezdmnrzgi/art-386-coruperea-alegatorilor-codul-penal)
+- [AI Act, art. 50: obligațiile de transparență](https://artificialintelligenceact.eu/article/50/)
+- [AI Act: calendarul de implementare](https://artificialintelligenceact.eu/implementation-timeline/)
 
 ### Pagini consultate prin rezultatele căutărilor (rezumate, nu citite integral)
 
 - [Europa FM: Ciprian Ciucu ales primar general cu peste 36%](https://www.europafm.ro/ciprian-ciucu-ales-primar-general-al-capitalei-a-obtinut-peste-36-dintre-voturi/)
 - [Adevărul: rezultatele oficiale ale alegerilor pentru Primăria Capitalei (2025)](https://adevarul.ro/politica/rezultate-oficiale-alegeri-primaria-bucuresti-2492611.html)
-- [Spotmedia: coordonatoarea strategiei digitale și de voluntariat a lui Nicușor Dan, numită consilier de stat](https://spotmedia.ro/stiri/politica/nicusor-dan-si-a-numit-un-nou-consilier-i-a-coordonat-strategia-de-digital-si-voluntari-din-campanie)
 - [Ziarul de Iași: noua strategie de promovare a lui George Simion (2025)](https://www.ziaruldeiasi.ro/stiri/george-simion-isi-schimba-strategia-de-promovare-pentru-alegerile-prezidentiale-fara-brandul-aur-fara-mitinguri-campanie-speciala-pentru-femei-si-studenti-plus-campanie-in-diaspora-suna--1740554.html)
-- [Snoop: ANAF a descoperit că PNL a plătit campania TikTok care l-a promovat pe Georgescu](https://snoop.ro/anaf-a-descoperit-ca-pnl-a-platit-o-campanie-care-l-a-promovat-masiv-pe-calin-georgescu-pe-tiktok/)
 - [Digi24: campania TikTok plătită de PNL](https://www.digi24.ro/stiri/actualitate/politica/dezvaluiri-o-campanie-pe-tiktok-platita-de-pnl-l-ar-fi-promovat-de-fapt-pe-calin-georgescu-3055339)
-- [Săptămâna Financiară: Felix Tătaru și sloganul „Să trăiți bine!”](https://www.sfin.ro/felix-tataru-traian-basescu-sa-traiti-bine/)
-- [Digi24: analiza sloganurilor prezidențiale din 2004, 2009 și 2014](https://digi24.ro/special/dosare/cotroceni-2014/analiza-sloganurilor-de-la-alegerile-prezidentiale-din-2004-2009-si-2014-315122)
-- [Antena 3: profilul lui Tal Silberstein](https://www.antena3.ro/actualitate/tal-silberstein-345485.html)
-- [Antena 3: Mitch Stewart, consilier al lui Victor Ponta (2014)](https://www.antena3.ro/en/politics/barack-obama-s-strategist-the-adviser-of-victor-ponta-you-have-an-unpopular-president-and-people-266516.html)
-- [Europa Liberă: Viorica Dăncilă reziliază contractul cu consilierii israelieni](https://romania.rferl.org/a/viorica-d%C4%83ncil%C4%83-am-reziliat-contractul-cu-consilierii-israelieni-toate-contractele-psd-sunt-suspendate-/30012075.html)
-- [Europa Liberă: cheltuielile PSD pentru consultanță și sondaje](https://romania.europalibera.org/a/psd-a-pl%C4%83tit-zeci-de-milioane-de-lei-pentru-consultan%C8%9B%C4%83-%C8%99i-sondaje-dou%C4%83-firme-au-avut-leg%C4%83tur%C4%83-cu-v-d%C3%AEncu-/30809305.html)
-- [Digi24: Liviu Dragnea despre consultanții israelieni plătiți de PSD](https://www.digi24.ro/stiri/actualitate/politica/dragnea-interventie-nocturna-la-tv-pe-tema-consultantilor-israelieni-platiti-de-psd-932911)
 - [PBS Frontline, The Architect: interviurile complete](https://www.pbs.org/wgbh/pages/frontline/shows/architect/interviews)
 - [Public Opinion Quarterly: mobilizarea de teren în 2004](https://academic.oup.com/poq/article/69/5/760/1920140)
 - [Seattle Times (1991): scuzele lui Atwater către Dukakis](https://archive.seattletimes.com/archive/19910113/1260305/atwater-makes-apology-to-dukakis)
@@ -145,10 +179,8 @@ Lista susține aprofundare.md și sinteza.md. Notă metodologică: documentarea 
 - [Time: Roger Ailes și campania lui Nixon](https://time.com/4784104/roger-ailes-richard-nixon)
 - [Rolling Stone (2011): „cheile succesului” după Roger Ailes, consultat doar titlul](https://www.rollingstone.com/politics/news/roger-ailes-keys-to-campaign-success-pictures-mistakes-and-attacks-20110606)
 - [Wikipedia: „It's the economy, stupid”](https://en.wikipedia.org/wiki/It%27s_the_economy,_stupid)
-- [Wikipedia: alegerea specială pentru Senat din Pennsylvania, 1991](https://en.wikipedia.org/wiki/1991_United_States_Senate_special_election_in_Pennsylvania)
 - [Wikipedia: documentarul Our Brand Is Crisis (2005)](https://en.wikipedia.org/wiki/Our_Brand_Is_Crisis_%282005_film%29)
 - [NPR (2006): rolul strategilor americani în alegerile din Bolivia](https://www.npr.org/2006/03/23/5298128/crisis-details-u-s-strategists-role-in-foreign-polls)
-- [Conversations with Bill Kristol: transcrierea interviului cu David Axelrod](https://conversationswithbillkristol.org/transcript/david-axelrod-transcript/)
 - [Political Wire (2016): rezumatul articolului lui Axelrod „The Obama Theory of Trump”](https://politicalwire.com/2016/01/25/trump-is-the-anti-obama/)
 - [NPR (2009): David Plouffe despre The Audacity to Win](https://www.npr.org/2009/11/04/120050302/the-audacity-to-win-the-presidency)
 - [Dissent: motto-ul „Respect, Empower, Include”](https://dissentmagazine.org/online_articles/dnc-dispatches-respect-empower-include/)
@@ -157,14 +189,12 @@ Lista susține aprofundare.md și sinteza.md. Notă metodologică: documentarea 
 - [MIT Technology Review: cum a folosit echipa Obama datele mari](https://www.technologyreview.com/s/509026/how-obamas-team-used-big-data-to-rally-voters/)
 - [Wikipedia: Dick Morris](https://en.wikipedia.org/wiki/Dick_Morris)
 - [Wikipedia: triangularea în politică](https://en.wikipedia.org/wiki/Triangulation_%28politics%29)
-- [PBS Frontline: memoriul lui Morris din 16 mai 1995](https://www.pbs.org/wgbh/pages/frontline/shows/scandal/inside/may16.html)
 - [Slate (1997): critica rolului lui Dick Morris](https://www.slate.com/articles/news_and_politics/strange_bedfellow/1997/03/chinagates_big_winner.html)
 - [FEC: documente din dosarul MUR 4407](https://www.fec.gov/files/legal/murs/4407/000018C6.pdf)
 - [NBC News: Hillary Clinton a refuzat atacul pe „rădăcinile” lui Obama](https://www.nbcnews.com/id/wbna26146898)
 - [CBS News: memoriul lui Mark Penn din 2007](https://www.cbsnews.com/news/clinton-told-to-slam-obamas-roots/)
 - [Wikipedia: strategia „pisicii moarte”](https://en.wikipedia.org/wiki/Dead_cat_strategy)
 - [LSE: reacția suburbiilor Londrei și tensiunile guvernării pe mai multe niveluri](https://researchonline.lse.ac.uk/id/eprint/61549)
-- [New Statesman (2015): sfârșitul „strategiei gogoașei” a lui Boris Johnson](https://www.newstatesman.com/politics/2015/10/why-boris-johnsons-donut-strategy-dead-and-buried)
 
 ## Ce să citești primul
 
@@ -178,3 +208,9 @@ Lista susține aprofundare.md și sinteza.md. Notă metodologică: documentarea 
 8. **Lau, Sigelman și Rovner (2007)** — de ce contrastul documentat bate atacul pur.
 9. **Luntz, *Words That Work*** — limbajul alegătorilor (citit critic).
 10. **Interviul cu Felix Tătaru (iqads) și articolele Adevărul din 2014 și 2025** — cum arată, concret, echipele și deciziile campaniilor din România.
+
+## Notă de verificare
+
+- Data: 10 decembrie 2026. Au fost verificate circa 70 de afirmații din aprofundare.md și sinteza.md, pe pagini citite direct (Wikipedia, presa românească și internațională, documente oficiale).
+- Corecturi principale: citate eliminate sau reîncadrate (Napolitan, Messina și Reddit, Lăzăroiu), rolurile din campaniile românești (Prișcă, Pisaroglu, documentul FARA al firmei BGD în locul „firmei americane” a lui Simion, eliminarea agenției GMP și a lui Matei Păun), cifrele Ciucu 2025, Macron 2017 și Wofford 1991, pachetul de plecare al lui Ailes, munca de teren Trump 2024 (America PAC), oprirea reclamelor politice Meta și Google în UE, numerotarea art. 385–393 din Codul penal.
+- Rămân îndoielnice: succesiunea Wiles–Miller (confirmată doar prin Wikipedia), formulele atribuite lui Crosby și Bannon, sumele Morris 1995, algoritmul „Ada”, detaliile AggregateIQ, condamnarea lui Santana, soluția definitivă în cazul Silberstein, textul art. 18 din TTPA, eventualele tranziții pentru art. 50 din AI Act, votul final al Camerei Deputaților privind două tururi și echipele nedocumentate (Băsescu 2009, Iohannis 2019, Nicușor Dan 2016 și 2020, Ciucu 2025).

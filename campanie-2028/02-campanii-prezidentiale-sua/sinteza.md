@@ -6,11 +6,11 @@ Fișierul pe care agentul îl încarcă primul. Cazurile, cifrele și sursele su
 
 1. **Fundamentele decid grosul, campania decide marginea – iar marginea e totul în cursele strânse.** Kennedy a câștigat în 1960 cu 0,2 puncte, Bush în 2000 cu 537 de voturi în Florida, Trump în 2016 cu circa 78.000 de voturi în trei state. La primărie, fundamentele sunt: ce se vede terminat în ultimele 12 luni, facturile și taxele locale, scandalurile, cât timp a condus aceeași echipă [consens istoric].
 2. **Primarul în funcție care candidează câștigă de patru ori din cinci în România** (76,92% în 2012, 83,60% în 2016, 82,81% în 2020). Contracandidatul nu câștigă doar fiind „mai bun”: are nevoie de o temă insurgentă, de o greșeală a primarului și de organizare superioară [consens istoric].
-3. **Clarificator sau insurgent (Lynn Vavreck).** Cine are fundamentele de partea lui vorbește despre ele; cine nu le are mută discuția pe o temă unde adversarul e blocat într-o poziție nepopulară. Strategia potrivită valorează circa 6 puncte, potrivit unui rezumat al cercetării ei [de verificat].
-4. **Cine definește primul câștigă.** Bush l-a definit pe Dukakis (1988), Obama pe Romney (vara lui 2012), Trump pe Harris (spotul „The View”, 2024). Candidatul nou trebuie să se definească singur, înainte să o facă adversarul [consens practicieni].
+3. **Clarificator sau insurgent (Lynn Vavreck).** Cine are fundamentele de partea lui vorbește despre ele; cine nu le are mută discuția pe o temă unde adversarul e blocat într-o poziție nepopulară. Recenzia din The American Prospect (2009) estimează câștigul strategiei potrivite la circa 6 puncte [contestat ca mărime].
+4. **Cine definește primul câștigă.** Bush l-a definit pe Dukakis (1988), Obama pe Romney (vara lui 2012), Trump pe Harris, cu propriile ei cuvinte (2024). Candidatul nou trebuie să se definească singur, înainte să o facă adversarul [consens practicieni].
 5. **Disciplina mesajului bate inteligența zilnică.** Panoul lui Carville din 1992: „Schimbare contra mai mult din același lucru. Economia, prostule. Nu uitați sănătatea.” Un mesaj central, trei rânduri, repetat până la plictiseală [consens practicieni].
 6. **Persuasiunea e grea, dar mai ușoară la local.** În alegerile generale americane, efectul contactului asupra votului e aproape zero (Kalla și Broockman, 2018); efectul reclamelor e de 2–19 ori mai mare în cursele „de jos” decât în cea prezidențială (Sides, Vavreck și Warshaw, 2022), pentru că alegătorii știu puțin despre candidați. Efectul se stinge în una-două săptămâni: te faci cunoscut devreme, convingi aproape de vot [dovedit experimental].
-7. **Mobilizarea bate convertirea când vine la vot doar jumătate din oraș.** 2024 s-a decis mai ales prin cine a venit la urne (Pew); la localele din România prezența a fost 46–50% (2016–2024). Contactul personal (ușă în ușă, apel de la un voluntar cunoscut) e singura metodă cu efect solid și ieftin [dovedit experimental].
+7. **Mobilizarea bate convertirea când vine la vot doar jumătate din oraș.** În 2024, mutările au venit mai ales din cine a venit la vot, iar puțini și-au schimbat tabăra (Pew); la localele din România prezența a fost 46–50% (2016–2024). Contactul personal (ușă în ușă, apel de la un voluntar cunoscut) are unul dintre cele mai solide efecte dovedite asupra prezenței, la cost mic [dovedit experimental].
 8. **Validatorul bate banii.** Susținerea lui Jim Clyburn l-a salvat pe Biden în Carolina de Sud (2020) cu circa 1 milion de dolari în reclame, în fața celor peste 23 de milioane ale lui Tom Steyer (estimări din presă). La primărie: medicul, preotul, directorul de școală, antrenorul, liderul asociației de proprietari [consens practicieni].
 9. **Mergi unde stau alegătorii, nu unde stă presa politică.** Clinton la Arsenio Hall (1992), Trump la Joe Rogan (2024). În UE, Meta și Google nu mai acceptă reclame politice din octombrie 2025: în 2028 contează conținutul organic, presa locală, creatorii locali și terenul [consens practicieni].
 10. **Trucurile murdare aduc puțin și pot distruge totul.** Watergate a transformat o victorie sigură (49 de state) într-o demisie și zeci de condamnări. În schimb, apărarea împotriva lor (răspuns rapid, inoculare, securitate digitală) e obligatorie [consens istoric].
@@ -26,8 +26,8 @@ Regulile fără altă etichetă sunt [consens practicieni]; cazurile din parante
 - **Regula bilanțului asumat** (Gore 2000): succesorul unui primar cu bilanț bun nu fuge de el; succesorul unui primar impopular se desparte devreme și concret (Humphrey 1968, Harris 2024 – „Nu-mi vine nimic în minte”).
 - **Regula „nu insulta alegătorii”** („deplorables” 2016, „47%” 2012): atacă decizii, nu oameni sau cartiere.
 - **Regula „totul e înregistrat”** (cina de la Boca Raton, 2012): nu există sală privată.
-- **Regula contrastului documentat** (meta-analizele Lau): „eu am făcut X, el a votat Y” + hotărârea de consiliu bate atacul personal; atacul fără sursă se întoarce împotriva ta [dovedit experimental].
-- **Regula testării** (Obama 2012; Kalla și Broockman, 2024): practicienii nu ghicesc mai bine decât publicul ce mesaj convinge. Testează două variante înainte de a tipări zece mii [dovedit experimental].
+- **Regula contrastului documentat** (meta-analizele Lau): „eu am făcut X, el a votat Y” + hotărârea de consiliu bate atacul personal. Atacurile nu sunt, în medie, mai eficiente decât mesajele pozitive, iar unele se întorc împotriva atacatorului [dovedit experimental].
+- **Regula testării** (Obama 2012; Broockman, Kalla și colaboratorii, 2024): practicienii nu ghicesc mai bine decât publicul ce mesaj convinge. Testează două variante înainte de a tipări zece mii [dovedit experimental].
 - **Regula modelului verificat pe teren** (modelul „Ada” al lui Clinton, 2016): niciun cartier nu e „sigur” până nu l-ai vizitat.
 - **Regula costumului autentic** (Dukakis în tanc, 1988): nu pozezi în situații care nu-ți aparțin.
 - **Regula partenerului verificat** (Eagleton 1972, Palin 2008): viceprimarul propus și capul de listă se verifică la fel de riguros ca tine.
@@ -43,7 +43,7 @@ Regulile fără altă etichetă sunt [consens practicieni]; cazurile din parante
 1. ✅ **Dosarul de opoziție** din surse publice: hotărâri de consiliu și voturi, contracte publice, declarații de avere și de interese, presa locală din ultimii 8 ani, declarații publice ale adversarului.
 2. ✅ **Două grupuri de discuție** a câte 6–8 alegători-pivot (modelul Paramus 1988): testezi 5–6 fapte documentate; păstrezi 1–2 care fac oamenii să-și schimbe părerea.
 3. ✅ **Povestea într-o propoziție + un om real** (modelul Bain 2012): „A semnat contractul X; doamna Y plătește de atunci de două ori mai mult la apă” – doar cu acordul scris al persoanei.
-4. ✅ **Lansarea devreme, repetarea aproape de vot:** prima definire în primele trei săptămâni de campanie; reluarea în ultimele 10 zile, pentru că efectul se stinge.
+4. ✅ **Lansarea devreme, repetarea aproape de vot:** prima definire înainte ca adversarul să aibă bani și echipă de răspuns (modelul verii lui 2012); reluarea în ultimele 10 zile, pentru că efectul se stinge.
 5. ✅ **Sursa atașată fiecărui material** (link, număr de hotărâre, document).
 6. ⚠️ Viața privată fără legătură cu funcția: aproape întotdeauna bumerang. ⛔ Documente fabricate, deepfake, coduri etnice („știm noi cine…”).
 
@@ -57,10 +57,10 @@ Regulile fără altă etichetă sunt [consens practicieni]; cazurile din parante
 
 ### Playbook 3: Mobilizarea pe 72 de ore (Rove, 2004) ✅
 
-1. **Cu 8–10 săptămâni înainte:** identificarea susținătorilor (ușă în ușă și telefon, cu consimțământ), pe o scală 1–5 (1 = sigur cu noi, 5 = sigur contra).
+1. **Cu 8–10 săptămâni înainte:** identificarea susținătorilor (ușă în ușă și telefon), pe o scală 1–5 (1 = sigur cu noi, 5 = sigur contra); notezi și recontactezi doar cu consimțământul explicit al persoanei, pentru că opinia politică e o dată sensibilă.
 2. **Cu 3 săptămâni înainte:** pentru fiecare secție, obiectivul = prezența estimată × procentul-țintă; lista nominală a celor notați 1–2; un responsabil de secție.
-3. **Cu 72 de ore înainte:** fiecare susținător e contactat personal de un voluntar pe care îl cunoaște; întrebarea „La ce oră mergi la vot și cu cine?” transformă intenția în plan.
-4. **Ziua votului:** delegat instruit în fiecare secție; urmărirea prezenței oficiale pe secții, publicată în timp real; apeluri suplimentare către susținătorii din secțiile care rămân în urmă.
+3. **În ultimele 72 de ore ale campaniei** (care se închide sâmbătă la ora 7:00): fiecare susținător e contactat personal de un voluntar pe care îl cunoaște; întrebarea „La ce oră mergi la vot și cu cine?” transformă intenția în plan.
+4. **Ziua votului:** delegat instruit în fiecare secție; urmărirea prezenței oficiale pe secții, publicată în timp real. ⚠️ Fără materiale sau îndemnuri publice; cel mult reamintiri individuale, neutre, către susținătorii care le-au cerut, și nimic în preajma secției.
 5. ⚠️ Ajutorul pentru persoanele cu dizabilități sau vârstnici: doar fără nicio contraprestație și fără condiționare. ⛔ Transport organizat cu „atenții”, bani, alimente, presiuni asupra angajaților – corupere a alegătorilor.
 
 ### Playbook 4: Dezbaterea (Reagan 1980 și 1984, Clinton 1992) ✅
@@ -90,7 +90,7 @@ Regulile fără altă etichetă sunt [consens practicieni]; cazurile din parante
 ### Playbook 7: Media câștigată și momentul-spectacol (Trump 2016 și 2024, Clinton 1992) ✅ / ⚠️
 
 1. ✅ **Harta atenției:** unde își iau informația alegătorii care votează rar – grupuri locale de Facebook, creatori locali de TikTok, cluburi sportive, podcasturi și radiouri locale.
-2. ✅ **Momentul-spectacol** construit pe gafa adversarului (friteuza McDonald's, autoutilitara de gunoi, 2024): adevărat, legat de o temă, ușor de filmat.
+2. ✅ **Momentul-spectacol** construit pe o afirmație sau o gafă a adversarului (friteuza McDonald's, autoutilitara de gunoi, 2024): adevărat, legat de o temă, ușor de filmat.
 3. ⚠️ Riscul ridicolului: testează ideea pe trei oameni din afara campaniei. ⛔ Utilajele, angajații și spațiile primăriei nu se folosesc în campanie.
 4. ⚠️ Creatorii plătiți: orice colaborare plătită devine reclamă politică și trebuie etichetată și plătită prin mandatar; susținerea spontană și gratuită ✅.
 
@@ -130,14 +130,9 @@ Regulile fără altă etichetă sunt [consens practicieni]; cazurile din parante
 
 - [ ] Delegat instruit și acreditat în fiecare secție (lista verificată cu o săptămână înainte; lecția ORCA 2012).
 - [ ] Copie după fiecare proces-verbal; avocat de gardă (lecția Florida 2000).
-- [ ] Urmărirea prezenței pe secții și apeluri către susținătorii din secțiile rămase în urmă.
+- [ ] Urmărirea prezenței pe secții; ⚠️ cel mult reamintiri individuale, neutre, către susținătorii care le-au cerut.
 - [ ] Un singur canal intern de raportare a incidentelor.
 - [ ] Mesajul pentru seara alegerilor, în două variante.
-
-### Dezbatere
-
-- [ ] Trei repetiții filmate; fraze-semnătură; răspunsul la întrebarea cea mai grea; replica autoironică.
-- [ ] Clipul de 30 de secunde pregătit pentru publicare în prima oră.
 
 ### Securitate digitală
 
@@ -165,19 +160,40 @@ Regulile fără altă etichetă sunt [consens practicieni]; cazurile din parante
 ### Ce e diferit față de SUA (și schimbă tactica)
 
 - **Un singur tur, majoritate relativă** (din 2012): la Arad, în 2024, primarul a câștigat cu 28,47%. Un proiect de revenire la două tururi a fost respins de Senat la 2 iunie 2026 și așteaptă votul decisiv al Camerei Deputaților – agentul verifică statutul legii înainte de orice strategie.
-- **Primarii în funcție care candidează câștigă în circa 80% din cazuri.** Un contracandidat are nevoie de o temă insurgentă, de o greșeală a primarului și de organizare mai bună.
+- **Primarii în funcție care candidează câștigă în circa 80% din cazuri**, față de 6 din 10 președinți americani care au cerut un nou mandat (1964–2020).
 - **Prezență în jur de 46–50%:** mobilizarea propriilor simpatizanți e cel mai ieftin vot.
-- **Fără reclame politice plătite pe Meta și Google în UE** (din octombrie 2025): mii de variante de reclame (Project Alamo) nu mai sunt o opțiune; rămân conținutul organic, presa locală, afișajul, tipăriturile și terenul.
+- **Fără reclame politice plătite pe Meta și Google în UE** (din octombrie 2025; agentul verifică dacă regula mai e valabilă în 2028): mii de variante de reclame (Project Alamo) nu mai sunt o opțiune; rămân conținutul organic, presa locală, afișajul, tipăriturile și terenul.
+- **Campania se închide sâmbătă la ora 7:00:** mobilizarea americană din ziua votului nu se transpune; contactul final se face până atunci, iar în ziua votului rămân delegații și monitorizarea prezenței.
 - **Toți banii prin mandatarul financiar:** nu există echivalent legal pentru super PAC-uri sau „grupuri independente” care fac atacurile.
-- **Date:** echivalentul legal al microtargetingului american = rezultatele și prezența publice pe secții + CRM propriu cu consimțământ.
+- **Date:** echivalentul legal al microtargetingului american = rezultatele și prezența publice pe secții + CRM propriu cu consimțământ explicit.
 
 ### Note de scară
 
-- **Comună (de ordinul a 2.000–5.000 de alegători):** fiecare vot e o relație, iar câteva zeci de voturi pot decide. Bați la toate porțile de două-trei ori; validatorii (preotul, medicul, învățătorul, agronomul, patronul magazinului) cântăresc decisiv; evenimentele comunitare (hram, nuntă, meci) sunt „mitingurile”. Analogia americană: Iowa 1976, caucusurile din 2008. Riscul specific: presiunea și clientelismul ⛔ – ține evidența curată și protejează-ți susținătorii.
+- **Comună (de ordinul a 2.000–5.000 de alegători):** fiecare vot e o relație, iar câteva zeci de voturi pot decide. Bați la toate porțile de două-trei ori; validatorii (preotul, medicul, învățătorul, agronomul, patronul magazinului) cântăresc decisiv; evenimentele comunitare (hram, nuntă, meci) sunt „mitingurile”. Riscul specific: presiunea și clientelismul ⛔ – ține evidența curată și protejează-ți susținătorii.
 - **Oraș (circa 5.000–30.000 de alegători):** amestec de teren și grupuri locale de Facebook; 10–30 de secții, fiecare cu responsabil; radioul și televiziunea locală contează; o dezbatere locală e posibilă.
 - **Municipiu (reședință de județ, zeci până la sute de mii de alegători):** presa locală, televiziunile locale, dezbateri, conținut organic; segmentare pe cartiere și secții; câmp fragmentat cu prag real de 28–35% (lecția primarelor Trump 2016); celula de răspuns rapid devine obligatorie.
 - **Sector al Bucureștiului (de ordinul a 200.000–350.000 de alegători):** ca un municipiu mare, dar cu presa națională în cameră; candidații au adesea notorietate națională; blocurile se lucrează prin asociațiile de proprietari și administratori (validatori); prezența e de obicei mai mică decât media.
 - **București, Primăria Generală (peste 1,5 milioane de alegători înscriși):** campanie aproape prezidențială: televiziune națională, dezbateri, media câștigată, organizare în toate cele șase sectoare, sondaje regulate; orice gafă devine națională. Precedentul: Nicușor Dan, primar general devenit președinte în 2025.
+
+### Calendar orientativ (T = ziua votului)
+
+Data o fixează Guvernul, iar regulile de campanie sunt cele din 2024; agentul le verifică pe amândouă.
+
+- **T–12 luni:** analiza fundamentelor, harta secțiilor, dosarul propriilor vulnerabilități; prezență publică permanentă (întâlniri în cartiere, probleme semnalate și urmărite până la rezolvare) ✅. ⚠️ Fără cerere explicită de vot înainte de campania oficială.
+- **T–9 luni:** echipa de bază, mandatarul financiar, filmul biografic, campania-ascultare ✅.
+- **T–6 luni:** lansarea cu validatori; obiectiv de voturi și responsabil pe fiecare secție ✅.
+- **T–3 luni:** definirea adversarului din documente publice, celula de răspuns rapid, identificarea susținătorilor pe scala 1–5, cu consimțământ explicit ✅.
+- **T–30 de zile:** începe campania oficială; persuasiunea se concentrează (afișe, tipărituri, presă locală, dezbateri) ✅.
+- **T–10 zile:** intră în joc rezerva de 10–15%; doar mesaje deja testate ✅.
+- **Ultimele 72 de ore ale campaniei, până sâmbătă la ora 7:00:** contact personal cu fiecare susținător notat 1–2 ✅.
+- **Ziua T:** delegați în toate secțiile, copii după procesele-verbale, urmărirea prezenței pe secții ✅; fără materiale sau îndemnuri publice ⚠️.
+
+### Exemplu de calcul al pragului
+
+- **Datele:** municipiu cu 100.000 de alegători înscriși și 6 candidați; prezență estimată 45%, deci circa 45.000 de votanți.
+- **Pragul probabil:** 30–33%, adică 13.500–15.000 de voturi; ținta de lucru, cu marjă de siguranță: 15.500.
+- **Golul de acoperit:** baza sigură (susținători notați 1–2 care spun că vor vota) are 9.000 de oameni, deci mai trebuie 6.500 de voturi, din persuasiune și mobilizare.
+- **Pe secție:** 1.200 de votanți așteptați × 35% = 420 de voturi-țintă și un responsabil de secție.
 
 ## Reguli de decizie pentru agent
 
@@ -196,7 +212,7 @@ Regulile fără altă etichetă sunt [consens practicieni]; cazurile din parante
 - **Dacă** cineva propune un truc „ingenios” (conturi false, sondaje-capcană, pliante nesemnate, bani pe sub mână) → refuz ferm, cu exemplul Watergate; ⛔.
 - **Dacă** echipa vrea să cumpere date despre alegători → refuz ⛔; alternativa: rezultate publice pe secții + CRM cu consimțământ.
 - **Dacă** un creator local se oferă să te promoveze contra cost → doar prin mandatar și cu etichetare ca reclamă politică ⚠️; preferă susținerea spontană.
-- **Dacă** e ultima săptămână → doar mesaje deja testate, rezerva de bani și oameni intră în joc, planul de 72 de ore pornește.
+- **Dacă** e ultima săptămână → doar mesaje deja testate, rezerva de bani și oameni intră în joc, planul de 72 de ore pornește și se încheie odată cu campania.
 - **Dacă** campania merge prost → nu schimba mesajul de trei ori; schimbă execuția (teren, validatori, răspuns rapid), apoi, o singură dată, mesajul.
 
 ## Întrebări pe care agentul trebuie să le pună candidatului

@@ -25,7 +25,7 @@ Cartea urmărește campania în ordine cronologică, din biroul managerului. Ce 
 1. **Decizia (sfârșitul lui 2006–începutul lui 2007).**
    - Plouffe recunoaște că nu era sigur de potențialul lui Obama ca mare candidat.
    - Obama pune o condiție de management: „Obama made it clear from the beginning that he did not want to be left shouldering a big debt.” (Obama a spus clar de la început că nu vrea să rămână cu o datorie mare — fragment NBC.)
-   - Avertismentul pentru oricine candidează: „you are going to spend all your time doing two things: raising money and campaigning” (o să-ți petreci tot timpul făcând două lucruri: strângând bani și făcând campanie — citat de Daily Kos).
+   - Strategia de început, în formularea cărții: timpul candidatului merge pe „raising money and campaigning in one of these four states” (strângerea de bani și campania într-unul dintre cele patru state de start — citat de Daily Kos).
    - Axelrod îl tachinează că e „a terrible businessman” (un om de afaceri groaznic), fiindcă recrutează oameni pentru un candidat cu șanse mici.
 2. **Construcția (2007).**
    - Sediul din Chicago, cultura frugală și internetul folosit ca unealtă de organizare, nu doar de comunicare.
@@ -110,7 +110,7 @@ Cartea urmărește campania în ordine cronologică, din biroul managerului. Ce 
   - „your individual effort is more important to me as a manager than some of the stuff we see on TV” (efortul vostru individual e mai important pentru mine, ca manager, decât unele lucruri pe care le vedem la televizor — LitHub).
   - „It's your spirit and commitment that are the real wind beneath the candidate's wings.” (Spiritul și angajamentul vostru sunt adevăratul vânt din aripile candidatului — citat de Publishers Weekly.)
   - Din promovarea cărții (Axios, august 2019): „we need to have millions of people out there who are talking to that fairly small universe of [persuadable] people in those battleground states” (avem nevoie de milioane de oameni care să vorbească cu acel univers destul de mic de alegători convingibili din statele disputate).
-  - Miza, în rezumatul Kirkus: o realegere a lui Trump ar fi un rezultat „historically disturbing and perhaps democracy-destroying” (tulburător istoric și poate distrugător pentru democrație).
+  - Miza, în rezumatul Kirkus: Plouffe descrie rezultatul din 2016 drept „historically disturbing and perhaps democracy-destroying” (tulburător istoric și poate distrugător pentru democrație).
 
 #### Șase lecții pentru o campanie de primar
 
@@ -137,7 +137,7 @@ Cartea urmărește campania în ordine cronologică, din biroul managerului. Ce 
   - „localizarea” efectelor legii de relansare economică: „Rarely does a congressional vote or issue lend itself to this kind of powerful localization.” (Rareori un vot sau o temă din Congres se pretează la o localizare atât de puternică.);
   - „no bed-wetting” (fără panică).
   - Lecția pentru un primar în funcție sau pentru un contracandidat: orice politică se explică pe stradă, pe școală, pe stația de autobuz.
-- **Eseul din The New York Times (22 ianuarie 2026):** democrații vor pierde în 2028 dacă nu schimbă direcția. Temele lui: costul vieții, piața muncii slabă, temerile legate de inteligența artificială și nevoia de fețe noi.
+- **Eseul din The New York Times (mijlocul lui ianuarie 2026; adresa articolului indică 15 ianuarie):** democrații vor pierde în 2028 dacă nu schimbă direcția. Temele lui, după relatarea Fox News: refacerea mărcii partidului și a agendei, accesibilitatea costului vieții, piața muncii slabă, temerile legate de inteligența artificială, fețe noi și asumarea răspunderii de către conducerea partidului.
 - **Interviul din Portfolio (Lloyd Grove, decembrie 2008; republicat de Salon).** Cea mai clară descriere a propriului management: echipa de conducere, metricile, sediul ca „organizație de servicii” pentru state, terenul ca primă prioritate, reclamele sub 50% din buget.
 - **Istoria orală Miller Center (13 octombrie 2025).** Cel mai lung interviu despre întreaga carieră, inclusiv deciziile din 2008, anii de la Casa Albă, alegerile din 2016 și campania din 2024.
 - **Forumul Institutului de Politică de la Harvard (4 noiembrie 2026).** Lecțiile de după alegerile de la mijlocul mandatului, după transcrierea publicată de The Singju Post:
@@ -171,8 +171,8 @@ Cartea urmărește campania în ordine cronologică, din biroul managerului. Ce 
   - Steve Elmendorf despre conducătorii obișnuiți de campanie, adesea „screamers and yellers” (oameni care țipă);
   - ideile venite de jos: programul „Obama University” pentru strângători de fonduri începători a pornit de la trei susținători, nu de la conducere, iar un absolvent a strâns 250.000 de dolari.
 - **Sasha Issenberg: *The Victory Lab* (Crown, 2012) și articolul din MIT Technology Review (19 decembrie 2012).** Istoria experimentelor și a datelor în campanii. Îl descrie pe Plouffe drept managerul „who loved metrics, spreadsheets, and performance reports” și arată că echipa din 2012 a dus cultura lui de date mult mai departe (detalii în partea D). Cartea e citată din memorie; articolul a fost verificat.
-- **Elizabeth McKenna și Hahrie Han, *Groundbreakers: How Obama's 2.2 Million Volunteers Transformed Campaigning in America* (Oxford University Press; fișa consultată indică 2015, anul primei ediții e de confirmat).** Studiul academic al modelului de organizare, bazat pe interviuri cu voluntari, lideri și angajați:
-  - 2,2 milioane de voluntari, de peste opt ori mai mulți decât voluntarii democraților din 2004;
+- **Elizabeth McKenna și Hahrie Han, *Groundbreakers: How Obama's 2.2 Million Volunteers Transformed Campaigning in America* (Oxford University Press; fișa Harvard Kennedy School indică 2015).** Studiul academic al modelului de organizare, bazat pe interviuri cu voluntari, lideri și angajați:
+  - 2,2 milioane de voluntari (comparația cu 2004, „de peste opt ori mai mulți”, este neverificată);
   - un articol ulterior al autoarelor vorbește de 30.000 de echipe de cartier și 10.000 de lideri de echipă;
   - cifrele privesc mai ales campania din 2012, construită pe fundația din 2008.
 - **Documentarul HBO *By the People: The Election of Barack Obama* (2009).** Regia Amy Rice și Alicia Sams, producător Edward Norton, imagini filmate timp de 18 luni. Plouffe e unul dintre personajele centrale; filmul arată ritmul zilnic al conducerii.
@@ -186,9 +186,9 @@ Cartea urmărește campania în ordine cronologică, din biroul managerului. Ce 
 - **Autopsia DNC (21 mai 2026).** 192 de pagini, scrisă de Paul Rivera și făcută publică de președintele partidului, Ken Martin. Este judecata instituției asupra campaniei din 2024: America rurală abandonată, lipsa forței de atac, nevoia de prezență repetată în comunități („Show up, listen, and then do it again.” — vino, ascultă, apoi fă-o din nou).
 - **Uber Files (ICIJ și The Guardian, iulie 2022).** Documentele interne ale Uber, scurse de fostul lobbyist Mark MacGann. Arată latura corporativă a metodei: întâlniri nepublicate cu oficiali, campanii de imagine, discuții despre percheziții (detalii în partea C).
 - **Literatura academică despre modelul de teren:**
-  - Seth Masket (Public Opinion Quarterly, 2009): circa 0,6 puncte procentuale în plus pentru Obama în comitatele cu birou de campanie;
+  - Seth Masket (Public Opinion Quarterly, 2009): un câștig mic pentru Obama în comitatele cu birou de campanie (cifra exactă, citată în dosar ca 0,6 puncte, neverificată în original);
   - Darr și Levendusky (2014, date 2004–2012): campaniile își aleg strategic locul birourilor, ceea ce complică estimarea efectului; o sinteză consultată le atribuie concluzia că birourile lui Obama au adus până la jumătate din marja victoriei în unele state (de verificat în original);
-  - Enos și Hersh (American Political Science Review, 2015): voluntarii din 2012 nu semănau cu alegătorii pe care îi contactau (citat din memorie).
+  - Enos și Hersh, „Party Activists as Campaign Advertisers” (American Political Science Review, 2015): voluntarii din 2012 nu semănau cu alegătorii pe care îi contactau (concluzie neverificată în original în această sesiune).
   - Concluzia: terenul aduce puncte puține, dar reale, decisive doar în cursele strânse.
 
 ## Partea C. Trusa completă de instrumente
@@ -203,7 +203,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 ### C1. O singură poartă de intrare („Iowa or bust”) ✅
 
 - **Ce este:** toate resursele timpurii merg într-o singură confruntare în care organizarea bate notorietatea, pentru ca victoria de acolo să schimbe percepția întregii curse.
-- **Cazul documentat:** în 2007, Plouffe testa fiecare decizie cu întrebarea dacă ajută la câștigarea Iowei. Campania avea 37 de birouri în stat la 10 decembrie 2007; la caucusuri au venit circa 240.000 de oameni, față de 175.000 estimați, iar Obama a luat 37,6% din delegații de stat.
+- **Cazul documentat:** în 2007, fiecare decizie era testată cu întrebarea „How does this help us win Iowa?” (Pfeiffer, Crooked Media). Campania avea zeci de birouri în stat (cifra de 37 este neverificată); la caucusuri au venit circa 240.000 de oameni, față de 175.000 estimați, iar Obama a luat 37,6% din delegații de stat.
 - **De ce a funcționat:** caucusul răsplătea intensitatea și organizarea, terenul pe care favorita, cu avantaj de notorietate, era cea mai slabă. Victoria a deschis robinetul donațiilor online.
 - **Consecințe și limite:** totul pe o singură carte. Cinci zile mai târziu, înfrângerea din New Hampshire a arătat cât de repede se poate întoarce valul.
 - **Echivalentul legal în România, 2028:** la un tur unic nu există „primul stat”, dar există prima probă publică de forță. Două variante:
@@ -228,7 +228,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 ### C3. Harta cu multe drumuri ✅
 
 - **Ce este:** construirea mai multor combinații posibile de victorie, ca adversarul să fie obligat să se apere peste tot.
-- **Cazul documentat:** în iunie 2008, Plouffe le-a explicat strategia într-un videoclip celor 1,7 milioane de donatori: „You have a lot of ways to get to 270” (AP). Harta a crescut la 18 state; în februarie 2009 Plouffe a spus că Indiana fusese ultimul stat adăugat. Obama a câștigat Indiana, Virginia și Carolina de Nord.
+- **Cazul documentat:** în iunie 2008, Plouffe a explicat strategia hărții donatorilor și susținătorilor: „You have a lot of ways to get to 270” (AP, 16 iunie 2008, la un eveniment de strângere de fonduri din Washington). Harta a crescut la 18 state; în februarie 2009 Plouffe a spus că Indiana fusese ultimul stat adăugat. Obama a câștigat Indiana, Virginia și Carolina de Nord.
 - **De ce a funcționat:** bani suficienți, organizare permanentă și un adversar forțat să cheltuiască pentru teritorii care ar fi trebuit să fie sigure.
 - **Consecințe și limite:** strategia e scumpă și cere timp. În 2024, cu 107 zile la dispoziție, Harris a pierdut toate cele șapte state disputate, iar Plouffe a spus după alegeri că statele din sud au mers mai prost decât cele din nord.
 - **Echivalentul legal în România, 2028:** harta orașului este portofoliul secțiilor de votare grupate pe cartiere. Rezultatele pe secții sunt publice și sunt baza legală a hărții.
@@ -241,7 +241,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 ### C4. Bugetul „terenul întâi” ✅
 
 - **Ce este:** prioritatea bugetară pentru organizare (oameni, birouri, instruire) înaintea reclamelor.
-- **Cazul documentat:** în 2008, reclamele au primit „under 50 percent” din buget, față de 70–75% într-o campanie obișnuită (Portfolio). Obama a avut peste 700 de birouri, McCain sub 400; Masket a estimat circa 0,6 puncte în plus în comitatele cu birou.
+- **Cazul documentat:** în 2008, reclamele au primit „under 50 percent” din buget, față de „70 to 75 percent” în manualul obișnuit (Portfolio). Obama a avut peste 700 de birouri, McCain sub 400 (cifre neverificate în această sesiune); Masket a estimat un câștig mic, sub un punct, în comitatele cu birou.
 - **De ce a funcționat:** contactul personal mobilizează, ceea ce s-a demonstrat experimental. Enos și Fowler (2018) estimează că marile campanii din 2012 au crescut prezența cu 7–8 puncte în statele cele mai țintite, în principal prin teren. În schimb, efectul mediu de persuasiune al contactelor în alegeri generale e aproape zero (Kalla și Broockman, 2018).
 - **Consecințe și limite:** efectul e mic, deci decide doar cursele strânse. Birourile deschise unde partidul e deja puternic pot umfla efectul aparent.
 - **Echivalentul legal în România, 2028:** cum Meta și Google nu mai vând reclame politice în UE, terenul devine oricum centrul. Schemă de pornire, de ajustat cu agentul `messina`:
@@ -269,9 +269,9 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 ### C6. Banii mici și numeroși ✅
 
 - **Ce este:** finanțarea din multe donații mici, cu donatorul tratat ca participant: informat, implicat, recrutat apoi ca voluntar.
-- **Cazul documentat:** 1,7 milioane de donatori până în iunie 2008; programul „Obama University” pentru strângători de fonduri începători; videoclipurile de strategie care îi tratau pe donatori ca pe membrii echipei.
+- **Cazul documentat:** peste un milion de donatori încă din februarie 2008 (cifra de 1,7 milioane până în iunie, neverificată); programul „Obama University” pentru strângători de fonduri începători; videoclipurile de strategie care îi tratau pe donatori ca pe membrii echipei.
 - **De ce a funcționat:** banii mici nu vin cu condiții; fiecare donator e un voluntar potențial; donațiile repetate măsoară entuziasmul.
-- **Consecințe și limite:** ⚠️ creșterea explozivă a depășit sistemul de conformitate. Amenda FEC de 375.000 de dolari (2013) a vizat între altele 1.266 de donații mari neraportate la timp.
+- **Consecințe și limite:** ⚠️ creșterea explozivă a depășit sistemul de conformitate. Amenda FEC de 375.000 de dolari (2013) a vizat în principal circa 1.300 de donații mari (peste 1,8 milioane de dolari) fără notificările obligatorii de 48 de ore.
 - **Echivalentul legal în România, 2028:** donațiile de la persoane fizice sunt permise doar în limitele și cu identificarea cerute de Legea 334/2006, prin mandatarul financiar.
   - Un program legal de tipul „500 de donatori din cartier”: formular de identificare, document justificativ, raportare corectă.
   - Donatorii primesc lunar raportul directorului de campanie, la fel ca în 2008.
@@ -283,7 +283,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 - **Ce este:** voluntarii primesc respect, putere reală și responsabilitate, plus instruire intensivă după modelul narațiunii publice al lui Marshall Ganz (povestea mea, povestea noastră, povestea lui „acum”), folosit în taberele de instruire „Camp Obama”.
 - **Cazul documentat:**
   - Iowa: Paul Tewes, Mitch Stewart și Anne Filipic, cu 75–80 de oameni de teren la instruire.
-  - Vara lui 2008: 3.600 de „Obama Organizing Fellows”, cu șase săptămâni de instruire și muncă de teren (The Nation); șefa programului, Joy Cushman, l-a numit cel mai mare program de instruire în organizare din istorie.
+  - Vara lui 2008: programul „Obama Organizing Fellows”, cu câteva mii de tineri instruiți și trimiși la muncă de teren timp de șase săptămâni (cifra de 3.600 și declarația lui Joy Cushman provin dintr-un singur articol din The Nation, neverificat).
 - **De ce a funcționat:** oamenii vin pentru candidat („Most people do it for a person that they get motivated by” — Plouffe), dar rămân pentru echipă. Tewes: „Nobody likes to feel alone when they're doing this kind of work.” (Nimănui nu-i place să se simtă singur când face o asemenea muncă.)
 - **Consecințe și limite:** modelul cere luni de construcție și coordonatori buni. Voluntarii nu seamănă cu alegătorii-țintă (Enos și Hersh), deci scenariile se adaptează.
 - **Echivalentul legal în România, 2028:** „Școala de campanie”, sâmbăta, trei ore:
@@ -371,8 +371,8 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 - **Ce este:** o aplicație autorizată de susținători care, prin interfața de permisiuni pe care Facebook o oferea atunci, colecta și date despre prietenii lor.
 - **Cazul documentat:**
   - circa 1 milion de susținători au autorizat aplicația campaniei din 2012 (AP);
-  - Carol Davidsen, managerul de produs al proiectului Narwhal, în 2015: „We were actually able to download the entire social network of the US” (am putut descărca de fapt întreaga rețea socială a SUA);
-  - tot ea, în 2018: Facebook i-a lăsat să o facă „because they were on our side” (pentru că erau de partea noastră) și „This was the only one that felt creepy, even though we played by the rules” (asta a fost singura care a părut sinistră, deși am respectat regulile);
+  - Carol Davidsen, fostă directoare pentru integrarea datelor și analiza media a campaniei, într-o prezentare din 2015: „We were actually able to download the entire social network of the US” (am putut descărca de fapt întreaga rețea socială a SUA — citat larg preluat, neverificat aici în înregistrarea originală);
+  - tot ea, în 2018: Facebook i-a lăsat să o facă „because they were on our side” (pentru că erau de partea noastră), iar dintre proiectele campaniei „This was the only one that felt creepy” (asta a fost singurul care a părut sinistru — AP), deși, spunea ea, campania a respectat regulile;
   - Jim Messina: campania „told voters what they were sharing and for what purpose” (le-a spus alegătorilor ce împărtășesc și în ce scop);
   - Facebook: ambele campanii au avut acces la aceleași instrumente.
   - Plouffe era la Casa Albă în 2012; nu există documente care să-l arate drept autorul acestei tehnici.
@@ -408,7 +408,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 ### C17. Videoclipurile de strategie pentru susținători ✅
 
 - **Ce este:** managerul explică direct susținătorilor planul (hărți, cifre, obiective), ca ei să se simtă în interiorul campaniei.
-- **Cazul documentat:** videoclipul din iunie 2008 pentru 1,7 milioane de donatori; Lizza (The New Yorker) a notat că astfel de materiale îi făceau pe susținători să se simtă inițiați.
+- **Cazul documentat:** videoclipul de strategie din iunie 2008 pentru susținători; Lizza (The New Yorker) îl citează pe Messina: videoclipurile cu Plouffe contau pentru că „People felt like insiders” (oamenii se simțeau inițiați).
 - **De ce a funcționat:** transparența produce implicare și donații și liniștește rețeaua după titlurile proaste.
 - **Consecințe și limite:** adversarul vede și el. Videoclipul e un instrument de comunicare, nu documentul operativ.
 - **Echivalentul legal în România, 2028:** un video lunar de cinci minute al directorului de campanie pentru voluntari și donatori, cu trei puncte: unde suntem, ce urmează, de ce avem nevoie.
@@ -419,7 +419,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 - **Cazul documentat:**
   - Plouffe a impus numărul delegaților aleși prin vot ca scor oficial al cursei;
   - Scheiber a descris foile de calcul cu proiecții drept „a sophisticated form of spin”;
-  - în februarie 2008, o foaie internă cu proiecțiile pentru toate confruntările până la 3 iunie a ajuns la Bloomberg News; Edison Research a notat ulterior că ghicise câștigătorul peste tot, cu excepția caucusului din Maine, iar cea mai mare ratare a venit în Indiana, unde prevedea o victorie Obama cu 7 puncte, iar Clinton a câștigat la limită.
+  - în februarie 2008, o foaie internă cu proiecțiile pentru toate confruntările până la 3 iunie a ajuns la Bloomberg News; Edison Research a notat ulterior că foaia ghicise câștigătorul aproape peste tot, cu excepția caucusului din Maine, și că cea mai mare ratare a venit în Indiana, unde prevedea o victorie Obama cu 7 puncte, iar Clinton a câștigat la limită (pagina Edison nu mai este online; detaliile nu au putut fi reverificate).
 - **De ce a funcționat:** jurnaliștii au nevoie de un cadru, iar cine îl oferă primul îl controlează.
 - **Consecințe și limite:** e spin, nu minciună, dar adversarul a contestat legitimitatea scorului.
 - **Echivalentul legal în România, 2028:** ✅ cu cifre reale. Campania definește public măsura corectă (într-un tur unic, primul loc, nu 50%) și își calibrează așteptările. ⛔ Sondajele inventate sau cifrele false prezentate ca date.
@@ -469,7 +469,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 
 - **Ce este:** materiale de contrast (mailere, videoclipuri) care atacă poziția sau trecutul adversarului, uneori cu citate scoase din context.
 - **Cazul documentat:**
-  - în Ohio (februarie 2008), un mailer punea între ghilimele cuvântul „boon” (avantaj) despre NAFTA, deși nu era al lui Clinton, iar altul, despre sănătate, „lacks context” (îi lipsește contextul — FactCheck.org);
+  - în Ohio (februarie 2008), un mailer punea între ghilimele cuvântul „boon” (avantaj) despre NAFTA, deși era caracterizarea ziarului Newsday, nu cuvântul lui Clinton, iar altul, despre sănătate, „lacks context” (îi lipsește contextul — FactCheck.org);
   - Clinton a răspuns „Shame on you, Barack Obama” (Cincinnati, 23 februarie 2008) și a câștigat Ohio pe 4 martie;
   - videoclipul despre scandalul Keating Five (octombrie 2008) a fost publicat de Plouffe fără o discuție completă cu Obama, pe principiul „cere iertare după”.
 - **De ce a funcționat parțial:** contrastul pe teme reale mută alegători, dar citatul inexact devine el povestea și îi dă adversarului rolul de victimă.
@@ -482,7 +482,7 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 ### C23. Exclusivitatea ca momeală pentru listă ⚠️
 
 - **Ce este:** promisiunea „află primul” pentru a strânge numere de telefon și adrese de e-mail.
-- **Cazul documentat:** abonaților li s-a promis că vor afla primii numele vicepreședintelui. Mesajul „Barack has chosen Senator Joe Biden to be our VP nominee.” a plecat pe 23 august 2008, după ce presa aflase deja, cu câteva ore înainte; ora exactă nu e confirmată.
+- **Cazul documentat:** abonaților li s-a promis că vor afla primii numele vicepreședintelui. Mesajul „Barack has chosen Senator Joe Biden to be our VP nominee.” a început să plece pe 23 august 2008 în jurul orei 3 dimineața (ora estului SUA), iar presa avea vestea de pe la ora 1, după o scurgere (Route Fifty).
 - **De ce a funcționat:** lista de contacte e activul strategic al oricărei campanii.
 - **Consecințe și limite:** promisiunea încălcată a produs frustrare, dar lista a rămas.
 - **Echivalentul legal în România, 2028:** înscriere cu consimțământ explicit, scop clar (știri de campanie, invitații) și dezabonare simplă; se promite doar ce se poate livra. ⛔ SMS-urile, apelurile automate și e-mailurile electorale fără consimțământ prealabil (GDPR și Legea 506/2004).
@@ -492,8 +492,8 @@ Două schimbări de context împiedică copierea mecanică a trusei americane:
 
 - **Ce este:** tehnicile campaniei electorale puse în slujba unui interes comercial: clienții mobilizați prin aplicație, spoturi, materiale poștale, presiune pe aleși.
 - **Cazul documentat:**
-  - New York, iulie 2015: butonul „de Blasio” din aplicația Uber arăta o așteptare de 25 de minute și îi trimitea pe utilizatori să le scrie aleșilor; au urmat spoturi TV și materiale poștale; plafonul a fost retras în schimbul unui studiu de trafic, iar primăria a numit tacticile „ugly and disingenuous”;
-  - Uber Files (2022): clienți solicitați să semneze petiții ca „grassroots lobbyists” (lobbyiști de la bază), întâlniri nepublicate ale lui Plouffe cu oficiali, participarea lui la discuții despre cel puțin două percheziții în care compania folosise „kill switch” ⛔;
+  - New York, iulie 2015: butonul „de Blasio” din aplicația Uber arăta timpii de așteptare prognozați dacă plafonul trecea (Fortune; cifra de 25 de minute, des citată, nu a fost reverificată) și îi îndemna pe utilizatori să le scrie aleșilor; au urmat spoturi TV, materiale poștale și apeluri automate (WNYC); plafonul a fost retras pe 22 iulie în schimbul unui studiu de trafic (Bloomberg);
+  - Uber Files (ICIJ, 10 iulie 2022): clienți solicitați să semneze petiții ca „grassroots lobbyists” (lobbyiști de la bază), întâlniri nepublicate ale lui Plouffe cu oficiali americani (între ei, ministrul muncii Tom Perez), participarea lui la discuții despre cel puțin două percheziții, inclusiv una la Paris în martie 2015, după ce i se spusese că „kill switch” fusese folosit ca să blocheze anchetatorii ⛔;
   - Chicago: amenda pentru lobby neînregistrat ⛔;
   - fondatorul Uber, Travis Kalanick, descrisese încă din 2014 expansiunea companiei ca pe o campanie politică împotriva taximetriei (formularea exactă nu a fost reverificată aici).
 - **De ce a funcționat:** un public mare, cu interes direct, mobilizat în câteva ore; aleșii simt presiunea unor alegători reali.

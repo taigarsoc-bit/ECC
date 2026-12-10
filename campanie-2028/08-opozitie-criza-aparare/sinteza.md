@@ -7,13 +7,13 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cazurile, textele de le
 1. **Documente, nu zvonuri.** Cel mai puternic material împotriva unui primar în funcție este propriul lui dosar administrativ: hotărârile consiliului local, contractele din SEAP, execuția bugetului, rapoartele Curții de Conturi, declarațiile ANI. Ce nu are document nu se publică.
 2. **Te cercetezi întâi pe tine.** Ascunderea costă mai mult decât dezvăluirea: arestarea din 1976 a lui George W. Bush a devenit publică pe 2 noiembrie 2000, cu cinci zile înainte de votul decis în Florida la 537 de voturi. Inocularea făcută din timp a fost superioară respingerii ulterioare în testele lui Pfau și ale colegilor săi din 1990 [dovedit experimental].
 3. **Contrast, nu murdărie.** Meta-analiza Lau, Sigelman și Rovner (2007, 111 studii) arată că atacurile nu câștigă, în medie, mai multe voturi decât mesajele pozitive; alegătorii acceptă critica relevantă și civilizată și penalizează atacurile irelevante și grosolane (Fridkin și Kenney, 2011). Într-o cursă cu trei sau mai mulți candidați, atacatorul și ținta pot pierde amândoi.
-4. **Calendarul nu iartă.** Un singur tur, campanie de 30 de zile, încheiată sâmbătă la ora 7:00 (Legea 115/2015, art. 64, verificat de modulul 05). Nu există al doilea tur în care să repari o criză din ultima săptămână; planul pentru ultimele 72 de ore se face din timp.
+4. **Calendarul nu iartă.** Un singur tur, campanie de 30 de zile, încheiată sâmbătă la ora 7:00 (Legea 115/2015, art. 64; preluat din modulul 05, text oficial neconsultat direct). Nu există al doilea tur în care să repari o criză din ultima săptămână; planul pentru ultimele 72 de ore se face din timp.
 5. **Viteză, dar cu document.** Confirmarea că verifici: sub 60 de minute. Răspunsul complet, cu documentul: sub 3 ore. Un atac care circulă nu rămâne niciodată peste 24 de ore fără răspuns (lecția Dukakis 1988 și Kerry 2004).
 6. **Răspunsul depinde de vină** (teoria lui Coombs): ca victimă a unui fals, infirmi ferm, cu dovezi; la un accident, explici și corectezi; când ai greșit, scuză completă, cu asumarea responsabilității și oferta de reparație, cele mai importante componente (Lewicki și colegii, 2016) [dovedit experimental].
 7. **Nu repeta acuzația.** „Nu sunt un escroc” a întărit acuzația. Folosește sandvișul adevărului (adevăr, falsul o singură dată, adevăr) și prebunking-ul pe tehnici: videoclipurile testate de Roozenbeek și colegii (2022) au crescut recunoașterea manipulării cu circa 5%, iar efectul scade în câteva săptămâni, deci se repetă.
 8. **Legea e scutul, nu sabia.** Dreptul la replică în audiovizual, sesizările la biroul electoral, AEP, platforme (DSA) și ANCOM, plângerea penală. Atenție la efectul Streisand: procesul zgomotos poate face cunoscut un fals pe care îl văzuseră puțini.
 9. **Trucurile murdare se documentează și se sesizează, nu se imită.** Cumpărarea voturilor (art. 386 Cod penal), frauda la vot (art. 387), abuzul de urnă mobilă (art. 390), falsificarea documentelor electorale (art. 391), înregistrările ascunse (art. 226), spargerea conturilor (art. 360). O campanie care trișează își dă singură kompromatul.
-10. **Fără reclame politice pe Meta și Google** din octombrie 2025 (Regulamentul UE 2024/900, modulele 05 și 06). Răspunsul rapid se sprijină pe canalele proprii cu abonare, presă, validatori din comunitate și contact direct.
+10. **Fără reclame politice plătite pe Meta, iar Google le restricționează** din octombrie 2025 (Regulamentul UE 2024/900; anunțul Meta și politica Google Ads verificate). Răspunsul rapid se sprijină pe canalele proprii cu abonare, presă, validatori din comunitate și contact direct.
 
 ## Principii și reguli de aur
 
@@ -192,7 +192,7 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cazurile, textele de le
 
 ## Cum aplic la o campanie de primar în România 2028
 
-**Cadrul comun.** Un singur tur, cu majoritate relativă (proiectul de revenire la două tururi, respins de Senat la 2 iunie 2026, era la Camera Deputaților; statutul se reverifică). Campania durează 30 de zile și se încheie sâmbătă la 7:00. Votul se dă doar în ziua alegerilor, la secția arondată domiciliului sau reședinței, plus urna mobilă. Reclamele politice nu mai pot fi cumpărate pe Meta și Google. Regulile online aplicate la prezidențialele din 2025 (OUG 1/2025, Hotărârea AEP 9/2025) se reverifică pentru locale [de verificat].
+**Cadrul comun.** Un singur tur, cu majoritate relativă (proiectul AUR de revenire la două tururi a fost respins de Senat la 2 iunie 2026, cu 48 de voturi pentru și 56 împotrivă, și a mers la Camera Deputaților, for decizional; statutul se reverifică). Campania durează 30 de zile și se încheie sâmbătă la 7:00. Votul se dă doar în ziua alegerilor, la secția arondată domiciliului sau reședinței, plus urna mobilă. Reclamele politice nu mai pot fi cumpărate pe Meta, iar Google le restricționează; postările organice rămân permise. Regulile online aplicate la prezidențialele din 2025 (OUG 1/2025, Hotărârea AEP 9/2025) se reverifică pentru locale [de verificat].
 
 | Scara | Cercetarea adversarului | Riscuri dominante | Răspunsul |
 | --- | --- | --- | --- |
@@ -201,6 +201,13 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cazurile, textele de le
 | Municipiu | 6–8 săptămâni; analiză de date pe mii de contracte | Deepfake-uri, rețele de conturi, televiziuni locale partizane | Ture de lucru, monitorizare profesională, relații cu verificatorii de fapte; 8–15 oameni |
 | Sector al Bucureștiului | Ca la municipiu, plus presa națională | Marje foarte mici, contestații, renumărări, teme preluate național | Juriști pentru ziua votului și contestații; 10–20 de oameni |
 | Primăria Generală | Nivel de campanie națională | Operațiuni coordonate, inclusiv din afară, presiune mediatică permanentă | Echipă juridică dedicată, canale formale cu platformele; 20–40 de oameni |
+
+**Calendarul de lucru (alegerile sunt așteptate în jurul lui iunie 2028, data se stabilește prin hotărâre de Guvern).**
+
+- Decembrie 2026–primăvara 2027: chestionarul de auto-verificare, dosarul propriu, primele dezvăluiri controlate (inocularea).
+- Vara–toamna 2027: cererile pe Legea 544/2001, extragerea HCL-urilor, a contractelor SEAP și a declarațiilor ANI ale adversarului; contestarea refuzurilor.
+- Iarna 2027–2028: camera de război formată, trusa de demontare gata, lista validatorilor, conturile securizate, simulare de criză.
+- Ultimele 30 de zile: monitorizare zilnică, ritmul de 60 de minute, juriștii pregătiți pentru biroul electoral; planul pentru ultimele 72 de ore stabilit dinainte.
 
 **Primar în funcție sau contracandidat.**
 
@@ -221,7 +228,7 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cazurile, textele de le
 - **Dacă** e un deepfake sau un document fals → **atunci** P6, fără redistribuirea falsului.
 - **Dacă** se apropie tăcerea electorală → **atunci** activează P7; după sâmbătă 7:00 recomandă doar sesizări și declarații strict factuale, cu avizul juristului.
 - **Dacă** televiziunea a difuzat fapte neadevărate → **atunci** cererea de replică în cel mult 15 zile (răspuns în 2 zile, difuzare în 3 zile de la aprobare, CNA în 30 de zile de la difuzare) [verificat: Codul audiovizualului, art. 49–59; decizia CNA pentru campanie de verificat].
-- **Dacă** e vorba de o opinie sau o judecată de valoare → **atunci** nu promite drept la replică (nu se acordă pentru opinii); recomandă contraargumentul propriu.
+- **Dacă** e vorba de o opinie sau o judecată de valoare → **atunci** nu promite drept la replică (nu se acordă pentru opinii, pentru replica la replică sau dacă televiziunea ți-a oferit în aceeași emisiune ocazia să răspunzi); recomandă contraargumentul propriu.
 - **Dacă** observi cumpărare de voturi, urnă mobilă suspectă sau turism electoral → **atunci** probe din spațiul public, consemnare la biroul secției, 112 sau poliție, fără confruntări și fără publicarea cetățenilor.
 - **Dacă** primăria folosește resurse publice în campanie → **atunci** documentează prin Legea 544, SEAP și Monitorul Oficial Local, sesizează AEP, Curtea de Conturi sau parchetul și transformă documentele în contrast.
 - **Dacă** un cont al campaniei e spart → **atunci** P9 punctul 4 și anunț pe celelalte canale în prima oră.

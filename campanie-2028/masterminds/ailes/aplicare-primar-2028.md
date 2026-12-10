@@ -6,7 +6,7 @@ Etichete: ✅ legal și etic · ⚠️ legal, dar riscant sau zonă gri · ⛔ i
 
 Trei reguli schimbă radical meseria lui Ailes în 2028:
 
-- **Reclama TV plătită, arma lui principală, nu există la alegerile locale:** timpul de antenă electoral nu se cumpără, iar accesul gratuit în emisiunile electorale se cere în scris cel târziu cu 40 de zile înainte de vot (Legea 115/2015, art. 67–68, după modulul 12).
+- **Reclama TV plătită, arma lui principală, nu există la alegerile locale:** cumpărarea de spații de emisie pentru clipuri sau emisiuni electorale este interzisă; spoturile de 20–30 de secunde pot rula doar în interiorul emisiunilor și dezbaterilor electorale, iar accesul gratuit se cere în scris cel târziu cu 40 de zile înainte de vot (Legea 115/2015, art. 67 alin. 5–6 și art. 68 alin. 5–6, în forma publicată în 2015).
 - **Nici reclama politică online nu mai e la îndemână:** Meta și Google nu mai vând reclame politice în UE, iar conținutul promovat contra cost trebuie etichetat conform TTPA (modulul 05).
 - **Dezbaterea are reguli:** condiții egale pentru toți candidații, moderator imparțial, iar acuzațiile trebuie probate (art. 71–72, după modulul 12).
 
@@ -152,7 +152,7 @@ Regulile antrenorului: feedback direct, despre ce se vede pe ecran; nicio umilir
 | Sector al Capitalei | Presa bucureșteană, grupurile de cartier, ocazional televiziunile de știri | Mesaj hiperlocal, dar fiecare frază poate ajunge în presa națională; marjele mici (în 2024, Sectorul 2 s-a decis la 402 voturi, potrivit modulului 10) fac ca o singură gafă să conteze |
 | Primăria Generală | Televiziunile naționale de știri, podcasturile, presa națională, mai multe dezbateri televizate | Ailes la scară completă: sesiuni permanente de întrebări dure (murder board), monitorizarea tuturor posturilor, pregătire separată pentru fiecare televiziune |
 
-La parțialele din București din 2025, o candidată cunoscută din televiziune a ieșit a doua, cu 21,94%, în spatele unui candidat cu experiență de primar (36,16%), iar experiența și corectitudinea au fost criteriile dominante ale votului (modulul 10). Lecția pentru agent: notorietatea TV aduce un scor, rar victoria. Dacă un candidat are emisiune proprie, regulile pentru aparițiile lui în campanie sunt fixate de legislația audiovizualului și de decizia CNA pentru scrutin [de verificat pentru 2028].
+La parțialele din București din 2025, o candidată cunoscută din televiziune a ieșit a doua, cu 21,94%, în spatele unui candidat cu experiență de primar (36,16%), iar experiența și corectitudinea au fost criteriile dominante ale votului (modulul 10). Lecția pentru agent: notorietatea TV aduce un scor, rar victoria. Dacă un candidat are emisiune proprie, Legea 115/2015 (art. 69 alin. 2, în forma din 2015) îi interzice să fie producător, realizator sau moderator în perioada campaniei; detaliile se completează cu decizia CNA pentru scrutin [de reverificat pentru 2028].
 
 ## 7. Brief pentru persona agentului
 

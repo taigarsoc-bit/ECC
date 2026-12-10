@@ -7,7 +7,7 @@ Nucleul pe care îl încarcă primii agentul de date („Messina”) și agentul
 1. **Mașina americană are cinci piese:** fișierul public de alegători (cine e înscris, unde locuiește, uneori partidul și participarea la vot), datele brokerilor atașate, scoruri modelate pentru fiecare alegător, instrumentele platformelor care transformă o listă în public pentru reclame și testarea masivă a mesajelor.
 2. **Mașina este legală în SUA pentru că lipsesc regulile, nu pentru că ar fi inofensivă:** nu există o lege federală generală a datelor, apelurile politice sunt exceptate de la registrul „Do Not Call”, iar organizațiile politice scapă de multe legi statale.
 3. **În UE, aproape tot lanțul este ⛔:** opiniile politice, inclusiv cele deduse, sunt date speciale (art. 9 GDPR); Regulamentul (UE) 2024/900 (TTPA), aplicabil din 10 octombrie 2025, limitează targetarea online la date colectate direct, cu consimțământ explicit separat; Meta și Google nu mai vând reclame politice în UE.
-4. **Psihografia a fost mai ales marketing.** Autoritatea britanică ICO a găsit la SCL/Cambridge Analytica metode standard și o acuratețe reală „probabil mult mai mică” decât cea pretinsă; campania Cruz a renunțat la ea, iar echipa Trump a spus că nu a folosit-o.
+4. **Psihografia a fost mai ales marketing.** Autoritatea britanică ICO a găsit la SCL/Cambridge Analytica metode standard și o acuratețe reală „probabil mult mai mică” decât cea pretinsă; Brad Parscale, directorul digital Trump 2016, a spus că nu a folosit-o pentru că „nu funcționează”.
 5. **Persuasiunea prin contact și reclame este mică în medie, dar variază mult de la un mesaj la altul.** Valoarea reală a datelor este testarea: nici experții nu ghicesc dinainte ce mesaj câștigă (Hewitt și colegii, 2024).
 6. **Personalizarea fină aduce puțin peste un mesaj bun pentru câteva grupuri mari** (Tappin și colegii, 2023; Hackenburg și Margetts, 2024). Segmentarea pe secții și pe vârstă captează cea mai mare parte din câștig.
 7. **Datele mută cu adevărat la mobilizare, bani și alocare:** cine trebuie adus la vot, unde merg voluntarii, ce mesaj aduce voluntari și participanți.
@@ -83,6 +83,7 @@ Nucleul pe care îl încarcă primii agentul de date („Messina”) și agentul
 4. Respectați frecvența anunțată la abonare.
 5. Testați subiectele și textele pe lista proprie (P2).
 6. Nu importați niciodată numere din alte surse ⛔.
+7. Comunicările partidului către membri și abonați, pe baza datelor de abonare, sunt scoase de art. 18 alin. (3) TTPA din regimul targetării politice, dar rămân supuse GDPR; confirmați încadrarea cu juristul ✅.
 
 ### P7. Monitorizarea adversarului ✅
 

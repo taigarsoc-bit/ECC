@@ -15,7 +15,7 @@ Cercetarea a fost făcută la 10 decembrie 2026. Bugetul comun de căutări web 
 7. **Max Atkinson, *Our Masters' Voices*** (1984) și ***Lend Me Your Ears*** (2004): cum se construiesc frazele care aduc aplauze și cum se ține un discurs.
 8. **George Lakoff, *Don't Think of an Elephant!*** (2004): de ce nu repeți cadrul adversarului.
 9. **Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking*** (2016): structura și repetiția unui discurs scurt.
-10. **Codul audiovizualului, art. 49–59, și Legea 115/2015, art. 64–72**: doar ca să știi cum funcționează dreptul la replică și emisiunile electorale; versiunile în vigoare se reverifică pentru 2028.
+10. **Codul audiovizualului, art. 49–59**: doar ca să știi cum funcționează dreptul la replică; versiunea în vigoare se reverifică pentru 2028.
 
 ## Cărți
 
@@ -69,7 +69,7 @@ Cercetarea a fost făcută la 10 decembrie 2026. Bugetul comun de căutări web 
 
 ## Studii academice
 
-- **Le Pennec, C. și Pons, V. (2023).** „How do Campaigns Shape Vote Choice? Multicountry Evidence from 62 Elections and 56 TV Debates”. *Quarterly Journal of Economics*, 138(2), 703 și urm. Dezbaterile nu au un efect măsurabil, în medie, asupra votului [titlu verificat].
+- **Le Pennec, C. și Pons, V. (2023).** „How do Campaigns Shape Vote Choice? Multicountry Evidence from 62 Elections and 56 TV Debates”. *Quarterly Journal of Economics*, 138(2), 703–767 (paginile finale, neverificate aici). Dezbaterile nu au un efect măsurabil, în medie, asupra votului [titlu verificat].
 - **Druckman, J. N. (2003).** „The Power of Television Images: The First Kennedy-Nixon Debate Revisited”. *Journal of Politics*. Imaginea poate schimba verdictul asupra unei dezbateri.
 - **Vancil, D. L. și Pendell, S. D. (1987).** Demontarea mitului „radioul contra televiziunea” din 1960.
 - **Benoit, W. L., Hansen, G. J. și Verser, R. M. (2003).** Meta-analiză a efectelor urmăririi dezbaterilor prezidențiale (*Communication Monographs*) [de verificat detaliile].
@@ -101,12 +101,11 @@ Cercetarea a fost făcută la 10 decembrie 2026. Bugetul comun de căutări web 
 
 Folosite doar pentru regulile care schimbă o tactică, nu ca manual juridic:
 
-- **Legea 115/2015** privind alegerea autorităților administrației publice locale, art. 64–72 (emisiunile electorale, interdicția de a cumpăra timp de antenă, termenul de 40 de zile înainte de vot pentru cererea de timp de antenă, condițiile egale, obligația de a proba acuzațiile, imparțialitatea moderatorilor); citită în forma publicată în Monitorul Oficial nr. 349/2015, de reverificat forma consolidată.
 - **Codul audiovizualului (Decizia CNA 220/2011), art. 49–59:** dreptul la replică și la rectificare (prin modulul 08).
 - **Regulamentul (UE) 2024/900 (TTPA):** etichetarea publicității politice, aplicată de la 10 octombrie 2025 (prin modulul 14).
 - **Hotărârea Sfântului Sinod nr. 1676/2008** și dojana sinodală din februarie 2025: neutralitatea clerului și interdicția folosirii lăcașurilor de cult în scopuri electorale (prin modulele 03 și 10).
 - **Legea 198/2023, art. 11:** interdicția propagandei în școli (prin modulul 04).
-- **Decizia CNA pentru campania din 2028:** nu există încă; se citește la publicare pentru termenele exacte.
+- **Decizia CNA pentru campania din 2028:** nu există încă; se citește la publicare pentru termenele exacte ale dreptului la replică în campanie.
 
 ## URL-uri consultate direct în acest modul
 
@@ -119,10 +118,17 @@ Folosite doar pentru regulile care schimbă o tactică, nu ca manual juridic:
 - [Wikipedia: replica „Senator, you're no Jack Kennedy” (1988)](https://en.wikipedia.org/wiki/Senator,_you%27re_no_Jack_Kennedy)
 - [Wikipedia: dezbaterile prezidențiale americane din 2012 (audiența și sondajele după prima dezbatere)](https://en.wikipedia.org/wiki/2012_United_States_presidential_debates)
 - [Wikipedia: dezbaterile prezidențiale americane din 1976 (citatul lui Ford, audiența, pana de sunet)](https://en.wikipedia.org/wiki/1976_United_States_presidential_debates)
-- [Legeaz.net: Legea 115/2015, forma publicată în Monitorul Oficial nr. 349/2015](https://legeaz.net/monitorul-oficial-349-2015/legea-115-2015-alegerea)
 - [Wikipedia: alegerile prezidențiale din România, 2004 (română); pagina nu conține date despre dezbatere](https://ro.wikipedia.org/wiki/Alegeri_preziden%C8%9Biale_%C3%AEn_Rom%C3%A2nia,_2004)
 - [Wikipedia: alegerile pentru Primăria Capitalei din 2025; pagina nu conține date despre dezbateri](https://en.wikipedia.org/wiki/2025_Bucharest_mayoral_election)
 - [Wikipedia: articolul „Sound bite”; nu conține datele lui Hallin](https://en.wikipedia.org/wiki/Sound_bite)
+- [Wikipedia: replica „We begin bombing in five minutes” (11 august 1984)](https://en.wikipedia.org/wiki/We_begin_bombing_in_five_minutes)
+- [Wikipedia: alegerile generale din Regatul Unit, 2010, secțiunea „Bigotgate” (28 aprilie 2010)](https://en.wikipedia.org/wiki/2010_United_Kingdom_general_election)
+- [Wikipedia: 60 Minutes, înțelegerea Paramount–Trump din 2 iulie 2025](https://en.wikipedia.org/wiki/60_Minutes)
+- [Wikipedia: dezbaterile Kennedy–Nixon (data și locul primei dezbateri)](https://en.wikipedia.org/wiki/Kennedy%E2%80%93Nixon_debates)
+- [Wikipedia: campania prezidențială John Edwards 2008 (tunsorile de 400 de dolari)](https://en.wikipedia.org/wiki/John_Edwards_2008_presidential_campaign)
+- [Wikipedia: Albert Mehrabian (limitele regulii 7-38-55)](https://en.wikipedia.org/wiki/Albert_Mehrabian)
+- [Wikipedia: power posing (replicarea eșuată și retractarea din 2016)](https://en.wikipedia.org/wiki/Power_posing)
+- [Wikipedia: Alexander Todorov](https://en.wikipedia.org/wiki/Alexander_Todorov)
 
 Încercări eșuate: pagina NBER a lucrării Le Pennec și Pons (site indisponibil) și pagina Royal Society a studiului Klofstad, Anderson și Peters (acces refuzat).
 
@@ -139,3 +145,10 @@ Folosite doar pentru regulile care schimbă o tactică, nu ca manual juridic:
 - [Wikipedia: alegerile prezidențiale din România, 2014 (modulele 06 și 10)](https://en.wikipedia.org/wiki/2014_Romanian_presidential_election)
 - [Wikipedia: Roger Ailes (modulul 01)](https://en.wikipedia.org/wiki/Roger_Ailes)
 - [Wikipedia: Gish gallop (modulul 03)](https://en.wikipedia.org/wiki/Gish_gallop)
+
+## Notă de verificare
+
+- Data: 2026-12-10. Au fost verificate circa 55 de afirmații, prin citirea directă a paginilor Reuters Institute (DNR 2026, România) și Wikipedia; bugetul de căutări web era epuizat, deci verificarea s-a făcut doar pe pagini cunoscute.
+- Corecturi principale: Simion a lipsit de la patru dezbateri acceptate (nu „patru sau cinci”); sondajul 45,2%–54,8% e Verifield, din 6 mai 2025; avertismentul consilierilor din 1988 îl privea pe Quayle, nu pe Bentsen; eliminat evenimentul alternativ al lui Iohannis din 2019 (nesusținut de sursă); confirmate și datate Paramount (2 iulie 2025), Reagan (11 august 1984), Brown (28 aprilie 2010), Edwards (aprilie 2007), Gish gallop (Eugenie Scott, 1994).
+- La cererea utilizatorului, trimiterile la articolele legii electorale au fost scoase; au rămas doar notele practice, cu termenele de confirmat de juristul campaniei.
+- Rămân neverificate: data închiderii CrowdTangle, cifrele lui Hallin, Heritage și Greatbatch, Klofstad, Laustsen și Bor, Rogers și Norton, Seiter, Fridkin, Lenz și Lawson, formularea exactă a replicii lui Băsescu din 2004 și dezbaterile pentru Capitală din 2025.

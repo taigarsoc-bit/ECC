@@ -37,7 +37,7 @@ Etichetele dosarului: ✅ legal și etic · ⚠️ legal, dar riscant sau zonă 
 - **Protocolul de criză.** Decide cercul de trei (candidat, director, comunicare), plus juristul; răspunsul complet vine în 24 de ore, iar agenda publică nu se anulează.
 - **Totul e potențial public.** Orice document intern se scrie ca și cum ar ajunge mâine în presă.
 - **Fiecare metrică are un proprietar.** Un indicator fără responsabil nominal nu se raportează.
-- **Regula lui Rove pentru cercul de decizie.** Cine adaugă un om în cerc scoate pe altcineva.
+- **Regula cercului închis (lecția luată de Plouffe de la nucleul campaniilor Bush).** Cine adaugă un om în cerc scoate pe altcineva.
 - **Juristul înainte de tactică.** Orice idee care atinge date personale, bani, materiale plătite sau ziua votului trece întâi pe la jurist și pe la responsabilul cu protecția datelor.
 - **Testul primei pagini.** O tactică pe care echipa n-ar vrea s-o vadă publicată sub numele campaniei nu se folosește (lecția memo-ului „D-Punjab”: astfel de documente „historically do not see the light of day”, scrie Plouffe, dar de data asta „we got burned” — ne-am ars).
 
@@ -185,7 +185,7 @@ Repere pentru București: în alegerea parțială din 7 decembrie 2025, Ciprian 
 
 ### Ce îi cere și ce îi contestă candidatului
 
-- **Timpul:** câte ore pe săptămână la uși și la telefon cu voluntarii și donatorii; viața de candidat înseamnă, în formula lui Plouffe, să strângi bani și să faci campanie.
+- **Timpul:** câte ore pe săptămână la uși și la telefon cu voluntarii și donatorii; la Plouffe, timpul candidatului din 2007 mergea pe strângerea de bani și pe campania în statele de start.
 - **Autoverificarea:** „ce nu i-ai spus încă echipei?” — înainte să o afle adversarul.
 - **Autenticitatea:** mesajul trebuie să fie al candidatului, altfel nu rezistă la ușă.
 - **Delegarea:** candidatul decide strategia, echipa o execută; deciziile nu se redeschid la fiecare titlu.

@@ -4,7 +4,7 @@ Fișierul de încărcat primul. Detaliile, cazurile și sursele sunt în aprofun
 
 ## Esența în 10 idei
 
-1. **În 2028, prezența în media se câștigă, nu se cumpără.** Meta, Google și TikTok nu mai vând reclame politice în UE, iar Legea 115/2015 interzice cumpărarea de timp de antenă pentru clipuri sau emisiuni electorale (art. 67 alin. 6). Rămân știrea, interviul, dezbaterea, clipul organic și presa etichetată conform TTPA.
+1. **În 2028, prezența în media se câștigă, nu se cumpără.** Meta, Google și TikTok nu mai vând reclame politice în UE, iar la radio și TV timpul de antenă electoral nu se cumpără: intri prin invitație, dezbatere și știre. Rămân știrea, interviul, dezbaterea, clipul organic și presa etichetată conform TTPA.
 2. **O știre locală are cifră nouă, loc, om, contradicție și imagine.** Un material care nu are cel puțin trei dintre ele nu e știre.
 3. **Clipul de 9 secunde e unitatea de bază.** Mesajul-cheie încape în 27 de cuvinte (regula 27-9-3); fiecare răspuns se construiește ca să poată fi tăiat.
 4. **Răspunzi întâi, apoi faci puntea.** Tehnica ABC (recunoști, faci puntea, comunici) funcționează doar după un răspuns real; eschiva fluentă trece până e semnalată, apoi costă.
@@ -22,7 +22,7 @@ Fișierul de încărcat primul. Detaliile, cazurile și sursele sunt în aprofun
 - **Nu minți niciodată un jurnalist.** O minciună prinsă îți închide redacția pentru toată campania.
 - **Candidatul nu vorbește off the record.** Convențiile anglo-saxone nu sunt respectate uniform în România.
 - **Nu repeta negativul.** În loc de „Nu sunt corupt”: „Am publicat toate contractele pe care le-am semnat.”
-- **Atacul se face doar cu documentul.** În dezbatere, acuzațiile penale sau morale trebuie probate (Legea 115/2015, art. 71 alin. 2).
+- **Atacul se face doar cu documentul.** În dezbatere, o acuzație penală sau morală fără probă te expune la sancțiuni și la proces civil.
 - **Nu ataci jurnaliștii ca persoane.** Ataci, cu documente, finanțarea opacă a presei din bani publici.
 - **Corectezi gafa în aceeași seară.**
 - **Ești pe ecran și când nu vorbești:** fără grimase, oftaturi sau priviri la ceas.
@@ -82,7 +82,7 @@ Fișierul de încărcat primul. Detaliile, cazurile și sursele sunt în aprofun
 1. Pune poziția în sondaj: favorit detașat, favorit fragil, contracandidat, necunoscut.
 2. Favoritul detașat: o dezbatere controlată sau ⚠️ refuz cu alternativă publică (întâlnire cu întrebări libere, live). Favoritul fragil: 1–2 dezbateri. Contracandidatul: cât mai multe, cerute public.
 3. Negociază: data (ultima înainte de vot cântărește cel mai mult), durata, numărul de participanți, sursa întrebărilor, timpii de replică, ordinea prin tragere la sorți, pupitru sau masă, public, notițe, cronometru, dreptul de a prelua înregistrarea.
-4. Cere în scris regulile; condițiile trebuie să fie egale pentru toți candidații (art. 71 alin. 1), iar moderatorul imparțial (art. 72).
+4. Cere în scris regulile și verifică dacă timpul, întrebările și poziția în studio sunt egale pentru toți candidații; orice dezechilibru se semnalează înainte, nu după.
 
 ### P7. Pregătirea dezbaterii în 21 de zile ✅
 
@@ -212,15 +212,15 @@ Fișierul de încărcat primul. Detaliile, cazurile și sursele sunt în aprofun
 
 ## Greșeli fatale
 
-1. **Fuga de dezbateri ca favorit fragil** (Simion, 2025).
+1. **Fuga de dezbateri ca favorit fragil** (Simion, 2025: o singură dezbatere din 14).
 2. **Răspunsul rece la întrebarea emoțională** (Dukakis, 1988).
 3. **Grimasele, oftaturile și privirea la ceas** cât vorbește altcineva (Gore, 2000; Bush, 1992).
 4. **Repetarea acuzației când o negi** („I am not a crook”, Nixon, 1973).
 5. **Promisiunea absolută** („Read my lips: no new taxes”, Bush, 1988, urmată de creșterea taxelor în 1990).
 6. **Gafa lăsată să crească** zile întregi (Ford, 1976).
 7. **Recuzita ridicolă** (Dukakis în tanc, 1988).
-8. **Ostentația** (tunsoarea de 400 de dolari a lui Edwards, garderoba lui Palin).
-9. **Încrederea în microfonul „închis”** (Gordon Brown, 2010).
+8. **Ostentația** (tunsorile de câte 400 de dolari ale lui Edwards, 2007; garderoba lui Palin, 2008).
+9. **Încrederea în microfonul „închis”** (Gordon Brown, 28 aprilie 2010).
 10. **Acuzația penală fără probă** într-o dezbatere.
 11. **Minciuna către un jurnalist.**
 12. **Atacul la jurnaliști ca persoane** și boicotul fără fapte documentate.
@@ -235,7 +235,7 @@ Fișierul de încărcat primul. Detaliile, cazurile și sursele sunt în aprofun
 
 - **12–6 luni înainte:** relațiile cu redacțiile locale, fișele jurnaliștilor, o analiză publică pe lună cu date, primele podcasturi locale, portretul oficial testat, murder board lunar.
 - **6–2 luni înainte:** ritm săptămânal de știri cu date; articole de opinie; provocarea publică la dezbateri; pregătirea dezbaterilor începe.
-- **Cel târziu cu 40 de zile înainte de vot:** cererea scrisă de timp de antenă la fiecare post public și privat și la studiourile teritoriale; cererile întârziate nu se iau în considerare (Legea 115/2015, art. 68 alin. 6). Tot acum se negociază formatele de dezbatere.
+- **Înainte de startul campaniei:** cererea scrisă de timp de antenă la fiecare post public și privat și la studiourile teritoriale, cu termenul confirmat de juristul campaniei (cererile întârziate se pierd). Tot acum se negociază formatele de dezbatere.
 - **Campania (30 de zile):** dezbateri, interviuri, clipuri zilnice, celula de monitorizare cu rapoarte la 07:30, 13:00 și 19:00.
 - **Sâmbăta dinaintea votului, de la ora 07:00:** tăcere electorală; nimic nou pe canalele proprii.
 
@@ -270,10 +270,10 @@ Fișierul de încărcat primul. Detaliile, cazurile și sursele sunt în aprofun
 19. **Dacă** o fotografie sau un clip arată lux **atunci** verifici concordanța cu declarația de avere și scoți obiectul din imagine, fără să joci sărăcia.
 20. **Dacă** apare un clip trunchiat din apariția candidatului **atunci** publici varianta integrală în cel mult o oră.
 21. **Dacă** candidatul a făcut o gafă **atunci** o corectezi în aceeași seară, scurt, fără „dar”.
-22. **Dacă** titularul face campanie la știri, în afara atribuțiilor funcției **atunci** documentezi și sesizezi (Legea 115/2015, art. 70 alin. 3).
+22. **Dacă** titularul face campanie la știri, în afara atribuțiilor funcției **atunci** documentezi (înregistrări, date, durate) și îl lași pe juristul campaniei să decidă sesizarea.
 23. **Dacă** dezbaterea s-a încheiat **atunci** în 60 de minute: declarații, trei clipuri, verificarea afirmațiilor, mesaj către susținători.
 24. **Dacă** familia candidatului e atacată **atunci** un singur răspuns ferm: „Familia mea nu candidează.”
-25. **Dacă** mai sunt 50 de zile până la vot **atunci** pregătești cererile scrise de timp de antenă pentru toate posturile din zonă; termenul-limită e cu 40 de zile înainte de vot.
+25. **Dacă** se apropie startul campaniei **atunci** pregătești cererile scrise de timp de antenă pentru toate posturile din zonă, cu cel puțin două săptămâni înainte de termenul confirmat de jurist.
 
 ## Întrebări pe care agentul trebuie să le pună candidatului
 

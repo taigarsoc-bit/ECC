@@ -18,7 +18,7 @@ Acest document este baza de cunoștințe a agentului specializat pe campaniile d
 - **Campania oficială** durează 30 de zile și se încheie sâmbătă la ora 7:00 (Legea 115/2015) [verificat de modulele 05 și 07]. Bătălia reală se dă înainte: notorietatea, programul, echipa și lista se construiesc cu 12–24 de luni înainte.
 - **Pragul pentru consiliu:** 5% pentru partide; 7% pentru alianțe de doi membri și 8% pentru alianțe de trei sau mai mulți [verificat: Wikipedia, localele din 2024; formula din lege, de reverificat].
 - **Mărimea consiliului** crește cu populația, de la 9 consilieri în comunele mici la 31 în municipiile de peste 400.000 de locuitori (Codul administrativ); Consiliul General al Capitalei are 55 de mandate [verificat pentru CGMB; scala completă, de verificat].
-- **Liste de susținători.** Candidaturile trebuie însoțite de semnături; la parțialele din București din 2025 pragul a fost de 20.000 de susținători [verificat]; pentru celelalte localități pragul diferă după tipul de UAT [de verificat în Legea 115/2015].
+- **Liste de susținători.** Candidaturile trebuie însoțite de semnături; regula generală este minimum 1% din alegătorii înscriși în circumscripție, dar nu mai puțin de 100 de susținători în comune, 500 în orașe și 1.000 în municipii, sectoare și Capitală (Legea 115/2015, art. 49 pentru partide și alianțe, art. 50 pentru independenți) [verificat pe textul legii]; la parțialele din București din 2025, pragul raportat a fost de 20.000 de susținători [verificat: Wikipedia]. Un susținător poate semna pentru mai mulți candidați, iar lista e act public: semnăturile false sunt infracțiune ⛔.
 - **Migrația aleșilor.** Primarul își pierde mandatul dacă demisionează din partidul din partea căruia a fost ales (Codul administrativ, art. 160 alin. 1 lit. h); ordonanțele OUG 55/2014 și OUG 21/2024 au deschis temporar ferestre de migrare [verificat de modulul 10, pe baza Expert Forum].
 
 ### 1.2 Aritmetica turului unic: câștigi cu cel mai mare bloc coerent
@@ -29,14 +29,14 @@ Câștigătorii din câmpuri fragmentate au avut scoruri mici:
 | --- | --- | --- | --- |
 | București, 7 decembrie 2025 | Ciprian Ciucu (PNL) | 36,16% | Anca Alexandrescu (AUR–PNȚCD) 21,94% |
 | Sectorul 5, 2020 | Cristian Popescu Piedone | 28,08% | 25,63% |
-| Baia Mare, 2024 | candidatul PSD [de reverificat] | 23,37% | câmp foarte fragmentat |
-| Arad, 2024 | candidatul PNL | 28,47% | 23,82% |
-| Constanța, 2024 | Vergil Chițac (PNL) | 29,44% | 20,76% |
-| Iași, 2024 | Mihai Chirica (PNL) | 32,24% | 26,05% |
+| Baia Mare, 2024 | câștigător (neverificat) | sub 30% (neverificat) | câmp foarte fragmentat |
+| Arad, 2024 | candidatul PNL | 28,47% | candidatul ADU, 23,82% |
+| Constanța, 2024 | Vergil Chițac (PNL) | 29,44% | 20,76% (partidul, neverificat) |
+| Iași, 2024 | Mihai Chirica (PNL) | 32,24% | 26,05% (partidul, neverificat) |
 | Sectorul 1, 2024 | George Tuță (PSD–PNL) | 36,61% | Clotilde Armand 35,92% (673 de voturi) |
 | Sectorul 2, 2024 | Rareș Hopincă (PSD–PNL) | 43,30% | Radu Mihaiu 42,97% (402 voturi) |
 
-[verificat: Wikipedia, localele din 2020 și 2024, alegerile parțiale din 2025, și modulul 10; tabelul pentru municipii a fost transcris dintr-un tabel aplatizat, deci partidele de pe locul doi rămân de reverificat]
+[verificat: Wikipedia, localele din 2020 și 2024, alegerile parțiale din 2025, și modulul 10; la Baia Mare, tabelul Wikipedia aplatizat nu permite atribuirea sigură a procentelor (23,37% și 28,38% pe primele locuri), deci rândul rămâne neverificat]
 
 Consecințe practice [consens practicieni]:
 
@@ -70,7 +70,7 @@ Consecințe practice [consens practicieni]:
 
 ### 1.6 Electoratul vârstnic și prezența
 
-- **Prezență** [verificat]: 46,02% la localele din 2020; 50,02% în 2024 (comasate cu europarlamentarele); 41,31% la București în 2024; 32,64% la parțialele din Capitală din 2025 (descrisă în presă drept cea mai mică pentru Primăria Generală după 1989 [de verificat]). Scorul lui Ciucu înseamnă aproximativ 12% din alegătorii înscriși.
+- **Prezență** [verificat]: 46,02% la localele din 2020; 50,02% în 2024 (comasate cu europarlamentarele); 41,31% la București în 2024; 32,64% la parțialele din Capitală din 2025, cu 8,67 puncte sub 2024 (caracterizarea drept „cea mai mică după 1989", neverificată). Scorul lui Ciucu înseamnă aproximativ 12% din alegătorii înscriși.
 - **Vârstnicii votează mai mult la locale** [consens; de verificat pe datele AEP pe grupe de vârstă]. Temele lor: sănătate, siguranță, căldură, facturi, transport, curățenie, servicii sociale. Canalele lor: televiziunea locală, piețele, biserica, cluburile de pensionari, Facebook.
 - **Excepția care contează:** tinerii pot schimba rezultatul când au un motiv. La New York, în 2025, prezența (43,47%) a fost cea mai mare la alegerile pentru primar din 1993, în principal datorită participării tinerilor [verificat].
 - **Datele de lucru:** platforma AEP de prezență oferă participarea pe secții, sexe și grupe de vârstă [consens; verificați funcționalitatea în 2028]. Este baza legală pentru țintirea pe secții (detalii în modulul 05).
@@ -108,9 +108,9 @@ Cazurile de mai jos sunt alese pentru mecanismul pe care îl ilustrează. Detali
 - **Anularea** [verificat]: la 6 mai 2019, Consiliul Electoral Suprem (YSK) a anulat alegerea cu 7 voturi la 4, pe motiv că unii președinți și membri ai birourilor electorale nu erau funcționari publici.
 - **Reluarea din 23 iunie 2019** [verificat]: İmamoğlu 4.742.082 de voturi (54,22%), Yıldırım 3.936.068 (45,00%); diferența a crescut la 806.014 voturi, de aproape 59 de ori. İmamoğlu a câștigat 28 din 39 de districte; prezența a fost de circa 84,5%.
 - **Campania** [verificat]: ton pozitiv sub sloganul „Her şey çok güzel olacak" („Totul va fi foarte frumos"); fără mitinguri mari, cu vizite acasă la oameni, câte un district pe zi și participări la iftaruri; o colectă publică de peste 15 milioane de lire turcești până la 26 mai; mobilizarea celor 1,7 milioane de alegători care nu votaseră la 31 martie („adu-ți la urne vecinul care n-a votat").
-- **„Iubirea radicală"** [raportat de presă; de verificat]: strategia de comunicare atribuită consultantului Ateş İlyas Başsoy cerea ignorarea lui Erdoğan, fără insulte la adresa alegătorilor AKP și cu mesajul „sunt primarul tuturor".
+- **„Iubirea radicală"** [raportat de presă; neverificat în această revizie]: strategia de comunicare atribuită consultantului Ateş İlyas Başsoy cerea ignorarea lui Erdoğan, fără insulte la adresa alegătorilor AKP și cu mesajul „sunt primarul tuturor".
 - **Protecția votului** [verificat de modulul 07]: avocați veniți din toată Turcia ca observatori, care nu au plecat de la urne până la semnarea proceselor-verbale.
-- **După 2019** [de verificat stadiul la zi]: İmamoğlu a fost reales în 2024; în martie 2025 a fost arestat într-o anchetă de corupție, criticată pe scară largă drept politică, și înlăturat din funcție.
+- **După 2019** [verificat: Wikipedia, decembrie 2026]: İmamoğlu a fost reales în martie 2024 cu 51,21%; la 19 martie 2025 a fost reținut într-o anchetă de corupție, criticată pe scară largă drept politică, apoi arestat preventiv și suspendat din funcție de Ministerul de Interne; în noiembrie 2025, procurorii l-au trimis în judecată pentru 142 de infracțiuni. Verdictul în dosarul principal nu era cunoscut la data revizuirii.
 - **Lecții** ✅: (1) sub atac, rămâi pozitiv și transformă nedreptatea în mobilizare fără agresivitate; (2) vorbește alegătorilor adversarului ca unor vecini; (3) fiecare urnă păzită; (4) alegătorii care nu au votat sunt rezerva cea mai mare.
 
 ### 2.3 Boris Johnson, Londra 2008: Lynton Crosby și strategia „gogoașă"
@@ -134,14 +134,14 @@ Cazurile de mai jos sunt alese pentru mecanismul pe care îl ilustrează. Detali
 
 ### 2.6 Anne Hidalgo, Paris 2020: „orașul de 15 minute"
 
-- **Rezultate** [de verificat]: realeasă în turul doi din 28 iunie 2020, cu circa 48,5%, înaintea lui Rachida Dati (circa 34%) și Agnès Buzyn (circa 13%), la o prezență foarte mică, din cauza pandemiei.
+- **Rezultate** [verificat: Wikipedia]: în primul tur (15 martie 2020), lista Hidalgo a avut 29,33%; în turul doi din 28 iunie 2020, 48,49%, înaintea listelor Rachida Dati (36,13%) și Agnès Buzyn (13,04%), la o prezență foarte mică, din cauza pandemiei. Lista ei a obținut 73 din 163 de locuri în Consiliul Parisului.
 - **Conceptul**: „la ville du quart d'heure" (orașul de un sfert de oră) al lui Carlos Moreno, adică toate serviciile esențiale la 15 minute de mers pe jos sau cu bicicleta; a unificat zeci de politici (piste de biciclete, străzi școlare, verdeață, servicii de cartier) într-o imagine ușor de înțeles.
-- **Lecții**: un concept vizualizabil e mai puternic decât o listă de măsuri; schimbările de mobilitate creează conflict cu șoferii și au alimentat chiar teorii conspiraționiste despre „orașele-închisoare". Implementarea are nevoie de consultare, etape și date [consens practicieni]. Brandul local nu se transferă automat la nivel național: Hidalgo a luat sub 2% la prezidențialele din 2022 [de verificat cifra exactă].
+- **Lecții**: un concept vizualizabil e mai puternic decât o listă de măsuri; schimbările de mobilitate creează conflict cu șoferii și au alimentat chiar teorii conspiraționiste despre „orașele-închisoare". Implementarea are nevoie de consultare, etape și date [consens practicieni]. Brandul local nu se transferă automat la nivel național: Hidalgo a luat 1,75% la prezidențialele din 2022 [verificat].
 
 ### 2.7 Rafał Trzaskowski, Varșovia 2018: localizează când adversarul naționalizează
 
-- **Rezultate** [de verificat]: câștig din primul tur, la 21 octombrie 2018, cu circa 56,7%, față de circa 28,5% pentru Patryk Jaki (PiS), într-un sistem în care fără 50% urma turul doi.
-- **Lecții**: când adversarul transformă cursa locală într-un referendum național, candidatul urban câștigă vorbind despre oraș și construind o coaliție largă. Un brand puternic de primar nu garantează victoria națională: Trzaskowski a pierdut la limită prezidențialele din 2020 și 2025 [de verificat scorurile].
+- **Rezultate**: câștig din primul tur, la 21 octombrie 2018, cu 56,67% (505.187 de voturi) [verificat], față de circa 28,5% pentru Patryk Jaki (PiS) (neverificat), într-un sistem în care fără 50% urma turul doi.
+- **Lecții**: când adversarul transformă cursa locală într-un referendum național, candidatul urban câștigă vorbind despre oraș și construind o coaliție largă. Un brand puternic de primar nu garantează victoria națională: Trzaskowski a pierdut la limită turul doi al prezidențialelor din 2020 (48,97%) și din 2025 (49,11%) [verificat].
 
 ### 2.8 Gergely Karácsony, Budapesta 2019: candidatul opoziției unite
 
@@ -162,17 +162,17 @@ Cazurile de mai jos sunt alese pentru mecanismul pe care îl ilustrează. Detali
 
 ### 2.11 Sergio Fajardo, Medellín 2003: mișcarea cetățenească
 
-- **Fapte** [de verificat]: matematician, fondator al mișcării independente Compromiso Ciudadano (1999), ales primar în 2003 după o campanie pe jos, cartier cu cartier, fără aparatul partidelor tradiționale; programul „Medellín, la más educada" a construit parcuri-bibliotecă și școli de calitate în cartierele cele mai sărace („urbanism social"). Scăderea violenței din acea perioadă are și alte cauze, inclusiv demobilizarea paramilitarilor [contestat].
+- **Fapte** [profesia și alegerea din 2003 ca primul primar independent al orașului, verificate; restul, neverificat]: matematician, fondator al mișcării independente Compromiso Ciudadano (1999), ales primar în 2003 după o campanie pe jos, cartier cu cartier, fără aparatul partidelor tradiționale; programul „Medellín, la más educada" a construit parcuri-bibliotecă și școli de calitate în cartierele cele mai sărace („urbanism social"). Scăderea violenței din acea perioadă are și alte cauze, inclusiv demobilizarea paramilitarilor [contestat].
 - **Lecții**: o mișcare civică poate învinge mașinăriile dacă are o echipă tehnică credibilă, o singură idee mare (educația) și prezență fizică în cartierele uitate; investiția vizibilă în zonele sărace devine simbolul mandatului.
 
 ### 2.12 Michael Bloomberg, New York 2001–2013: managerul și datele
 
-- **Fapte** [de verificat]: ales în 2001 la o diferență mică, după o campanie finanțată din averea personală (zeci de milioane de dolari); reales în 2005 și 2009, al treilea mandat fiind posibil după schimbarea controversată a legii privind limita de mandate; a lansat linia de sesizări 311 (2003) și planul de dezvoltare PlaNYC (2007). Ulterior, Bloomberg Philanthropies a finanțat programele What Works Cities și Bloomberg Harvard City Leadership Initiative.
+- **Fapte**: ales în 2001 cu 50,3% față de 47,9% pentru Mark Green (35.489 de voturi diferență) [verificat], după o campanie finanțată din averea personală (zeci de milioane de dolari) [consens]; reales în 2005 și 2009, al treilea mandat fiind posibil după schimbarea controversată a legii privind limita de mandate; a lansat linia de sesizări 311 (2003) și planul de dezvoltare PlaNYC (2007). Ulterior, Bloomberg Philanthropies a finanțat programele What Works Cities și Bloomberg Harvard City Leadership Initiative.
 - **Lecții**: brandul de „manager" se construiește cu indicatori publici și un singur canal de sesizări urmărit la zi. Limitele românești: finanțarea din bani proprii e plafonată de Legea 334/2006 ⛔ peste plafon; schimbarea regulilor în favoarea ta costă legitimitate.
 
 ### 2.13 Pete Buttigieg, South Bend 2011–2020: promisiunea cuantificată
 
-- **Fapte** [de verificat]: ales la 29 de ani, cu circa trei sferturi din voturi; inițiativa „1.000 de case în 1.000 de zile" (repararea sau demolarea locuințelor abandonate) a atins ținta înainte de termen; au existat și controverse legate de poliție. Cartea sa: *Shortest Way Home* (2019).
+- **Fapte**: ales în 2011 la 29 de ani, cu 73,85% la alegerile generale, după 54,90% în primarele democrate [verificat]; inițiativa „1.000 de case în 1.000 de zile" (repararea sau demolarea locuințelor abandonate) a atins ținta înainte de termen; au existat și controverse legate de poliție. Cartea sa: *Shortest Way Home* (2019).
 - **Lecții** ✅: o promisiune-fanion cu număr și termen („1.000 în 1.000") e memorabilă și verificabilă. Echivalent românesc: „100 de străzi asfaltate în 1.000 de zile" sau „fiecare școală cu autorizație de securitate la incendiu până în 2030", cu un tablou public al progresului.
 
 ### 2.14 Ce au în comun câștigătorii
@@ -221,7 +221,7 @@ Cazurile de mai jos sunt alese pentru mecanismul pe care îl ilustrează. Detali
 
 ### 3.4 Emil Boc, Cluj-Napoca: brandul de guvernare pe termen lung
 
-- **Rezultate** [verificat: Wikipedia RO]: 2004, 56,26% în turul doi, contra lui Ioan Rus; 2008, 76,21% (a devenit premier în decembrie 2008, până în februarie 2012); 2012, 40,61%; 2016, 64,76%; 2020, 74,76%; 2024, 42,5% (53.481 de voturi). În 2024, PNL a obținut 10 din 27 de mandate în consiliu [verificat, transcriere de tabel].
+- **Rezultate** [2020 și 2024 verificate; 2004–2016 preluate din Wikipedia RO, neverificate în această revizie]: 2004, 56,26% în turul doi, contra lui Ioan Rus; 2008, 76,21% (a devenit premier în decembrie 2008, până în februarie 2012); 2012, 40,61%; 2016, 64,76%; 2020, 74,76%; 2024, 42,5% (53.481 de voturi). În 2024, PNL a obținut 10 din 27 de mandate în consiliu [verificat, transcriere de tabel].
 - **Brandul** [consens; de verificat detaliile]: prima bugetare participativă din România (din 2013, pornită în cartierul Mănăștur), Capitala Europeană a Tineretului în 2015, servicii digitale și o economie locală puternică (IT).
 - **Erodarea:** succesul aduce probleme noi (prețul locuințelor, traficul, extinderea urbană necontrolată spre comunele vecine), iar acestea devin temele contra titularului [consens practicieni].
 - **Lecții:** un brand de bună guvernare aduce majorități uriașe, dar fiecare mandat are nevoie de un „al doilea act" care răspunde problemelor create de succes.
@@ -240,7 +240,7 @@ Cazurile de mai jos sunt alese pentru mecanismul pe care îl ilustrează. Detali
 
 ### 3.7 Ciprian Ciucu: de la Sectorul 6 la Primăria Generală
 
-- **Rezultate** [verificat]: Sectorul 6, 43,39% în 2020 (contra titularului PSD [de verificat]) și 72,89% în 2024; la 7 decembrie 2025, primar general cu 36,16% (211.562 de voturi), înaintea Ancăi Alexandrescu (21,94%), a lui Daniel Băluță (20,51%), Cătălin Drulă (13,90%) și Ana Ciceală (5,85%), la o prezență de 32,64%. A câștigat în cinci sectoare din șase; Sectorul 4 l-a votat pe Băluță [verificat de modulul 10].
+- **Rezultate** [verificat]: Sectorul 6, 43,39% în 2020 (locul doi, candidatul PSD, 34,55%) și 72,89% în 2024, ca și candidat comun PSD–PNL; la 7 decembrie 2025, primar general cu 36,16% (211.562 de voturi), înaintea Ancăi Alexandrescu (21,94%), a lui Daniel Băluță (20,51%), Cătălin Drulă (13,90%) și Ana Ciceală (5,85%), la o prezență de 32,64%. A câștigat în cinci sectoare din șase; Sectorul 4 l-a votat pe Băluță [verificat de modulul 10].
 - **Coaliția** [verificat de modulul 10]: susținut de REPER și Forța Dreptei; Vlad Gheorghe (DREPT) s-a retras în favoarea lui.
 - **Ce a decis** [verificat de modulul 10, sondaj ARP]: experiența de primar și corectitudinea au fost criteriile dominante, iar peste o treime dintre votanți au decis în ultima săptămână.
 - **Lecții:** (1) un bilanț de sector e o trambulină pentru Capitală; (2) într-o cursă fragmentată, cu prezență mică, candidatul perceput drept „cel competent" adună votul util în ultima săptămână; (3) plecarea dintr-o funcție lasă un loc liber și o nouă alegere (Sectorul 6) [stadiul, neverificat].
@@ -276,7 +276,7 @@ Cazurile de mai jos sunt alese pentru mecanismul pe care îl ilustrează. Detali
 ### 3.13 Cătălin Cherecheș, Baia Mare: lecția de avertizare
 
 - **Fapte** [verificat: Wikipedia RO]: primar din 2011; a trecut prin PNL (până în 2012), UNPR (2012–2015), PSD (2015–2017), PNȚCD (2017–octombrie 2020) și din nou PSD (din octombrie 2020); a fost reales în 2020, deși era deja urmărit penal [consens; măsurile judiciare din acel moment, de verificat]; condamnat definitiv la 24 noiembrie 2023 la 5 ani de închisoare cu executare pentru luare de mită; a plecat din țară și a fost arestat în Germania, în vederea extrădării.
-- **După el:** în 2024, câmpul s-a fragmentat, iar câștigătorul a avut 23,37% [verificat].
+- **După el:** în 2024, câmpul s-a fragmentat, iar câștigătorul a avut sub 30% [procentul exact și partidul, neverificate].
 - **Lecții:** (1) alegătorii pot realege un primar urmărit penal dacă percep rezultate și opoziția e divizată; (2) pentru challenger, corupția adversarului nu ajunge: e nevoie de o alternativă de competență; (3) pentru orice candidat, integritatea și conformitatea sunt riscuri existențiale.
 
 ### 3.14 Tabel de sinteză
@@ -545,7 +545,7 @@ Ordinele de mărime pentru cost sunt orientative: mic (sub 1 milion de lei), med
 
 ### 7.5 Primăria Generală a Capitalei
 
-- **Datele** [verificat]: 1.807.213 alegători înscriși la parțialele din 2025, prezență de 32,64% (41,31% în 2024), 20.000 de semnături pentru candidatură, 55 de consilieri generali; câștigătorul din 2025 a avut 211.562 de voturi.
+- **Datele** [verificat]: 1.807.213 alegători înscriși la parțialele din 2025, prezență de 32,64% (41,31% în 2024), pragul raportat de 20.000 de semnături pentru candidatură (minimum legal: 1% din înscriși), 55 de consilieri generali; câștigătorul din 2025 a avut 211.562 de voturi.
 - **Cursa** e cvasinațională: televiziuni naționale, partide naționale, teme naționale. Programul trebuie să facă diferența între competențele Capitalei și cele ale Guvernului (de exemplu, metroul este al Ministerului Transporturilor, nu al primăriei) [consens].
 - **Temele grele:** termoficarea, traficul și transportul public, PUG-ul, riscul seismic, deșeurile și apele uzate, relația cu sectoarele, finanțarea (veniturile Capitalei și împărțirea cu sectoarele).
 
@@ -568,9 +568,9 @@ Ordinele de mărime pentru cost sunt orientative: mic (sub 1 milion de lei), med
 
 ## 9. Ce nu s-a putut verifica în această sesiune
 
-- Scorurile exacte ale Elenei Lasconi la Câmpulung (2020, 2024), ale lui Fritz și Scripcaru înainte de 2020 și numele locului doi în mai multe municipii.
-- Rezultatele lui Hidalgo (2020), Trzaskowski (2018, 2020, 2025), Bloomberg și Buttigieg, cifrele lui Mockus din alte surse decât Wikipedia, detaliile campaniei Fajardo.
-- Detaliile „iubirii radicale" (Başsoy) și stadiul la zi al procesului İmamoğlu.
-- Forma în vigoare în 2028 a Legii 115/2015 (un tur sau două, data alegerilor, pragurile pentru listele de susținători), a Legii 273/2006 (limita de îndatorare, cotele din impozitul pe venit) și articolele exacte din Codul administrativ.
+- Scorurile exacte ale Elenei Lasconi la Câmpulung (2020, 2024), ale lui Scripcaru înainte de 2020, rezultatul de la Baia Mare (2024) și partidele de pe locul doi la Constanța și Iași (2024).
+- Scorul lui Jaki (Varșovia 2018), scorurile lui Boc din 2004–2016, cifrele lui Mockus din alte surse decât Wikipedia, detaliile campaniei Fajardo.
+- Detaliile „iubirii radicale" (Başsoy) și verdictul în dosarul principal İmamoğlu.
+- Forma în vigoare în 2028 a Legii 115/2015 (un tur sau două, data alegerilor; textul actual al art. 49–50, 101 și al pragurilor a fost verificat în decembrie 2026), a Legii 273/2006 (limita de îndatorare, cotele din impozitul pe venit) și articolele exacte din Codul administrativ.
 - Stadiul programului Anghel Saligny, lista proiectelor PNRR neterminate pe localități și forma finală a cadrului financiar 2028–2034.
 - Cazuri nominale, documentate, de primari de comună cu mandate lungi învinși de challengeri.

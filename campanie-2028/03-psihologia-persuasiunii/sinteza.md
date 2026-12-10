@@ -5,8 +5,8 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 ## Esența în 10 idei
 
 1. **Persuasiunea mișcă puțin, dar localele se câștigă la marjă.** Kalla și Broockman (2018: meta-analiza a 40 de experimente de teren, plus 9 experimente noi) găsesc un efect persuasiv mediu apropiat de zero în alegerile generale din SUA; în primare și la referendumuri, unde lipsește scurtătura partizană, efectele sunt mai mari, iar localele românești seamănă mai mult cu acestea. La București, în 2025, peste o treime dintre votanți au decis în ultima săptămână și aproape 10% în ziua votului (secțiunea 1).
-2. **Mobilizarea vine înaintea convertirii.** Cu o prezență de 33–50%, scoaterea la vot a propriilor susținători aduce mai multe voturi decât convingerea adversarilor. Ajutorul la plănuirea votului a crescut prezența cu 4,1 pp (Nickerson și Rogers, 2010) (secțiunea 5).
-3. **Oamenii judecă repede, pe două axe: căldură și competență.** Competența „citită” din chipul candidatului după o expunere de circa o secundă a prezis câștigătorul în aproximativ 70% din cursele testate (Todorov și colegii, 2005). Candidatul trebuie să pară „de-al nostru” și „unul care știe să facă” (secțiunea 3.6).
+2. **Mobilizarea vine înaintea convertirii.** Cu o prezență de 33–50%, scoaterea la vot a propriilor susținători aduce mai multe voturi decât convingerea adversarilor. Ajutorul la plănuirea votului a crescut prezența cu 4,1 pp la cei contactați (Nickerson și Rogers, 2010) (secțiunea 5).
+3. **Oamenii judecă repede, pe două axe: căldură și competență.** Competența „citită” doar din chipul candidatului a prezis câștigătorul în aproximativ 70% din cursele testate, iar asemenea judecăți se formează după o expunere de o secundă (Todorov și colegii, 2005). Candidatul trebuie să pară „de-al nostru” și „unul care știe să facă” (secțiunea 3.6).
 4. **Cine stabilește criteriul alegerii câștigă.** Agenda, priming-ul și încadrarea decid după ce se judecă. Alegerea trebuie să fie despre întrebarea la care tu ai cel mai bun răspuns (secțiunea 4.5).
 5. **Vorbește în valorile celuilalt, cu aceeași promisiune.** Argumentele reîncadrate în valorile publicului-țintă conving mai mult (Feinberg și Willer, 2015) (secțiunea 4.2).
 6. **Concretul bate abstractul.** „Podul de pe strada Morii: 14 ani promis, 9 luni construit” bate „investiții importante în infrastructură” (secțiunea 3.5).
@@ -24,7 +24,8 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 - **Contrast, nu insultă.** Comparația documentată („eu am făcut X; el a promis X de trei ori”) e acceptată; atacul personal și etichetarea alegătorilor se întorc împotriva autorului.
 - **Ascultă înainte să vorbești.** Conversațiile nonjudicative, cu schimb de povești, schimbă atitudini durabil (Kalla și Broockman, 2020).
 - **Cere puțin, apoi mai mult, dar spune costul real de la început.**
-- **Respectă autonomia:** „decizia e a dumneavoastră” crește acceptarea și reduce rezistența.
+- **Respectă autonomia:** „decizia e a dumneavoastră” e corect și respectuos; efectul măsurat asupra acceptării e incert (meta-analiza din 2023), deci e un mod de a vorbi, nu un truc.
+- **Dovezi înainte de trucuri:** construiești pe rezultate replicate (mobilizarea prin contact direct, planul de vot, inocularea), nu pe studii spectaculoase și nereplicate („power posing”, regula 7-38-55, priming-ul comportamental).
 - **Testează, nu ghici.** Teoriile „de manual” prezic slab ce mesaj câștigă (Hewitt și colegii, 2024): focus-grupuri, variante, întrebări în sondaj.
 - **Tonul unui primar:** calm, specific, accesibil, fără aroganță.
 - **Votul e secret și liber:** nicio presiune pe oameni vulnerabili, nicio listă cu „cine a votat”.
@@ -38,7 +39,7 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 2. Alege trei teme din problemele vii ale comunității. Național, prioritățile cerute primarului sunt locurile de muncă și investitorii (24,4%), sănătatea (19,4%), educația (14,2%), drumurile (13,6%) și utilitățile (12,5%) (INSCOP, 2024); local se validează cu sondaj, focus-grup și registrul de sesizări.
 3. Pentru fiecare temă: un fapt-ancoră (cifră verificabilă), o poveste umană (persoană reală, cu acord scris) și o promisiune concretă (ce, până când, cu ce bani).
 4. Reîncadrează fiecare temă pentru trei publicuri: grijă și familie („copiii merg în siguranță la școală”), ordine („trotuare libere, reguli clare”), loialitate locală și pierdere („banii europeni nu pleacă în alt oraș”). Promisiunea rămâne aceeași.
-5. Scrie fraza de contrast și propoziția de închidere („Pe 7 iunie, întrebarea e una singură: ...”).
+5. Scrie fraza de contrast și propoziția de închidere („La vot, întrebarea e una singură: ...”).
 6. Testează 2–3 formulări pe oameni din publicul-țintă înainte de tipar și de filmare.
 
 ### Playbook 2: conversația la ușă, în 10 minute ✅
@@ -55,8 +56,8 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 ### Playbook 3: mobilizarea la vot (GOTV) în ultimele 14 zile ✅
 
 1. Zilele 14–3: plan de vot în fiecare conversație; normă descriptivă reală („în 2024 au votat peste jumătate dintre vecinii noștri”, doar dacă e adevărat); angajament voluntar pentru o reamintire, cu consimțământ.
-2. Zilele 2–1: reamintiri doar către cei care au acceptat, cu informații practice: secția, programul, actul de identitate.
-3. Ziua votului: mesaje generale către comunitate. ⚠️ Transportul organizat al alegătorilor, doar după avizul juristului. ⛔ Liste cu „cine a votat”, presiune la locul de muncă, beneficii condiționate, fotografierea buletinului.
+2. Ultimele zile de campanie: reamintiri doar către cei care au acceptat, cu informații practice (secția, programul, actul de identitate), trimise înainte de încheierea oficială a campaniei; ora exactă se confirmă cu juristul.
+3. Ziua votului: niciun mesaj de campanie (tăcere electorală); echipa doar monitorizează și raportează falsurile și incidentele. ⚠️ Transportul organizat al alegătorilor, doar după avizul juristului. ⛔ Liste cu „cine a votat”, presiune la locul de muncă, beneficii condiționate, fotografierea buletinului.
 4. După vot: mulțumire colectivă, publică („Mulțumim celor 6.214 vecini care au votat”).
 
 ### Playbook 4: protocolul anti-dezinformare, 0–24 de ore ✅
@@ -99,7 +100,7 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 | 11 | Dovada socială reală | „142 de vecini au semnat deja pentru parcul de pe strada Bistriței.” | ✅ |
 | 12 | Unitatea (identitate locală) | „Noi, cei din cartier, știm ce înseamnă să fim uitați.” | ✅ fără „ei” dușmani |
 | 13 | Piciorul în ușă, transparent | „Semnați petiția? Atunci vă aștept joi la întâlnirea de cartier.” | ✅ |
-| 14 | „Dar sunteți liber” | „Votul e decizia dumneavoastră. Vă las programul și numărul meu.” | ✅ |
+| 14 | „Dar sunteți liber” | „Votul e decizia dumneavoastră. Vă las programul și numărul meu.” | ✅ etic; efect incert |
 | 15 | Furatul tunetului | „Da, am votat contractul din 2019. A fost o greșeală; iată ce am schimbat.” | ✅ |
 | 16 | Contrastul documentat | „Eu am publicat toate contractele. În opt ani, el n-a publicat niciunul.” | ✅ dacă e adevărat |
 | 17 | Frica cu soluție (EPPM) | „Blocul e pe lista de risc seismic. În primele 100 de zile facem expertiza; iată cum vă înscrieți.” | ✅ |
@@ -109,7 +110,7 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 | 21 | Cererea de sfat | „Conduceți microbuzul de 20 de ani. Unde ați pune stația?” | ✅ |
 | 22 | Reducerea fricțiunii (nudge) | „Secția e la școala din centru, deschisă 7–21. Vă trebuie doar buletinul.” | ✅ |
 | 23 | Mulțumirea colectivă | „Mulțumim celor 6.214 vecini care au votat.” | ✅ |
-| 24 | Îndemnul la acuratețe (Pennycook) | „Înainte să dați mai departe: e adevărat? De unde știm?” | ✅ |
+| 24 | Îndemnul la acuratețe (Pennycook) | „Înainte să dați mai departe: e adevărat? De unde știm?” | ✅ efect mic |
 | 25 | Inocularea (prebunking) | „În ultimele zile vor apărea «înregistrări secrete». Verificați sursa; întrebați-ne direct.” | ✅ |
 
 ## Checklist-uri
@@ -136,6 +137,7 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 - Fiecare cifră are sursă, bază și perioadă.
 - Fiecare persoană care apare și-a dat acordul scris.
 - Materialul plătit e marcat, cu sponsorul declarat.
+- Conținutul generat sau modificat cu inteligență artificială e marcat ca atare.
 - Materialul nu repetă cadrul sau minciuna adversarului.
 - Trece testul celor patru întrebări și testul ziarului (ai accepta să apară pe prima pagină, citit de familie?).
 - Formularea a fost testată pe 5–10 oameni din publicul-țintă.
@@ -166,11 +168,13 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 11. Aroganța, limbajul de lemn și inaccesibilitatea: semnele „sistemului” într-un electorat antisistem.
 12. Imaginea de „om simplu” fabricată în ultima lună.
 13. Toată energia pusă pe convertirea adversarilor, iar susținătorii lăsați acasă.
+14. Strategia construită pe trucuri de laborator nereplicate („power posing”, regula 7-38-55, „momeli”) în loc de contact direct și mobilizare.
 
 ## Cum aplic la o campanie de primar în România 2028
 
 - **Contextul psihologic:** încredere instituțională foarte mică, pesimism (la București, 52,6% spun că orașul merge într-o direcție greșită), emoții antisistem după anularea alegerilor din 2024, decizie târzie, persoana cântărește mai mult decât partidul (o treime separă votul local de cel național). Prezența: circa 50% la localele din 2024 și 32,7% la alegerile pentru Primăria Capitalei din 2025.
-- **Calendarul psihologic:**
+- **Aritmetica marjei (exemplu ilustrativ):** o comună cu 4.000 de alegători și o prezență de 55% are circa 2.200 de votanți, iar 3 pp diferență între primii doi înseamnă circa 66 de voturi. Dacă raportul american de circa un vot suplimentar la 14 conversații la ușă (Green și Gerber) s-ar confirma și la noi, ceea ce rămâne o ipoteză, 1.000 de conversații de mobilizare cu susținători ar aduce în jur de 70 de voturi, adică exact marja. La București, 1 pp de prezență înseamnă circa 18.000 de votanți (calcul pe datele din 2025).
+- **Calendarul psihologic** (data alegerilor din 2028 și o eventuală comasare cu alte scrutine nu sunt încă stabilite; T = ziua votului):
   - T–18 până la T–6 luni: expunere repetată și utilă (efectul expunerii simple), fapte mici vizibile, ascultare, rețeaua de lideri de opinie, auditul vulnerabilităților.
   - T–6 până la T–2 luni: mesajul-cadru testat, povești și validatori, clipul de prebunking pregătit.
   - Campania oficială: contrast documentat, ușă la ușă, dezbateri, întâlniri de cartier.
@@ -200,20 +204,24 @@ Acesta este fișierul pe care agentul îl încarcă primul. Detaliile, cazurile 
 - Dacă o cifră nu are sursă sau o mărturie nu are acord → nu se folosește.
 - Dacă nu știi ce efect are un mesaj → îl testezi la scară mică înainte de a-l extinde.
 - Dacă cineva propune un „sondaj” care strecoară acuzații → refuzi (sondaj-capcană ⛔); testarea legitimă se face pe eșantion, cu metodologie.
+- Dacă o tehnică se sprijină pe un singur studiu spectaculos și nereplicat → nu devine pilon al campaniei; o testezi sau renunți la ea.
+- Dacă e ziua votului sau campania oficială s-a încheiat → niciun mesaj de campanie; doar monitorizare, arhivare și raportare.
 
 ## Întrebări pe care agentul trebuie să le pună candidatului
 
 1. Ce localitate, câți alegători, ce prezență a fost la ultimele alegeri, pe secții?
-2. Ești titular, consilier sau venit din afară? Ce ai făcut concret și verificabil?
-3. Care sunt cele mai grave cinci lucruri pe care le-ar putea spune un adversar despre tine, adevărate sau false?
-4. Care sunt problemele vii ale comunității, așa cum le spun oamenii la piață? Ai date (sondaje, sesizări)?
-5. Cine sunt liderii de opinie din fiecare sat sau cartier și ce relație ai cu ei?
-6. Ce resurse ai: voluntari, timp, buget, canale proprii, contacte obținute cu consimțământ?
-7. Ce partid te susține și cum e perceput local?
-8. Care e povestea ta: de ce candidezi și de ce acum?
-9. Ce practici clientelare există în localitate și cum îi putem proteja legal pe alegători?
-10. Cum arată presa locală și cine o finanțează?
-11. Ai fost deja ținta unor zvonuri sau falsuri? Cine le-a răspândit și pe ce canale?
-12. Ce nu vei face niciodată în această campanie, chiar dacă ai pierde din cauza asta?
-13. Cum reacționezi sub presiune? Avem înregistrări de la repetiții de dezbatere?
-14. Ce vrei să spună oamenii despre tine după patru ani de mandat?
+2. Care e data alegerilor, se comasează cu alte scrutine și când se încheie oficial campania?
+3. Ce comunități are localitatea (maghiari, romi, alte minorități, confesiuni, plecați la muncă în străinătate) și cine sunt mesagerii lor de încredere?
+4. Ești titular, consilier sau venit din afară? Ce ai făcut concret și verificabil?
+5. Care sunt cele mai grave cinci lucruri pe care le-ar putea spune un adversar despre tine, adevărate sau false?
+6. Care sunt problemele vii ale comunității, așa cum le spun oamenii la piață? Ai date (sondaje, sesizări)?
+7. Cine sunt liderii de opinie din fiecare sat sau cartier și ce relație ai cu ei?
+8. Ce resurse ai: voluntari, timp, buget, canale proprii, contacte obținute cu consimțământ?
+9. Ce partid te susține și cum e perceput local?
+10. Care e povestea ta: de ce candidezi și de ce acum?
+11. Ce practici clientelare există în localitate și cum îi putem proteja legal pe alegători?
+12. Cum arată presa locală și cine o finanțează?
+13. Ai fost deja ținta unor zvonuri sau falsuri? Cine le-a răspândit și pe ce canale?
+14. Ce nu vei face niciodată în această campanie, chiar dacă ai pierde din cauza asta?
+15. Cum reacționezi sub presiune? Avem înregistrări de la repetiții de dezbatere?
+16. Ce vrei să spună oamenii despre tine după patru ani de mandat?

@@ -32,7 +32,7 @@ Note de metodă:
 - [Interviul FRONTLINE din 2024](https://www.pbs.org/wgbh/frontline/interview/brad-parscale-2/) — PBS, interviu din 27 martie 2024.
 - [Wired, articolul lui Issie Lapowsky](https://www.wired.com/2016/11/facebook-won-trump-election-not-just-fake-news/) — 15 noiembrie 2016. Citatele despre Facebook ca „incubator” de bani.
 - [Podcastul „Trump, Inc.”: întâlnire cu managerul de campanie al lui Trump](https://www.propublica.org/article/trump-inc-podcast-meet-donald-trumps-campaign-manager) — ProPublica și WNYC.
-- [Fox News: Parscale despre „dominația digitală” a campaniei](https://www.foxnews.com/politics/trump-campaign-manager-claims-dems-are-freaked-out-over-campaigns-digital-dominance) — Tonul public al campaniei 2020.
+- [Fox News: Parscale despre „dominația digitală” a campaniei](https://www.foxnews.com/politics/trump-campaign-manager-claims-dems-are-freaked-out-over-campaigns-digital-dominance) — 7 noiembrie 2019. Tonul public al campaniei 2020 și statisticile mitingului din Kentucky.
 - [The Week despre postarea „Death Star”](https://theweek.com/speedreads/913161/trump-campaign-manager-compares-2020-campaign-death-star) — mai 2020.
 - [Political Wire despre cele 800.000 de înscrieri anunțate pentru Tulsa](https://politicalwire.com/2020/06/14/trump-campaign-claims-800k-signed-up-for-rally/) — 14 iunie 2020.
 - [CNBC despre mesajele lui Parscale din 6 ianuarie 2021, făcute publice de comisia Camerei](https://www.cnbc.com/2022/07/12/ex-trump-campaign-aide-parscale-said-trumps-rhetoric-killed-capitol-rioter-on-jan-6.html) — 12 iulie 2022.
@@ -45,26 +45,31 @@ Note de metodă:
 - [The Next Web despre aceeași lucrare internă Facebook](https://thenextweb.com/news/facebook-confirms-trumps-ads-bested-clintons-during-presidential-bid) — aprilie 2018. Variantă accesibilă fără abonament.
 - [Bloomberg despre graficul lui Andrew Bosworth privind prețurile reclamelor](https://www.bloomberg.com/news/articles/2018-02-27/facebook-says-trump-paid-slightly-higher-ad-prices-than-clinton) — 27 februarie 2018.
 - [Axios despre disputa costului pe mia de afișări](https://www.axios.com/2018/02/27/facebook-trump-campaign-paid-more-for-ads) — 27 februarie 2018.
+- [Antonio García Martínez, „How Trump Conquered Facebook—Without Russian Ads”](https://www.wired.com/story/how-trump-conquered-facebookwithout-russian-ads/) — Wired, februarie 2018, cu actualizarea din 27 februarie despre graficul lui Bosworth.
 - [CNBC despre memoriul intern al lui Andrew Bosworth](https://www.cnbc.com/2020/01/07/top-facebook-exec-says-trump-ran-best-digital-ad-campaign-ever-in-2016.html) — 7 ianuarie 2020 (memoriul a fost publicat de New York Times).
 - [CBS News: Facebook neagă că Trump și-ar fi ales consilierii după partid](https://www.cbsnews.com/news/facebook-says-trump-campaign-did-not-hand-pick-people-who-worked-with-them) — CBS News, după interviul 60 Minutes.
 - [CBS News: campania a renunțat la datele Cambridge Analytica înainte de alegeri](https://www.cbsnews.com/news/trump-campaign-phased-out-use-of-cambridge-analytica-data-before-election/) — martie 2018.
 - [ProPublica și Texas Monthly, „The Myths of the 'Genius'…”](https://www.propublica.org/article/the-myths-of-the-genius-behind-trumps-reelection-campaign) — 11 septembrie 2019.
 - [Versiunea Texas Monthly a investigației](https://www.texasmonthly.com/politics/brad-parscale-win-donald-trump-campaign-manager/) — septembrie 2019.
-- [Rolling Stone despre reputația de „geniu”](https://www.rollingstone.com/politics/politics-features/brad-parscale-trump-reelection-campaign-883077/) — 2019 (consultat parțial).
+- [Rolling Stone despre reputația de „geniu”](https://www.rollingstone.com/politics/politics-features/brad-parscale-trump-reelection-campaign-883077/) — 2019 (neconsultat: pagina trimite la o barieră de plată; nu este folosit în dosar).
 - [Fortune despre cheltuielile digitale timpurii ale campaniei 2020](https://fortune.com/2019/03/19/while-everyone-focuses-on-trumps-tweets-his-campaign-focuses-on-facebook) — 19 martie 2019.
 - [Axios despre cheltuielile pe Facebook la începutul ciclului 2020](https://www.axios.com/2019/03/19/another-trump-facebook-election-2020) — 19 martie 2019.
-- [NPR despre reclamele cu triunghi roșu eliminate de Facebook](https://www.npr.org/2020/06/18/880377872/facebook-removes-trump-political-ads-with-nazi-symbol-campaign-calls-it-an-emoji) — 18 iunie 2020.
-- [PBS NewsHour, investigația AP despre Phunware și aplicația campaniei](https://www.pbs.org/newshour/politics/how-this-financially-troubled-startup-helped-power-trump-campaign-communications) — noiembrie 2020.
+- [NPR despre reclamele cu triunghi roșu eliminate de Facebook](https://www.npr.org/2020/06/18/880377872/facebook-removes-trump-political-ads-with-nazi-symbol-campaign-calls-it-an-emoji) — 18 iunie 2020 (pagina blochează accesul automat; faptele sunt confirmate de articolul Wikipedia de mai jos).
+- [Articolul Wikipedia despre campania Trump 2020](https://en.wikipedia.org/wiki/Donald_Trump_2020_presidential_campaign) — reclamele cu „recensământul” (5 martie 2020) și cu triunghiul roșu (18 iunie 2020) șterse de Facebook.
+- [PBS NewsHour, investigația AP despre Phunware și aplicația campaniei](https://www.pbs.org/newshour/politics/how-this-financially-troubled-startup-helped-power-trump-campaign-communications) — 17 noiembrie 2020. Descărcările, agenda de contacte, estimările Apptopia și Carnegie Mellon.
 - [Good Morning America despre plângerea privind cei circa 170 de milioane de dolari](https://www.goodmorningamerica.com/news/story/trump-campaign-accused-pass-vendors-obscure-170-million-72020510) — 2020. Acuzație, nu constatare.
 - [Plângerea depusă la Comisia Electorală Federală (dosarul MUR 7784)](https://www.fec.gov/files/legal/murs/7784/7784_01.pdf) — FEC, 2020.
 - [TechCrunch despre retrogradarea lui Parscale](https://techcrunch.com/2020/07/16/brad-parscale-demoted-trump-campaign-2020-election) — 16 iulie 2020.
 - [Snopes despre rambursările donațiilor](https://www.snopes.com/fact-check/trump-campaign-donations-refunds/) — verificarea rambursărilor din campania 2020.
 - [Preluarea Boston Globe a investigației New York Times despre căsuțele bifate](https://www.bostonglobe.com/2021/04/04/nation/how-trump-steered-supporters-into-unwitting-donations/) — 4 aprilie 2021.
+- [Recomandările legislative ale Comisiei Electorale Federale (2021)](https://www.fec.gov/resources/cms-content/documents/legrec2021.pdf) — adoptate la 6 mai 2021; consimțământul explicit pentru donațiile recurente, fără casete bifate dinainte.
+- [Articolul Wikipedia despre WinRed](https://en.wikipedia.org/wiki/WinRed) — opțiunea de preselectare a donațiilor recurente.
 - [NPR despre lansarea „Trump Tower Live”](https://www.npr.org/2016/10/24/499229641/trump-tv-launches-its-pilot-with-pitch-to-his-base) — 24 octombrie 2016.
-- [CNN Money despre emisiunile live de pe Facebook](https://money.cnn.com/2016/10/24/media/donald-trump-facebook-live-shows) — 24 octombrie 2016. Audiența din prima jumătate de oră.
+- [CNN Money despre emisiunile live de pe Facebook](https://money.cnn.com/2016/10/24/media/donald-trump-facebook-live-shows) — 24 octombrie 2016. Pagina nu a putut fi consultată; cifra de audiență din prima jumătate de oră rămâne neverificată.
 - [Daniel Kreiss și Shannon McGregor, studiul despre firmele de tehnologie ca parteneri ai campaniilor](https://citap.unc.edu/publications/technology-firms-shape-political-communication-the-work-of-microsoft-facebook-twitter-and-google-with-campaigns-during-the-2016-u-s-presidential-cycle/) — UNC CITAP, după articolul din Political Communication, 2018.
 - [Articolul Wikipedia despre Brad Parscale](https://en.wikipedia.org/wiki/Brad_Parscale) — folosit ca hartă a surselor și pentru date de cronologie verificate apoi în presă.
 - [Articolul Wikipedia despre Project Alamo](https://en.wikipedia.org/wiki/Project_Alamo) — context și cifre de verificat.
+- [Articolul Wikipedia despre mitingul de la Tulsa](https://en.wikipedia.org/wiki/Donald_Trump_2020_Tulsa_rally) — înscrierile anunțate și estimarea pompierilor.
 
 ## Cambridge Analytica, datele și efectele
 
@@ -74,6 +79,9 @@ Note de metodă:
 - [NPR despre aceeași filmare sub acoperire](https://www.npr.org/sections/thetwo-way/2018/03/21/595470164/in-hidden-camera-expose-cambridge-analytica-executives-boast-of-role-in-trump-wi) — 21 martie 2018.
 - [Articolul Wikipedia despre scandalul Facebook–Cambridge Analytica](https://en.wikipedia.org/wiki/Facebook%E2%80%93Cambridge_Analytica_data_scandal) — cronologia, amenzile, cifra de 87 de milioane.
 - [Benton Institute despre aplicația „targeted share” a campaniei Obama 2012](https://www.benton.org/headlines/obama-campaign%E2%80%99s-%E2%80%9Ctargeted-share%E2%80%9D-app-also-used-facebook-data-millions-unknowing-users) — Comparația cu Obama 2012.
+- [Articolul Wikipedia despre Cambridge Analytica](https://en.wikipedia.org/wiki/Cambridge_Analytica) — insolvența firmei și relatarea New York Times din martie 2017 despre psihografie.
+- [Joshua Kalla și David Broockman, studiul celor 49 de experimente de teren](https://www.cambridge.org/core/journals/american-political-science-review/article/minimal-persuasive-effects-of-campaign-contact-in-general-elections-evidence-from-49-field-experiments/753665A313C4AB433DBF7110299B7433) — American Political Science Review, 2018.
+- [Alexander Coppock, Seth Hill și Lynn Vavreck, studiul celor 59 de experimente](https://pmc.ncbi.nlm.nih.gov/articles/PMC7467695/) — Science Advances, 2 septembrie 2020.
 - [Pew Research Center despre scăderea prezenței la vot a afro-americanilor în 2016](https://www.pewresearch.org/short-reads/2017/05/12/black-voter-turnout-fell-in-2016-even-as-a-record-number-of-americans-cast-ballots/) — 12 mai 2017.
 
 ## După 2020: Campaign Nucleus, Clock Tower X, America Latină
@@ -82,28 +90,32 @@ Note de metodă:
 - [Axios despre contractul Clock Tower X cu Israelul](https://www.axios.com/2025/09/30/brad-parscale-israel-charlie-kirk-maga) — 30 septembrie 2025.
 - [Sludge despre campaniile de influență pe TikTok, în biserici și în ChatGPT](https://readsludge.com/2025/10/06/israels-new-u-s-influence-campaigns-target-tiktok-churches-and-chatgpt/) — 6 octombrie 2025.
 - [The Intercept despre banii primiți de la Havas și redistribuiți](https://theintercept.com/2026/05/28/israeli-government-money-brad-parsc/) — 28 mai 2026.
-- [San Juan Daily Star, preluarea articolului New York Times despre Honduras și Numen](https://www.sanjuandailystar.com/post/trump-s-former-campaign-manager-assisted-honduran-presidential-candidate) — decembrie 2025.
+- [Time despre operațiunea de influență a lui Parscale pentru Israel](https://time.com/article/2026/07/13/brad-parscale-israel-influence-operation/) — Eric Cortellessa, iulie 2026. Plățile lunare, angajamentele contractului, replica lui Parscale.
+- [Articolul Wikipedia despre Clock Tower X](https://en.wikipedia.org/wiki/Clock_Tower_X) — înregistrarea FARA, chatboturile, valoarea contractului după Wall Street Journal.
+- [San Juan Daily Star, preluarea articolului New York Times despre Honduras și Numen](https://www.sanjuandailystar.com/post/trump-s-former-campaign-manager-assisted-honduran-presidential-candidate) — 5 decembrie 2025.
+- [Articolul Wikipedia despre Nasry Asfura](https://en.wikipedia.org/wiki/Nasry_Asfura) — rezultatul alegerilor din Honduras și învestirea.
 
 ## Comparații: Trippi, Rospars, era creatorilor
 
 - [Articolul Wikipedia despre cartea lui Joe Trippi, „The Revolution Will Not Be Televised”](https://en.wikipedia.org/wiki/The_Revolution_Will_Not_Be_Televised_%28book%29) — rezumatul și cifrele din carte.
+- [Articolul Wikipedia despre campania Dean din 2004](https://en.wikipedia.org/wiki/Howard_Dean_2004_presidential_campaign) — trimestrul de 14,8 milioane de dolari, donația medie, rezultatul din Iowa.
 - [Mother Jones, „Net Effects”](https://www.motherjones.com/politics/2004/07/net-effects/) — iulie 2004. Campania Dean și internetul.
 - [Ezra Klein, „Power Trippi”, recenzia cărții](https://washingtonmonthly.com/2004/10/01/power-trippi/) — Washington Monthly, octombrie 2004.
 - [Optimizely despre experimentul lui Dan Siroker pentru Obama 2008](https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/) — estimarea de 60 de milioane de dolari.
-- [Joshua Green, „The Science Behind Those Obama Campaign E-Mails”](https://www.bloomberg.com/bw/articles/2012-11-29/the-science-behind-those-obama-campaign-e-mails) — Bloomberg Businessweek, 29 noiembrie 2012.
+- [Joshua Green, „The Science Behind Those Obama Campaign E-Mails”](https://www.bloomberg.com/bw/articles/2012-11-29/the-science-behind-those-obama-campaign-e-mails) — Bloomberg Businessweek, 29 noiembrie 2012 (cu plată; neconsultat, cifrele preluate de aici sunt marcate ca neverificate).
 - [Arhiva ProPublica a emailului „I will be outspent”](https://projects.propublica.org/emails/mailings/i-will-be-outspent.html) — 26 iunie 2012.
 - [Articolul Wikipedia despre Joe Rospars](https://en.wikipedia.org/wiki/Joe_Rospars) — cariera.
 - [Articolul Wikipedia despre Blue State Digital](https://en.wikipedia.org/wiki/Blue_State_Digital) — fondarea și achiziția de către WPP.
 - [Articolul Wikipedia despre finanțarea alegerilor prezidențiale din 2008](https://en.wikipedia.org/wiki/Fundraising_for_the_2008_United_States_presidential_election) — cifrele online ale lui Obama, cu trimitere la Washington Post.
-- [Columbia Journalism Review despre Alex Bruesewitz și strategia podcasturilor](https://www.cjr.org/feature/alex-bruesewitz-trump-podcasts-influencers.php) — Columbia Journalism Review.
-- [Brookings despre strategiile de podcast ale lui Trump și Harris](https://www.brookings.edu/articles/trump-and-harris-dueling-podcast-strategies/) — 2024.
+- [Columbia Journalism Review despre Alex Bruesewitz și strategia podcasturilor](https://www.cjr.org/feature/alex-bruesewitz-trump-podcasts-influencers.php) — Columbia Journalism Review, 30 aprilie 2025.
+- [Brookings despre strategiile de podcast ale lui Trump și Harris](https://www.brookings.edu/articles/trump-and-harris-dueling-podcast-strategies/) — 16 octombrie 2024.
 - [NPR despre turneul lui Trump și Vance la influencerii pentru bărbați](https://www.npr.org/2024/09/24/g-s1-23911/how-trump-and-vances-tour-of-dude-influencers-might-help-them-win) — 24 septembrie 2024.
-- [NPR despre podcasterii care s-au întors împotriva lui Trump](https://www.npr.org/2025/08/05/1256758550/some-manosphere-podcasters-who-backed-trump-are-turning-from-him) — 5 august 2025.
+- [NPR despre podcasterii care s-au întors împotriva lui Trump](https://www.npr.org/2025/08/05/1256758550/some-manosphere-podcasters-who-backed-trump-are-turning-from-him) — 5 august 2025 (pagina blochează accesul automat; neconsultat integral).
 - [NBC News despre clipurile lui Zohran Mamdani](https://www.nbcnews.com/tech/internet/zohran-mamdani-social-media-cuomo-nyc-mayor-win-rcna215051) — 26 iunie 2025.
 - [Fast Company despre strategia video a lui Mamdani](https://www.fastcompany.com/91362462/zohran-mamdani-video-social-media-strategy) — 2025.
 - [Campaign despre transformarea implicării online în voturi](https://www.campaignlive.com/article/zohran-mamdani-turned-social-media-engagement-votes/1938657) — 2025.
-- [NBC News, rezultatele alegerilor pentru primarul New York-ului](https://www.nbcnews.com/politics/2025-elections/new-york-city-mayor-results) — 4 noiembrie 2025.
-- [amNY despre rezultate și participarea record](https://www.amny.com/news/nyc-mayors-race-election-results-mamdani/) — noiembrie 2025.
+- [NBC News, rezultatele alegerilor pentru primarul New York-ului](https://www.nbcnews.com/politics/2025-elections/new-york-city-mayor-results) — 4 noiembrie 2025 (rezultate parțiale; dosarul folosește cifrele certificate).
+- [Articolul Wikipedia despre alegerile pentru primarul New York-ului din 2025](https://en.wikipedia.org/wiki/2025_New_York_City_mayoral_election) — rezultatele certificate și participarea.
 
 ## Europa și România
 
@@ -119,6 +131,7 @@ Note de metodă:
 - [Romania Insider despre ancheta ANAF privind influencerii din campania lui Georgescu](https://www.romania-insider.com/society/anaf-investigating-calin-georgescu-tiktok-influencers-december-2024) — decembrie 2024.
 - [Capital: rezultatele alegerilor parțiale pentru Primăria Capitalei](https://www.capital.ro/rezultate-partiale-alegeri-primaria-bucuresti-2025-cine-este-noul-primar-general-al-capitalei.html) — decembrie 2025.
 - [Adevărul: rezultatele oficiale ale alegerilor din București](https://adevarul.ro/stiri-locale/bucuresti/rezultate-oficiale-alegeri-bucuresti-2025-ciprian-2492632.html) — decembrie 2025.
+- [Articolul Wikipedia despre alegerile pentru Primăria Capitalei din 2025](https://en.wikipedia.org/wiki/2025_Bucharest_mayoral_election) — prezența de 32,64% și numărul de alegători înscriși.
 
 ## Cărți, studii și documente citate fără legătură
 
@@ -128,9 +141,9 @@ Note de metodă:
 - Joshua Green, „Devil's Bargain: Steve Bannon, Donald Trump, and the Storming of the Presidency”, Penguin Press, 2017.
 - Michael C. Bender, „Frankly, We Did Win This Election”, Twelve, 2021.
 - Jonathan Allen și Amie Parnes, „Lucky: How Joe Biden Barely Won the Presidency”, Crown, 2021.
-- Christopher Wylie, „Mindf\*ck: Cambridge Analytica and the Plot to Break America”, 2019.
-- Brittany Kaiser, „Targeted”, 2019.
-- Jamie Bartlett, „The People Vs Tech”, 2018.
+- Christopher Wylie, „Mindf\*ck: Cambridge Analytica and the Plot to Break America”, Random House, 2019.
+- Brittany Kaiser, „Targeted”, Harper, 2019.
+- Jamie Bartlett, „The People Vs Tech”, Ebury Press, 2018.
 - Daniel Kreiss, „Prototype Politics”, Oxford University Press, 2016 (context despre infrastructura digitală a partidelor americane).
 
 ### Studii academice
@@ -150,8 +163,14 @@ Note de metodă:
 - Andrew Bosworth, memoriul intern Facebook publicat de New York Times, 7 ianuarie 2020 (consultat prin CNBC).
 - Shane Goldmacher, New York Times, 3 aprilie 2021 (consultat prin Boston Globe).
 - Kenneth Vogel, David Adams și Jack Nicas, New York Times, decembrie 2025 (consultat prin San Juan Daily Star).
-- Time și Quincy Institute despre valoarea contractului Clock Tower X; Washington Examiner despre testul cu chatboturile și despre replica lui Parscale la acuzațiile lui JD Vance (citate prin presa de mai sus și prin rezumate).
+- Alex Severns, Josh Dawsey și Natalie Andrews, „Israel's $50 Million Experiment…”, Wall Street Journal, 19 iulie 2026 (cu plată; citat prin Wikipedia): valoarea contractului Clock Tower X, peste 45 de milioane de dolari.
+- Washington Examiner, testul cu chatboturile, și relatările despre o critică a lui JD Vance în podcastul lui Joe Rogan: neverificate, nefolosite ca fapte în dosar.
 - Politico, lista predicțiilor greșite ale anului 2020 (citată prin Wikipedia).
-- San Antonio Express-News, declarația despre „sistemul” donatorilor mici (citată prin Wikipedia).
 - BBC Two, „Secrets of Silicon Valley: The Persuasion Machine”, 2017 (documentar).
 - Jose Antonio Vargas, „Obama Raised Half a Billion Online”, Washington Post, 20 noiembrie 2008 (citat prin surse secundare).
+
+## Notă de verificare
+
+- Verificare făcută la 2026-12-10: peste 65 de afirmații confruntate cu sursele live (CBS/60 Minutes, FRONTLINE, Wired, ProPublica, AP, Channel 4, Time, The Intercept, Sludge, FEC, Wikipedia, Digi24 și altele).
+- Corecturi principale: eliminate citatele și poveștile fără sursă („mumbo-jumbo”, aprobarea reclamelor, IHOP, contestarea numelui Alamo, „sistemul” de 5 dolari, schimbarea regulilor WinRed, FameUp); cifre corectate (Tulsa 800.000, prezența din București 32,64%, rezultatele certificate Mamdani, trimestrul Dean de 14,8 milioane, Google oprit în toamna lui 2025).
+- Îndoieli rămase: cifrele Obama 2008/2012, audiența „Trump Tower Live”, cifrele Milwaukee, contractul de carte, legătura cu Flávio Bolsonaro și episodul Vance–Rogan rămân marcate „(neverificat)”; articolele cu plată (Bloomberg, New York Times, Washington Post, WSJ) au fost citite doar prin preluări.

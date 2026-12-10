@@ -1,6 +1,6 @@
 # Surse: campaniile prezidențiale americane 1960–2024 și lecțiile lor pentru o primărie
 
-Aceasta este bibliografia adnotată a agentului specializat. Unde o informație nu a putut fi confirmată la sursa primară, apare marcajul [de verificat]. Documentele juridice sunt doar enumerate, fără explicații, la cererea candidatului.
+Aceasta este bibliografia adnotată a agentului specializat. Unde o informație nu a putut fi confirmată la sursa primară, apare marcajul [de verificat] sau (neverificat). Documentele juridice sunt doar enumerate, fără explicații, la cererea candidatului.
 
 ## Ce să citești primul
 
@@ -69,17 +69,17 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - **Commons Library, curriculumul gratuit „Public Narrative”.** Versiunea accesibilă a metodei Ganz, cu exerciții pentru echipe.
 - **NDI, „Public Narrative Participant Guide”.** Ghid gratuit al Institutului Național Democrat, folosit în training-uri internaționale.
 - **Bloomberg Harvard City Leadership Initiative.** Programe pentru primari și lideri municipali, inclusiv instruire în narațiune publică; relevant după alegeri, pentru primarul în funcție.
-- **American University, Campaign Management Institute.** Program intensiv de două săptămâni, în ianuarie și mai, predat de strategi din ambele partide. Echipe de cinci-șase cursanți cercetează, prezintă și apără un plan de campanie.
-- **George Washington University, Graduate School of Political Management.** Masterate și certificate în management politic [de verificat oferta curentă].
-- **University of Florida, programul de masterat în campanii politice** [de verificat oferta curentă].
-- **re:power (fosta Wellstone Action) și Leadership Institute.** Școli practice de campanie, una progresistă, cealaltă conservatoare; utile ca model pentru instruirea voluntarilor [de verificat oferta curentă].
+- **American University, Campaign Management Institute.** Program intensiv de două săptămâni, în sesiunea de iarnă (decembrie–ianuarie) și în mai, predat de strategi din ambele partide, consultanți și politologi. Grupuri mici construiesc planul de campanie pentru o cursă reală și îl prezintă în ultima zi.
+- **George Washington University, Graduate School of Political Management.** Masterate și certificate postuniversitare în management politic.
+- **University of Florida, masteratul în campanii politice („Political Campaigning”).** Combină studiul academic cu practica; în comisia fiecărui student intră și un practician.
+- **re:power (fosta Wellstone Action) și Leadership Institute.** Școli practice de campanie, una progresistă, cealaltă conservatoare; utile ca model pentru instruirea voluntarilor.
 - **NDI și IRI.** Institutele americane pentru democrație, care au organizat training-uri pentru partide și candidați din România după 1990.
 
 ## Articole academice
 
 - **Kalla și Broockman (2018), American Political Science Review 112(1).** Efectul contactului de campanie asupra votului în alegerile generale este practic zero. Excepții: poziții neobișnuit de nepopulare ale adversarului, contactul timpuriu, alegerile primare și referendumurile.
 - **Sides, Vavreck și Warshaw (2022), American Political Science Review 116(2).** Reclamele TV contează mai mult în cursele „de jos” decât în cea prezidențială.
-- **Kalla, Broockman, Caballero și Easton (2024), PNAS.** Practicienii nu ghicesc mai bine decât publicul ce mesaj convinge [ordinea autorilor, de verificat].
+- **Broockman, Kalla, Caballero și Easton (2024), PNAS 121(45).** Practicienii nu ghicesc mai bine decât publicul ce mesaj convinge.
 - **Broockman și Kalla (2016), Science.** O conversație profundă la ușă reduce durabil prejudecățile.
 - **Gerber, Gimpel, Green și Shaw (2011), American Political Science Review.** Experimentul cu spoturile lui Rick Perry: efectul se stinge în 1–2 săptămâni.
 - **Gerber, Green și Larimer (2008), American Political Science Review.** Presiunea socială crește prezența la vot (+8,1 puncte, scrisoarea „Vecinii”).
@@ -88,8 +88,9 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - **Lau, Sigelman, Heldman și Babbitt (1999), American Political Science Review, și Lau, Sigelman și Rovner (2007), Journal of Politics.** Cele două meta-analize ale reclamelor negative.
 - **Healy și Malhotra (2009), American Political Science Review.** Alegătorii răsplătesc ajutorul dat după dezastre, nu prevenția.
 - **Gelman și King (1993), British Journal of Political Science.** De ce variază sondajele, deși votul final e previzibil.
+- **Abramowitz (2016), PS: Political Science & Politics 49(4).** Modelul „Time for Change”: creșterea economică, popularitatea președintelui și „oboseala” după două mandate; în 2016 a prezis că Trump câștigă votul popular.
 - **de Benedictis-Kessner (2018), Journal of Politics.** Avantajul primarilor americani aflați în funcție depinde de calendarul alegerilor.
-- **Klašnja (2015), Journal of Politics.** Corupția și dezavantajul celui aflat în funcție, cu date din alegerile locale românești [constatările exacte, de verificat în textul integral].
+- **Klašnja (2015), Journal of Politics 77(4).** Dezavantajul mare al celui aflat în funcție în localele românești, explicat prin corupție; identificare prin cursele strânse și prin pragurile de populație care fixează salariile primarilor.
 - **Fedor și Iațu (2024), Social Sciences 13(6), „No Space for Female Mayors in Romania”.** Gradul de realegere a primarilor din România (2012–2020) și efectul asupra candidaturilor feminine.
 - **Iațu, Fedor și Grecu (2024), Heliyon 10(21).** Predictorii realegerii primarilor români, 1996–2016: polarizarea ideologică, educația și eficiența economică.
 - **Druckman (2003), Journal of Politics.** Experimentul televizor contra radio pe dezbaterea Kennedy–Nixon.
@@ -100,12 +101,12 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - **David Corn, Mother Jones (17 septembrie 2012).** Înregistrarea „47%” a lui Romney.
 - **Joshua Green și Sasha Issenberg, Bloomberg Businessweek (octombrie 2016).** Reportaj din interiorul campaniei Trump, cu declarația despre „trei operațiuni majore de suprimare a votului”.
 - **Carole Cadwalladr, The Observer și The Guardian (2017–2018).** Investigația Cambridge Analytica.
-- **Bloomberg (aprilie 2018).** Documentul intern Facebook despre reclamele Trump și Clinton din 2016: 5,9 milioane contra circa 66.000 de variante.
+- **Bloomberg (aprilie 2018).** Documentul intern Facebook despre reclamele Trump și Clinton din 2016: 5,9 milioane contra circa 66.000 de variante (neverificat).
 - **Michael Scherer, TIME (noiembrie 2012), și Sasha Issenberg, MIT Technology Review (decembrie 2012).** Operațiunea de date a campaniei Obama 2012.
 - **Jose Antonio Vargas, The Washington Post (noiembrie 2008).** Cifrele strângerii de fonduri online a lui Obama.
 - **John A. Farrell, The New York Times (31 decembrie 2016).** Notițele lui Haldeman despre afacerea Chennault [data, de verificat].
-- **The Guardian (octombrie–noiembrie 2024) și The Wall Street Journal (2024).** Operațiunea de teren a America PAC și suspiciunile de vizite raportate fals.
-- **The New York Times (2024), despre testele Future Forward, și testul randomizat al firmei Ground Media.** Efectul disputat al spotului „they/them”.
+- **NBC News (1 noiembrie 2024).** Operațiunea de teren a America PAC: plățile către Blitz Canvassing și suspiciunile de vizite raportate fals.
+- **The New York Times (2024), despre testele Future Forward, și testul randomizat al firmei Ground Media, publicat de GLAAD.** Efectul disputat al spotului „they/them”.
 - **VSquare și presa română (2024–2025).** Promovarea coordonată pe TikTok din alegerile prezidențiale anulate.
 - **Museum of the Moving Image, „The Living Room Candidate”.** Arhiva online a reclamelor TV prezidențiale, din 1952 până azi.
 - **Documentare:** „The War Room” (D.A. Pennebaker și Chris Hegedus, 1993); „Boogie Man: The Lee Atwater Story” (2008).
@@ -117,10 +118,10 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - **Autoritatea britanică pentru protecția datelor (ICO), scrisoarea din 2 octombrie 2020.** Concluziile anchetei Cambridge Analytica.
 - **Comisia Electorală Federală (FEC), opinia consultativă 2024-01.** Coordonarea campaniilor cu grupurile de cheltuieli independente la mersul din ușă în ușă.
 - **AAPOR, evaluarea sondajelor din 2016 (2017).** Indecișii de ultim moment și erorile sondajelor din statele-cheie.
-- **Biroul de Recensământ al SUA (2021).** Ponderea votului prin poștă și anticipat în 2020.
+- **Biroul de Recensământ al SUA (2021).** Ponderea votului prin poștă și anticipat în 2020 (69% dintre votanți).
 - **Curtea Constituțională a României, hotărârea din 6 decembrie 2024.** Anularea alegerilor prezidențiale din 2024.
 - **Autoritatea Electorală Permanentă și Biroul Electoral Central.** Rezultatele și prezența pe secții de votare, materia primă pentru analiza pe secții.
-- **Doar pentru trimitere, fără detalii:** Regulamentul (UE) 2024/900 privind publicitatea politică, Regulamentul (UE) 2024/1689 privind inteligența artificială și Regulamentul general privind protecția datelor.
+- **Doar pentru trimitere, fără detalii:** Legea nr. 115/2015 privind alegerile locale, Regulamentul (UE) 2024/900 privind publicitatea politică, Regulamentul (UE) 2024/1689 privind inteligența artificială și Regulamentul general privind protecția datelor.
 
 ## URL-uri consultate efectiv
 
@@ -130,6 +131,8 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - [Digi24: Senatul a respins alegerea primarilor în două tururi](https://www.digi24.ro/stiri/actualitate/politica/senatul-a-respins-alegerea-primarilor-in-doua-tururi-aur-si-usr-au-votat-pentru-psd-si-pnl-au-fost-impotriva-proiectului-3797165)
 - [Cotidianul: de ce încă alegem primarii dintr-un singur tur](https://www.cotidianul.ro/de-ce-inca-alegem-primarii-dintr-un-singur-tur-pe-cine-avantajeaza/)
 - [Gândul: rezultatul alegerilor pentru Primăria Arad, 2024](https://www.gandul.ro/alegeri-2024/alegeri-locale-2024-romania-cine-a-castigat-si-va-fi-noul-primar-din-arad-20226963)
+- [Wikipedia: alegerile locale din România, 2024](https://ro.wikipedia.org/wiki/Alegeri_locale_%C3%AEn_Rom%C3%A2nia,_2024)
+- [Wikipedia: alegerile locale din Arad, 2024](https://ro.wikipedia.org/wiki/Alegeri_locale_%C3%AEn_Arad,_2024)
 - [Agerpres: prezența la alegerile locale, 1992–2024](https://agerpres.ro/documentare/2025/12/05/localepartiale2025-prezenta-la-alegerile-locale-din-1992-pana-in-2024--1508923)
 - [Fedor și Iațu (2024): gradul de realegere a primarilor din România](https://mdpi.com/2076-0760/13/6/293)
 - [Iațu, Fedor și Grecu (2024): fișa articolului din Heliyon](https://doaj.org/article/9deca25b7eb74edfb8602a09d3e9ff95)
@@ -151,7 +154,8 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - [Yale News: practicienii nu prezic mai bine decât publicul ce mesaje conving](https://news.yale.edu/2024/11/01/political-pros-no-better-public-predicting-which-messages-persuade)
 - [ISPS Yale: fișa studiului PNAS despre practicieni și mesaje](https://isps.yale.edu/research/publications/isps24-25)
 - [NPR: experimentul de conversație profundă al lui Broockman și Kalla](https://www.npr.org/sections/health-shots/2016/04/07/473383882/study-finds-deep-conversations-can-reduce-transgender-prejudice)
-- [ISPS Yale: Gerber, Green și Larimer (2008), presiunea socială și prezența la vot](https://isps.yale.edu/node/19738)
+- [Broockman și Kalla (2016), Science: articolul despre conversația profundă](https://doi.org/10.1126/science.aad9713)
+- [ISPS Yale: Gerber, Green și Larimer (2008), presiunea socială și prezența la vot](https://isps.yale.edu/research/publications/isps08-001)
 - [Enos și Fowler (2018), Political Science Research and Methods](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/aggregate-effects-of-large-scale-campaigns-on-voter-turnout/20C500B0DE62227873FD24CB3555F779)
 - [Brookings: cartea „Get Out the Vote”](https://www.brookings.edu/books/get-out-the-vote/)
 - [The Chronicle of Philanthropy: costul unui vot obținut prin mers din ușă în ușă](https://www.philanthropy.com/article/cost-of-door-to-door-canvassing-is-19-per-vote-research-finds/)
@@ -164,10 +168,22 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - [de Benedictis-Kessner (2018): pagina articolului din Journal of Politics](https://www.journals.uchicago.edu/doi/10.1086/694396)
 - [The American Prospect: recenzia cărții „The Message Matters”](https://prospect.org/2009/09/20/winning-economy-without/)
 - [Gallup: dezbaterile prezidențiale schimbă rar cursa](https://news.gallup.com/poll/110674/Presidential-Debates-Rarely-GameChangers.aspx)
-- [Universitatea Emory: modelul „Time for Change”](https://emory.edu/news/Releases/time-for-change.html)
+- [Abramowitz (2016), PS: Political Science & Politics: modelul „Time for Change” în 2016](https://doi.org/10.1017/S1049096516001268)
+- [Wikipedia: Alan Abramowitz și istoricul previziunilor modelului](https://en.wikipedia.org/wiki/Alan_Abramowitz)
 
 ### Campaniile americane
 
+- [Wikipedia: alegerile prezidențiale americane din 1960](https://en.wikipedia.org/wiki/1960_United_States_presidential_election)
+- [Wikipedia: campania lui John F. Kennedy din 1960](https://en.wikipedia.org/wiki/John_F._Kennedy_1960_presidential_campaign)
+- [Wikipedia: spotul „Morning in America”, scris și narat de Hal Riney](https://en.wikipedia.org/wiki/Morning_in_America)
+- [Wikipedia: Phil Dusenberry și filmele de campanie ale lui Reagan din 1984](https://en.wikipedia.org/wiki/Phil_Dusenberry)
+- [Wikipedia: Willie Horton și spotul „Weekend Passes”](https://en.wikipedia.org/wiki/Willie_Horton)
+- [Wikipedia: caucusurile democrate din Iowa, 2008](https://en.wikipedia.org/wiki/2008_Iowa_Democratic_presidential_caucuses)
+- [Wikipedia: acoperirea media a alegerilor din 2016](https://en.wikipedia.org/wiki/Media_coverage_of_the_2016_United_States_presidential_election)
+- [Wikipedia: Internet Research Agency](https://en.wikipedia.org/wiki/Internet_Research_Agency)
+- [Biroul de Recensământ al SUA: cum s-a votat în 2020](https://www.census.gov/library/stories/2021/04/what-methods-did-people-use-to-vote-in-2020-election.html)
+- [FEC: opinia consultativă AO 2024-01](https://www.fec.gov/data/legal/advisory-opinions/2024-01/)
+- [Wikipedia: campania lui Donald Trump din 2024](https://en.wikipedia.org/wiki/Donald_Trump_2024_presidential_campaign)
 - [Pew Research Center: alegătorii validați din 2024](https://www.pewresearch.org/politics/2025/06/26/behind-trumps-2024-victory-a-more-racially-and-ethnically-diverse-voter-coalition/)
 - [Bloomberg: documentul Facebook despre reclamele lui Trump și Clinton](https://www.bloomberg.com/news/articles/2018-04-03/trump-s-campaign-said-it-was-better-at-facebook-facebook-agrees)
 - [Wikipedia: Project Alamo](https://en.wikipedia.org/wiki/Project_Alamo)
@@ -182,17 +198,18 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - [AdImpact: victoria lui Biden în Carolina de Sud și cheltuielile de reclamă ale candidaților](https://adimpact.com/blog/biden-wins-south-carolina-primary-potentially-reshaping-the-democratic-race)
 - [Edison Research: publicul podcastului lui Joe Rogan, octombrie 2024](https://edisonresearch.com/the-race-to-rogan-who-will-candidates-reach-on-americas-top-podcast)
 - [Fortune: Harris despre momentul „The View”, în „107 Days”](https://fortune.com/2025/09/19/kamala-harris-book-107-days-the-view-walz-biden-hand-grenade/)
-- [AOL: datele interne despre vizitele suspecte ale America PAC](https://www.aol.com/news/trump-outsourced-door-knocking-campaigns-232510914.html)
+- [NBC News: operațiunea de teren a America PAC (1 noiembrie 2024)](https://www.nbcnews.com/politics/2024-election/elon-musks-high-stakes-trump-door-knocking-effort-america-pac-rcna176255)
 - [National Review: întrebări despre operațiunea de mobilizare a lui Trump](https://nationalreview.com/the-morning-jolt/looming-questions-about-the-trump-get-out-the-vote-effort/amp)
-- [AOL: efectul disputat al spoturilor „they/them”](https://www.aol.com/news/trump-blitz-anti-trans-ads-180048751.html)
+- [Wikipedia: spotul „Kamala is for they/them” și studiile despre efectul lui](https://en.wikipedia.org/wiki/Kamala_is_for_they/them)
 
 ### Campanii din afara SUA
 
 - [CSIS: „Macron Leaks” și apărarea campaniei](https://www.csis.org/analysis/macron-leaks-defeat-informational-warfare)
+- [Atlantic Council: operațiunea „Macron Leaks”, analiză post-mortem](https://www.atlanticcouncil.org/in-depth-research-reports/report/the-macron-leaks-operation-a-post-mortem/)
 - [VentureBeat: „La Grande Marche” a lui Macron](https://venturebeat.com/business/meet-the-french-presidential-candidate-whos-using-the-internet-to-reinvent-politics)
 - [Carnegie Endowment: En Marche, de la mișcare la guvern](https://carnegieendowment.org/research/2018/04/en-marche-from-a-movement-to-a-government)
 - [Hromadske: interviu cu șeful campaniei digitale a lui Zelenski](https://hromadske.ua/en/posts/zelenskiys-head-digital-marketer-on-their-winning-election-campaign)
-- [Kyiv Post: în interiorul campaniei lui Zelenski](https://archive.kyivpost.com/ukraine-politics/inside-zelenskiys-campaign-how-social-media-tv-fame-can-win-him-presidency.html)
+- [Wikipedia: alegerile prezidențiale din Ucraina, 2019](https://en.wikipedia.org/wiki/2019_Ukrainian_presidential_election)
 - [Al Jazeera: cinci lucruri despre câștigătorul alegerilor din Ucraina](https://www.aljazeera.com/news/2019/04/22/five-things-to-know-about-ukraines-presidential-vote-winner/)
 - [Foreign Policy: Milei, rețelele sociale și tinerii](https://foreignpolicy.com/2023/11/18/argentina-election-milei-economy-social-media-young-voters/)
 - [Wikipedia: alegerile generale din Argentina, 2023](https://en.wikipedia.org/wiki/2023_Argentine_general_election)
@@ -205,5 +222,15 @@ Aceasta este bibliografia adnotată a agentului specializat. Unde o informație 
 - [Harvard Kennedy School: programul „Leadership, Organizing and Action”](https://www.hks.harvard.edu/educational-programs/executive-education/leadership-organizing-and-action)
 - [Commons Library: curriculumul „Public Narrative”](https://commonslibrary.org/public-narrative-curriculum/)
 - [NDI: ghidul participantului „Public Narrative”](https://ndi.org/sites/default/files/Public%20Narrative%20Participant%20Guide.pdf)
-- [American University: Campaign Management Institute](https://wwwprod101.american.edu/spa/ccps/CMI.cfm)
+- [American University: Campaign Management Institute](https://www.american.edu/spa/ccps/cmi.cfm)
 - [American University: Centrul pentru Studii Congresionale și Prezidențiale](https://www.american.edu/spa/ccps/)
+- [George Washington University: Graduate School of Political Management](https://gspm.gwu.edu/)
+- [University of Florida: masteratele în științe politice, inclusiv „Political Campaigning”](https://polisci.ufl.edu/graduate/ma-programs/)
+- [re:power: training-uri pentru organizatori](https://repower.org/)
+- [Leadership Institute: training-uri de campanie](https://leadershipinstitute.org/)
+
+## Notă de verificare
+
+- **Data și volum:** 10 decembrie 2026; circa 75 de afirmații verificate direct la surse (în ultima parte, fără motor de căutare).
+- **Corecturi principale:** ordinea autorilor PNAS 2024; modelul Abramowitz (în 2016 a greșit votul popular); Pew 2024 (prezența a contat mai mult decât schimbările de tabără); America PAC (peste 54 de milioane de dolari, NBC News); costul spotului Swift Boat; cifrele Project Alamo (Gary Coby); autorii și cronologia spotului „Weekend Passes”; cifrele Gallup din 1960; testul „they/them” publicat de GLAAD; voluntarii lui Zelenski; închiderea campaniei sâmbătă la ora 7:00 în planul de 72 de ore; URL-uri moarte înlocuite.
+- **Îndoieli rămase:** votul Camerei Deputaților pe cele două tururi, data alegerilor din 2028 și politicile platformelor în 2028; cifrele marcate (neverificat) (tirajul „bombei albastre”, mediaQuant, documentul Bloomberg); cifrele online ale lui Obama din 2008, cele 80.000 de postări IRA și data articolului lui Farrell din NYT, nereconfirmate.

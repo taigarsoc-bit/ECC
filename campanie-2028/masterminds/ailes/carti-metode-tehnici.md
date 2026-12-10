@@ -14,7 +14,7 @@ Al doilea fișier al dosarului pentru agentul **ailes**. Conține cartea lui Ail
 
 - **Titlul complet:** *You Are the Message: Secrets of the Master Communicators* („Tu ești mesajul: secretele marilor comunicatori”), Dow Jones-Irwin, 1988.
 - **Ediția a doua:** *You Are the Message: Getting What You Want by Being Who You Are* („obții ce vrei fiind cine ești”), 1989; editura acestei ediții nu a putut fi confirmată (în comerț apare sub marca Doubleday/Currency) [neverificat].
-- **Coautor:** Jon Kraushar, consultant de comunicare care a lucrat cu Ailes; rolul exact în firmă nu a putut fi confirmat [neverificat].
+- **Coautor:** Jon Kraushar, descris de Wikipedia drept colaborator de lungă durată al lui Ailes; rolul exact în firmă nu a putut fi confirmat [neverificat].
 - **Genul:** manual de comunicare personală pentru manageri, politicieni și oricine vorbește în public, scris în anul în care Ailes conducea comunicarea media a lui George H. W. Bush.
 - **Accesul nostru:** citate verificate pe Wikiquote, prezentarea cărții din Time (1988, citată de Time în 2017) și descrieri secundare. Structura exactă pe capitole nu a putut fi confruntată.
 
@@ -62,12 +62,12 @@ Al doilea fișier al dosarului pentru agentul **ailes**. Conține cartea lui Ail
 
 ### 2.2 Kerwin Swint, *Dark Genius* (2008)
 
-- **Fișa:** *Dark Genius: The Influential Career of Legendary Political Operative and Fox News Founder Roger Ailes*, de politologul Kerwin Swint, 2008 (editura nu a putut fi confirmată; în comerț apare la Union Square Press) [neverificat].
+- **Fișa:** *Dark Genius: The Influential Career of Legendary Political Operative and Fox News Founder Roger Ailes*, de politologul Kerwin Swint, Union Square Press, 2008.
 - **Ce aduce:** prima biografie integrală, cu accent pe anii de consultanță, între Nixon și Fox. Nu am putut consulta recenzii; o folosim doar ca reper bibliografic, citat de Wikipedia.
 
 ### 2.3 David Brock, Ari Rabin-Havt și Media Matters, *The Fox Effect* (2012)
 
-- **Fișa:** *The Fox Effect: How Roger Ailes Turned a Network into a Propaganda Machine*, 2012 (editura nu a putut fi confirmată) [neverificat].
+- **Fișa:** *The Fox Effect: How Roger Ailes Turned a Network into a Propaganda Machine*, Anchor Books, 2012.
 - **Ce aduce:** o critică militantă, scrisă de o organizație progresistă de monitorizare a presei, construită pe documente interne de tipul e-mailurilor lui Bill Sammon. Este sursă de documente, nu de interpretare neutră.
 
 ### 2.4 Zev Chafets, *Roger Ailes: Off Camera* (Sentinel, 2013)
@@ -87,7 +87,7 @@ Al doilea fișier al dosarului pentru agentul **ailes**. Conține cartea lui Ail
 ### 2.6 Documentare și ficțiune
 
 - ***Outfoxed: Rupert Murdoch's War on Journalism*** (2004, regia Robert Greenwald, 78 de minute): foști angajați spun că li s-a cerut să încline știrile spre conservatori; memoriile lui John Moody; intervievați precum Walter Cronkite și Al Franken. Fox a răspuns că filmul încalcă drepturile de autor, a contestat statutul unora dintre martori și s-a oferit să-și publice toate directivele editoriale. Filmul este el însuși militant.
-- ***Divide and Conquer: The Story of Roger Ailes*** (2018, regia Alexis Bloom, producător executiv Alex Gibney): premieră la Toronto pe 9 septembrie 2018, 107 minute, 90% pe Rotten Tomatoes, nominalizare la Emmy; intervievați printre care Glenn Beck, Alisyn Camerota și E. Jean Carroll. Urmărește ascensiunea și căderea, de la Fox la acuzațiile de hărțuire.
+- ***Divide and Conquer: The Story of Roger Ailes*** (2018, regia Alexis Bloom, producător executiv Alex Gibney): premieră la Toronto pe 9 septembrie 2018, 107 minute, nominalizare la Emmy; intervievați printre care Glenn Beck, Alisyn Camerota și E. Jean Carroll. Urmărește ascensiunea și căderea, de la Fox la acuzațiile de hărțuire.
 - ***The Loudest Voice*** (Showtime, 30 iunie – 11 august 2019, șapte episoade; Russell Crowe în rolul lui Ailes, Globul de Aur): fondarea Fox (1995–1996), 11 septembrie 2001, alegerile din 2008, 2012 și 2016, apoi căderea.
 - ***Bombshell*** (2019, regia Jay Roach, scenariul Charles Randolph; John Lithgow în rolul lui Ailes, Charlize Theron ca Megyn Kelly, Nicole Kidman ca Gretchen Carlson): procesul Carlson și demisia; Oscar pentru machiaj și coafură. Kelly a contestat ulterior unele scene.
 
@@ -130,7 +130,7 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 ### T3. Ocolirea dezbaterii și formatul propriu ⚠️
 
 - **Ce este:** favoritul refuză confruntarea directă și o înlocuiește cu formate pe care le controlează.
-- **Cazul documentat:** Nixon a refuzat dezbaterea cu Humphrey în 1968 și a câștigat; Giuliani a lipsit de la o dezbatere în 1989 și a pierdut la limită; în 1993, Giuliani și Dinkins nu s-au confruntat deloc, iar Giuliani a câștigat. În România (modulul 10): Iohannis a refuzat dezbaterea cu Dăncilă în 2019, ca favorit detașat, și a câștigat; George Simion a mers la o singură dezbatere din 14 în 2025 și a pierdut, iar refuzul a fost citit ca frică.
+- **Cazul documentat:** Nixon a refuzat dezbaterea cu Humphrey în 1968 și a câștigat; Giuliani a lipsit de la o dezbatere în 1989 și a pierdut la limită; în 1993, Giuliani și Dinkins nu s-au confruntat deloc, iar Giuliani a câștigat. În România (modulul 10): Iohannis a refuzat dezbaterea cu Dăncilă în 2019, ca favorit detașat, și a câștigat; în 2025, George Simion a lipsit de la patru dezbateri la care fusese invitat (din cele 14 organizate), a participat doar la una, înaintea turului al doilea, și a pierdut; absențele au fost citite ca frică.
 - **De ce a funcționat (când a funcționat):** favoritul evită riscul unei gafe și îi refuză adversarului singura platformă egală.
 - **Consecințe:** costul refuzului crește cu așteptările presei și cu fragilitatea avansului.
 - **De ce e ⚠️:** legal, dar riscant; un favorit fragil care fuge transmite frică.

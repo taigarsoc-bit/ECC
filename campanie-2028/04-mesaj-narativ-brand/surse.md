@@ -11,7 +11,7 @@ Bibliografia agentului de mesaj. Lucrările sunt grupate pe tipuri, fiecare cu m
 5. Luke Hewitt și colegii, „How Experiments Help Campaigns Persuade Voters” (2024): dovada că testarea bate intuiția, inclusiv a profesioniștilor.
 6. Frank Luntz, *Words That Work* (2007): limbajul simplu și concret; de citit cu filtrul etic din aprofundare.md.
 7. Al Ries și Jack Trout, *Positioning* (1981): un cuvânt în mintea alegătorului și locul liber de pe hartă.
-8. Peggy Noonan, *Simply Speaking* (1998): cum scrii pentru ureche; logica emoționează mai mult decât efectele.
+8. Peggy Noonan, *Simply Speaking* (1998): cum scrii pentru ureche; „the most moving thing in a speech is always its logic”.
 9. Max Atkinson, *Our Masters' Voices* (1984): contrastele și listele de trei care aduc aplauze.
 10. Bogdan Teodorescu, Dorina Guțu și Radu Enache, *Cea mai bună dintre lumile posibile* (2005): istoria marketingului politic românesc din 1990 până în 2005, cu sloganurile și strategiile lui.
 
@@ -19,7 +19,7 @@ Bibliografia agentului de mesaj. Lucrările sunt grupate pe tipuri, fiecare cu m
 
 ### Strategia mesajului și poziționarea
 
-- Lynn Vavreck, *The Message Matters: The Economy and Presidential Campaigns* (Princeton University Press, 2009): distincția dintre campaniile clarificatoare, care vorbesc despre economie când aceasta îi ajută, și cele insurgente, care mută discuția pe o temă unde au majoritatea și adversarul nu îi poate urma. În 1952–2000, 9 din 13 candidați clarificatori au câștigat.
+- Lynn Vavreck, *The Message Matters: The Economy and Presidential Campaigns* (Princeton University Press, 2009): distincția dintre campaniile clarificatoare, care vorbesc despre economie când aceasta îi ajută, și cele insurgente, care mută discuția pe o temă unde au majoritatea și adversarul nu îi poate urma. Perioada analizată: 1952–2000 (raportul „9 din 13” campanii clarificatoare câștigătoare nu a fost verificat în carte).
 - Al Ries și Jack Trout, *Positioning: The Battle for Your Mind* (1981): cazurile Avis („We try harder”) și 7 Up („Uncola”); baza ideii de a deține un cuvânt și de a te defini în raport cu liderul.
 - David Axelrod, *Believer: My Forty Years in Politics* (2015): memoriile strategului lui Obama; context pentru teza „remediu, nu replică”, formulată de el în The New York Times în ianuarie 2016.
 
@@ -68,14 +68,14 @@ Bibliografia agentului de mesaj. Lucrările sunt grupate pe tipuri, fiecare cu m
 - Dennis Chong și James N. Druckman, „Framing Public Opinion in Competitive Democracies”, *American Political Science Review* 101(4), 2007: un cadru puternic bate unul slab repetat; două cadre puternice opuse se anulează.
 - Melanie C. Green și Timothy C. Brock, „The role of transportation in the persuasiveness of public narratives”, *Journal of Personality and Social Psychology* 79(5), 2000: cine e „transportat” de o poveste contraargumentează mai puțin.
 - Kurt Braddock și James Price Dillard, „Meta-analytic evidence for the persuasive effect of narratives on beliefs, attitudes, intentions, and behaviors”, *Communication Monographs* 83(4), 2016: metaanaliza care confirmă efectul persuasiv al narațiunilor.
-- Cindy D. Kam și Elizabeth J. Zechmeister, „Name Recognition and Candidate Support”, *American Journal of Political Science* 57(4), 2013: simpla expunere la nume crește sprijinul; o replicare din 2025 a găsit sprijin redus, deci rezultatul este contestat.
+- Cindy D. Kam și Elizabeth J. Zechmeister, „Name Recognition and Candidate Support”, *American Journal of Political Science* 57(4), 2013: simpla expunere la nume crește sprijinul; o replicare din 2025 ar fi găsit sprijin redus (necitită), deci rezultatul este tratat ca contestat.
 - Donald P. Green, Jonathan S. Krasno, Alexander Coppock și colegii, „The effects of lawn signs on vote outcomes: Results from four randomized field experiments”, *Electoral Studies* 41, 2016: efect cumulat pozitiv (rezumatul articolului nu dă cifra; rezumatele secundare indică puțin peste un punct procentual); util pentru bugetul de afișe.
 - Alexander Todorov, Anesu N. Mandisodza, Amir Goren și Crystal C. Hall, „Inferences of Competence from Faces Predict Election Outcomes”, *Science* 308, 2005: judecata de competență după o fotografie văzută o secundă a prezis 68,8% din cursele pentru Senat din 2004.
 - Charles C. Ballew și Alexander Todorov, „Predicting political elections from rapid and unreflective face judgments”, *PNAS* 104(46), 2007: efectul apare și după 100 de milisecunde de expunere; argument pentru alegerea atentă a fotografiei oficiale.
 - Richard R. Lau, Lee Sigelman și Ivy Brown Rovner, „The Effects of Negative Political Campaigns: A Meta-Analytic Reassessment”, *Journal of Politics* 69(4), 2007: campaniile negative nu sunt, în medie, mai eficiente și pot afecta și imaginea atacatorului.
 - Lynn Hasher, David Goldstein și Thomas Toppino, „Frequency and the conference of referential validity”, *Journal of Verbal Learning and Verbal Behavior* 16(1), 1977: efectul adevărului iluzoriu; repetiția crește credibilitatea percepută, motiv pentru a nu repeta minciuna adversarului.
 - John Heritage și David Greatbatch, „Generating Applause: A Study of Rhetoric and Response at Party Political Conferences”, *American Journal of Sociology* 92(1), 1986, p. 110–157: 476 de discursuri de la congresele partidelor britanice din 1981; câteva formate retorice, în frunte cu contrastul și lista de trei, explică majoritatea aplauzelor.
-- Daniel C. Hallin, „Sound Bite News: Television Coverage of Elections, 1968–1988”, *Journal of Communication* 42(2), 1992: fragmentul mediu citat din candidați a scăzut de la 43 de secunde în 1968 la circa 9 secunde în 1988.
+- Daniel C. Hallin, „Sound Bite News: Television Coverage of Elections, 1968–1988”, *Journal of Communication* 42(2), 1992, și eseul „Sound Bite Democracy”, *Wilson Quarterly*, primăvara 1992: fragmentul mediu citat din candidați a scăzut de la peste 40 de secunde în 1968 la sub 10 secunde în 1988 (8,9 secunde în eseul din Wilson Quarterly).
 - Thomas J. Reynolds și Jonathan Gutman, „Laddering Theory, Method, Analysis, and Interpretation”, *Journal of Advertising Research* 28(1), 1988: metoda scării (atribute, consecințe, valori), baza scării valori, teme, politici.
 
 ## Jurnalism de investigație și presă
@@ -133,7 +133,7 @@ Cercetare academică:
 - [Blogul AJPS: Cindy Kam despre notorietatea numelui](https://ajps.org/2013/11/07/guest-post-by-cindy-kam/amp/)
 - [Princeton: Todorov despre fețele candidaților și vot (2005)](https://www.princeton.edu/index%2ephp/news/2005/06/09/candidates-face-value-could-influence-voter-behavior)
 - [Northwestern: Chong și Druckman, APSR 2007 (PDF)](https://faculty.wcas.northwestern.edu/jnd260/pub/Chong%20Druckman%20APSR%202007.pdf)
-- [Stanford: Hallin despre fragmentele citate la televiziune (PDF)](https://comm1a.stanford.edu/readings/hallin-soundbite.pdf)
+- [Stanford: eseul lui Hallin „Sound Bite Democracy” (Wilson Quarterly, 1992, PDF)](https://comm1a.stanford.edu/readings/hallin-soundbite.pdf)
 - [APA Monitor on Psychology, februarie 2008: psihologia judecății politice](https://www.apa.org/monitor/feb08/brain)
 
 Campanii americane și internaționale:
@@ -171,9 +171,17 @@ Context 2026–2028, platforme și reguli cu efect asupra tacticii:
 
 - [Meta: oprirea reclamelor politice, electorale și pe teme sociale în UE](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/)
 - [The Register: Meta renunță la reclamele politice în UE](https://www.theregister.com/2025/07/25/meta_eu_political_ads/)
+- [Wikipedia: alegerile locale din București, 2020](https://ro.wikipedia.org/wiki/Alegeri_locale_%C3%AEn_Bucure%C8%99ti,_2020)
+- [Wikipedia: alegerile locale din București, 2024](https://ro.wikipedia.org/wiki/Alegeri_locale_%C3%AEn_Bucure%C8%99ti,_2024)
 - [Digi24: pachetul fiscal și impozitele locale majorate din 2026](https://www.digi24.ro/digieconomic/financiar/parlamentul-adopta-pachetul-fiscal-al-guvernului-bolojan-impozite-locale-majorate-din-2026-75167)
 - [G4Media: proiectul AUR pentru alegerea primarilor în două tururi](https://www.g4media.ro/aur-a-depus-in-parlament-un-proiect-de-lege-pentru-alegerea-primarilor-si-presedintilor-de-consilii-judetene-in-doua-tururi.html)
 - [Edupedu: fără activități politice în școli](https://www.edupedu.ro/fara-activitati-politice-in-scoli-avertizeaza-in-an-electoral-ministrul-educatiei-sunt-interzise-de-lege-acelasi-minister-mentine-politizarea-inspectoratelor-unde-toate-functiil/)
 - [TVR Info: BOR le cere preoților neutralitate în campanii](https://tvrinfo.ro/bor-preotii-obligati-sa-pastreze-neutralitatea-in-campaniile-electorale-optiunile-politice-exprimate-prin-votul-personal-secret/)
 - [Știri pe surse: clarificările BEC privind materialele publicitare politice](https://www.stiripesurse.ro/bec-aduce-clarificari-privind-materialele-publicitare-politice_3635555.html)
 - [Primăria Ploiești: Legea 115/2015, forma sintetică (PDF)](https://www.ploiesti.ro/ALEGERI%20LOCALE/legea-115-2015-forma-sintetica-pentru-data-2024-04-12.pdf)
+
+## Notă de verificare
+
+- Data: 2026-12-10. Au fost reverificate 34 de afirmații, prin citirea directă a paginilor-sursă (bugetul de căutări web era epuizat, deci verificarea s-a făcut prin paginile deja listate).
+- Corecturi principale: Nicușor Dan 42,81% (2020) și 47,94% (2024), Firea 22,17% și Burduja 7,79% (2024), Fritz 53,24% contra 29,87% (Robu); valoarea 1.492 → 2.677 lei/m² este națională, nu specifică Bacăului; citatul Noonan conține „always”; cifrele lui Hallin corectate la „sub 10 secunde” (8,9 secunde în 1988); citatele atribuite lui Piedone, lui Sol Sender și lui Ganz au fost înlocuite cu parafraze.
+- Rămân neverificate: raportul „9 din 13” la Vavreck, replicarea din 2025 a studiului Kam și Zechmeister, cifrele planului Vallo, afișele PSD fără siglă din 2020, episodul „panaramă” din 2020, ponderile pe formate la Heritage și Greatbatch, regulile lui Sorensen și investigația Recorder despre Nicolae Ciucă.

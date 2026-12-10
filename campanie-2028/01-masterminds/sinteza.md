@@ -1,15 +1,15 @@
 # Masterminds: sinteză pentru agentul de campanie (primar, România 2028)
 
-Acest fișier condensează doctrinele marilor strategi de campanie (detaliile, sursele și cazurile sunt în aprofundare.md și surse.md). Marcaje: ✅ legal și etic · ⚠️ legal dar riscant sau zonă gri · ⛔ ilegal în România sau în UE (doar ca știință și apărare). Nivel de dovezi: [dovedit experimental], [consens practicieni], [anecdotic], [contestat].
+Acest fișier condensează doctrinele marilor strategi de campanie (detaliile, sursele și cazurile sunt în aprofundare.md și surse.md). Marcaje: ✅ legal și etic · ⚠️ legal dar riscant sau zonă gri · ⛔ ilegal în România sau în UE (doar ca știință și apărare). Nivel de dovezi: [dovedit experimental], [consens practicieni], [anecdotic], [contestat]; (neverificat) marchează afirmațiile care nu au putut fi confirmate la verificarea din 10 decembrie 2026.
 
-Cadrul legal de referință: Legea nr. 115/2015 (alegerile locale), Legea nr. 334/2006 (finanțarea activității partidelor politice și a campaniilor electorale), Codul penal (infracțiunile electorale, art. 385 și următoarele), GDPR și Legea nr. 190/2018, Legea nr. 506/2004 (ePrivacy), Regulamentul (UE) 2024/900 privind publicitatea politică (TTPA), Regulamentul (UE) 2022/2065 (DSA), Regulamentul (UE) 2024/1689 (AI Act). Textele trebuie reverificate de un jurist înainte de campanie.
+Cadrul legal de referință: Legea nr. 115/2015 (alegerile locale), Legea nr. 334/2006 (finanțarea activității partidelor politice și a campaniilor electorale), Codul penal (infracțiunile electorale, art. 385–393, între care coruperea alegătorilor — art. 386; incitarea la ură sau discriminare — art. 369), GDPR și Legea nr. 190/2018, Legea nr. 506/2004 (ePrivacy), Regulamentul (UE) 2024/900 privind publicitatea politică (TTPA), Regulamentul (UE) 2022/2065 (DSA), Regulamentul (UE) 2024/1689 (AI Act). Textele trebuie reverificate de un jurist înainte de campanie.
 
 ## Esența în 10 idei
 
 1. **Strategia scrisă vine înaintea oricărei cheltuieli.** O pagină: pe cine vrem, cu ce mesaj, de ce acum, câte voturi ne trebuie (Napolitan). [consens practicieni]
 2. **Alegerea este binară, iar cine definește alternativa câștigă.** Challengerul vinde „schimbarea sigură” (lecția lui Séguéla), titularul vinde „continuitatea competentă contra riscului” (Carville, Vavreck). [consens practicieni]
 3. **Candidatul și biografia lui sunt mesajul.** Povestea adevărată, cu fapte din oraș, bate orice slogan produs în agenție (Ailes, Axelrod). [consens practicieni]
-4. **Remediul, nu replica.** Oamenii caută calitatea care le-a lipsit la primarul actual: accesibilitate, energie, transparență, competență (Axelrod). [anecdotic]
+4. **Remediul, nu replica.** Oamenii caută calitatea care le-a lipsit la primarul actual: accesibilitate, energie, transparență, competență (Axelrod a formulat ideea pentru mandatele care se încheie; aplicată unui titular care candidează din nou, este o extrapolare de testat în sondaj). [anecdotic]
 5. **Un mesaj în trei rânduri, repetat până la saturație, plus răspuns rapid la orice atac.** (Carville, Crosby, Campbell) [consens practicieni]
 6. **Contrastul documentat bate atacul personal.** În medie, atacul pur nu aduce voturi și îl costă pe atacator (meta-analiza Lau, Sigelman și Rovner, 2007). [dovedit experimental]
 7. **Într-un singur tur, cu prezență mică, știi-ți numărul și mobilizează-ți baza.** Persuasiunea prin contact este rară și scumpă în alegerile cu partizanat puternic (Kalla și Broockman, 2018), dar la ușă și în alegeri cu informație puțină poate funcționa (Pons, 2018). [dovedit experimental]
@@ -61,7 +61,7 @@ Cadrul legal de referință: Legea nr. 115/2015 (alegerile locale), Legea nr. 33
 2. ✅ Două–trei formulări de mesaj, scrise în cuvintele auzite.
 3. ✅ Sondaj cu eșantion împărțit (fiecare parte aude o formulare) și grup de control; diferențele mici sunt doar direcție, nu certitudine.
 4. ✅ Test A/B pe canalele proprii (newsletter, pagini oficiale), cu aceeași regulă de interpretare.
-5. ⚠️ Reclama politică online plătită: etichetare și notificare de transparență conform TTPA, targetare pe date personale doar în condițiile stricte ale art. 18, regulile platformelor (unele nu mai acceptă reclame politice în UE).
+5. ⚠️ Reclama politică online plătită: etichetare și notificare de transparență conform TTPA, targetare pe date personale doar în condițiile stricte ale art. 18 (textul se citește cu juristul), plus regulile platformelor — Meta și Google nu mai difuzează reclame politice, electorale și pe teme sociale în UE din octombrie 2025; reverificați situația în 2028.
 6. ✅ Mesajul ales intră pe peretele sediului și în manualul voluntarilor.
 
 ### 4. Biografia și remediul
@@ -123,8 +123,8 @@ Cadrul legal de referință: Legea nr. 115/2015 (alegerile locale), Legea nr. 33
 2. ✅ Voluntarii își contactează rudele și prietenii, fără propagandă în ziua votului.
 3. ✅ Persoane acreditate (reprezentanți ai competitorului, observatori) în toate secțiile, instruite pe numărare, contestații și urna mobilă; copie a procesului-verbal din fiecare secție.
 4. ✅ Echipă juridică de permanență și canal intern de raportare a neregulilor.
-5. ⚠️ Transportul alegătorilor la vot: zonă gri, ușor de interpretat ca folos electoral; de evitat.
-6. ⛔ Bani, bunuri, servicii sau promisiuni pentru vot (coruperea alegătorilor), „turismul electoral” și votul multiplu (frauda la vot), presiuni și intimidare (împiedicarea exercitării drepturilor electorale), abuzul de urnă mobilă, falsificarea proceselor-verbale, propaganda în ziua votului (Codul penal, art. 385 și următoarele; Legea nr. 115/2015).
+5. ⚠️ Transportul organizat al alegătorilor la vot: zonă gri, ușor de calificat drept „folos” oferit pentru vot (art. 386 din Codul penal); de evitat. Devine ⛔ când este oferit în schimbul votului sau pentru votul în altă localitate decât cea de domiciliu ori reședință. Varianta legală ✅: informarea alegătorilor despre secția la care sunt arondați și, pentru cei care nu se pot deplasa, despre dreptul de a cere urna mobilă, în termenul și cu documentele cerute de lege.
+6. ⛔ Bani, bunuri, servicii sau promisiuni pentru vot (coruperea alegătorilor, art. 386), „turismul electoral” și votul multiplu (frauda la vot, art. 387), presiuni și intimidare (împiedicarea exercitării drepturilor electorale, art. 385), abuzul de urnă mobilă (nerespectarea regimului urnei de vot, art. 390), falsificarea proceselor-verbale (art. 391), propaganda în ziua votului (Legea nr. 115/2015) — doar ca știință, detectare și sesizare.
 
 ## Checklist-uri
 
@@ -197,12 +197,14 @@ Cadrul legal de referință: Legea nr. 115/2015 (alegerile locale), Legea nr. 33
 
 ## Cum aplic la o campanie de primar în România 2028
 
-- **Un singur tur (regula actuală).** Câștigă cel cu cele mai multe voturi; fragmentarea, coalițiile și „votul util” decid. Verificați dacă legea se schimbă până în 2028.
+- **Un singur tur (regula actuală, aplicată și la alegerile parțiale din decembrie 2025).** Câștigă cel cu cele mai multe voturi; fragmentarea, coalițiile și „votul util” decid. La 2 iunie 2026, Senatul a respins proiectul AUR de revenire la două tururi (48 pentru, 56 contra); decizia finală aparține Camerei Deputaților, deci regula și data exactă a alegerilor trebuie reverificate. Pregătiți și scenariul cu două tururi: alianțele de turul doi se negociază din timp, iar mesajul trebuie să poată aduna și votanții altor candidați.
+- **Calculul de bază, pe un exemplu.** Municipiu cu 100.000 de alegători înscriși și prezență de 45% = circa 45.000 de voturi; cu trei candidați serioși, ținta prudentă este de 18.000–20.000 de voturi (40–44%), adică în medie 300–330 de voturi pe fiecare dintre cele circa 60 de secții, ajustat după istoricul fiecărei secții. Același calcul se face pentru o comună (de exemplu, 3.000 de înscriși, prezență de 55%, doi candidați: circa 850 de voturi) și se reface după fiecare sondaj.
+- **Calendar orientativ.** Cu 12–18 luni înainte: strategia pe o pagină, sondajul de bază, harta secțiilor; cu 9–12 luni: biografia, rețeaua de voluntari, lista proprie cu consimțământ; cu 6–9 luni: dosarul de bilanț, testarea mesajului, alianțele și lista de consilieri; cu 2–3 luni: mandatarul financiar, dosarul de candidatură și materialele pregătite și marcate, după termenele din calendarul AEP; ultima lună: campania oficială, mobilizarea și pregătirea zilei votului.
 - **Aceeași zi pentru primar, consiliul local, consiliul județean și președintele consiliului județean.** Campania primarului și lista de consilieri se trag reciproc.
 - **Fără vot în străinătate, prin corespondență sau anticipat.** Se votează doar în ziua alegerilor, la secția arondată domiciliului sau reședinței; urna mobilă există pentru cei care nu se pot deplasa. Cetățenii altor state UE cu reședința în localitate pot vota.
 - **Campania oficială este scurtă** (circa o lună — verificați calendarul AEP): definirea și notorietatea se câștigă în lunile dinainte, cu activități permise în afara campaniei.
 - **Titularul are vizibilitate și resursă administrativă;** challengerul are nevoie de notorietate devreme și de un remediu clar.
-- **Reclama politică online plătită poate fi limitată** de platforme după intrarea în aplicare a TTPA: canalele proprii și terenul cântăresc mai mult.
+- **Reclama politică online plătită este limitată.** Meta (Facebook, Instagram) și Google (inclusiv YouTube) au oprit difuzarea reclamelor politice în UE din octombrie 2025, invocând TTPA; reverificați politica fiecărei platforme în 2028. Canalele proprii (pagini, newsletter, grupuri), presa locală și terenul cântăresc mai mult.
 
 ### Comună
 
@@ -234,7 +236,7 @@ Cadrul legal de referință: Legea nr. 115/2015 (alegerile locale), Legea nr. 33
 
 ### Primăria Generală a Capitalei
 
-- **Ordin de mărime:** circa 1,8 milioane de alegători înscriși, prezență de 30–50%; la alegerile parțiale din 2025, victoria a venit cu circa 211.000 de voturi (36,16%).
+- **Ordin de mărime:** circa 1,8 milioane de alegători înscriși (1.807.213 la alegerile parțiale din 7 decembrie 2025); prezență de 32,64% în 2025 și de circa 41% în 2024; în 2025, Ciprian Ciucu a câștigat cu 211.562 de voturi (36,16%), pentru că adversarii lui s-au împărțit (AUR–PNȚCD 21,94%, PSD 20,51%, USR 13,90%).
 - **Nivel de campanie:** național — dezbateri TV, presă națională, digital, coaliții de partide.
 - **Mesaj:** 2–3 teme metropolitane (termoficare, trafic și transport, urbanism) și credibilitate tehnică construită în timp (drumul lui Nicușor Dan, 2012–2024).
 - **Risc:** operațiuni coordonate online și dezinformare — playbook-ul 9 integral.
@@ -248,7 +250,7 @@ Cadrul legal de referință: Legea nr. 115/2015 (alegerile locale), Legea nr. 33
 - **Dacă** un atac serios nu are răspuns în 24 de ore → **atunci** escaladează la coordonator; răspunsul documentat pleacă în aceeași zi.
 - **Dacă** o propunere folosește date personale fără consimțământ sau fără sursă legală → **atunci** refuz (⛔) și propune CRM-ul cu acord și datele publice agregate.
 - **Dacă** o propunere implică conturi false, influenceri nedeclarați, conținut fabricat sau deepfake → **atunci** refuz (⛔), explică riscul și oferă varianta legală: susținători declarați, conținut marcat.
-- **Dacă** cineva propune bani, bunuri sau transport condiționat pentru alegători → **atunci** refuz (⛔) și explică infracțiunea de corupere a alegătorilor.
+- **Dacă** cineva propune bani, bunuri, premii, tombole sau transport condiționat pentru alegători → **atunci** refuz (⛔) și explică infracțiunea de corupere a alegătorilor (art. 386 din Codul penal); varianta legală: mobilizare prin voluntari și informare despre secții și urna mobilă.
 - **Dacă** datele și feedbackul din teren se contrazic două săptămâni la rând → **atunci** trimite oameni să verifice la fața locului.
 - **Dacă** apare un sondaj prost după o lună bună → **atunci** nu schimba mesajul; verifică metodologia și tendința din cel puțin două măsurători.
 - **Dacă** adversarul lansează un atac-șoc în ultima săptămână → **atunci** folosește răspunsul pregătit, o singură dată, cu dovezi, și revino la mesaj.

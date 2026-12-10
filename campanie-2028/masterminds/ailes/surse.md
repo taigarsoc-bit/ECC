@@ -89,8 +89,8 @@ Linkuri preluate din baza de cunoștințe, necitite direct în această cercetar
 ### Cărți despre Ailes și mărturii
 
 - Joe McGinniss, *The Selling of the President 1968* (Trident Press, 1969).
-- Kerwin Swint, *Dark Genius: The Influential Career of Legendary Political Operative and Fox News Founder Roger Ailes* (2008) [editura neverificată].
-- David Brock, Ari Rabin-Havt și Media Matters for America, *The Fox Effect: How Roger Ailes Turned a Network into a Propaganda Machine* (2012) [editura neverificată].
+- Kerwin Swint, *Dark Genius: The Influential Career of Legendary Political Operative and Fox News Founder Roger Ailes* (Union Square Press, 2008).
+- David Brock, Ari Rabin-Havt și Media Matters for America, *The Fox Effect: How Roger Ailes Turned a Network into a Propaganda Machine* (Anchor Books, 2012).
 - Zev Chafets, *Roger Ailes: Off Camera* (Sentinel, 2013).
 - Gabriel Sherman, *The Loudest Voice in the Room* (Random House, 2014).
 - Megyn Kelly, *Settle for More* (2016).
@@ -144,8 +144,14 @@ Paginile de mai jos nu au putut fi citite, așa că nicio afirmație din dosar n
 ## Ce nu am putut verifica
 
 - Conținutul exact al cărții *You Are the Message*: formula „magic bullet”, „primele șapte secunde”, cele patru elemente esențiale și structura pe capitole.
-- Rolul exact al lui Jon Kraushar și editura ediției din 1989; editurile cărților lui Swint și Brock.
+- Rolul exact al lui Jon Kraushar și editura ediției din 1989.
 - Lista completă a clienților lui Ailes din anii 1970–1980 și producțiile lui de teatru.
 - Memoriul din 1970, episodul Petraeus din 2011 și cine l-a jucat pe Mondale în pregătirea lui Reagan.
 - Cifrele lui Kiku Adatto și detaliile studiului Benjamin și Shapiro.
-- Pentru România în 2028: decizia CNA pentru alegerile locale, forma consolidată a Legii 115/2015, eventuala trecere la alegerea primarilor în două tururi și regulile pentru candidații care au emisiuni proprii.
+- Pentru România în 2028: decizia CNA pentru alegerile locale, forma consolidată a Legii 115/2015, eventuala trecere la alegerea primarilor în două tururi și eventualele modificări ale art. 69 alin. 2 (candidații nu pot fi producători, realizatori sau moderatori în campanie).
+
+## Notă de verificare
+
+- Verificare adversarială la 10 decembrie 2026: 42 de afirmații confruntate cu sursele (Wikipedia în engleză, Living Room Candidate, Time, Kirkus, AEA, textul Legii 115/2015 publicat în 2015); căutările web nu au fost disponibile, doar citirea directă a paginilor.
+- Corecturi principale: calendarul campaniei Thornburgh (nominalizarea mutată în august la cererea Casei Albe), data și contextul replicii despre NPR (noiembrie 2010), situația dezbaterilor lui Simion în 2025, editurile lui Swint (Union Square Press) și Brock (Anchor Books), eliminarea unui citat neconfirmat atribuit lui Doug Kennedy și a scorului Rotten Tomatoes; adăugate art. 67 alin. 5 și art. 69 alin. 2 din Legea 115/2015.
+- Rămân îndoielnice: formulele din *You Are the Message* („magic bullet”, „primele șapte secunde”, cele patru elemente), editura ediției din 1989, cine l-a jucat pe Mondale la repetiții, paternitatea replicii lui Reagan, sursa primară a citatului de la Marketplace, marja din Sectorul 2 (2024) și forma consolidată a Legii 115/2015 pentru 2028.

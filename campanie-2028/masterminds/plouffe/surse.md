@@ -51,7 +51,7 @@ Limitele cercetării:
 
 ## Interviuri, eseuri și istorii orale
 
-- [Miller Center: istoria orală, 13 octombrie 2025](https://millercenter.org/the-presidency/presidential-oral-histories/david-plouffe-oral-history) — „Iowa or bust”, regula lui Karl Rove despre cercul de decizie, videoclipul Keating Five, verdictul despre 2024.
+- [Miller Center: istoria orală, 13 octombrie 2025](https://millercenter.org/the-presidency/presidential-oral-histories/david-plouffe-oral-history) — „Iowa or bust”, regula cercului închis luată de la nucleul campaniilor Bush, videoclipul Keating Five, verdictul despre 2024.
 - [Salon: interviul din Portfolio, decembrie 2008](https://www.salon.com/2008/12/16/plouffe_interview) — metricile, sediul ca „service organization”, reclamele sub 50% din buget.
 - [UPI: „Plouffe to Dems: No 'bed-wetting'”, 24 ianuarie 2010](https://www.upi.com/Top_News/US/2010/01/24/Plouffe-to-Dems-No-bed-wetting/UPI-41351264350991) — rezumatul eseului din The Washington Post.
 - [Washington Monthly: „Plouffe's sound advice”, 24 ianuarie 2010](https://washingtonmonthly.com/2010/01/24/plouffes-sound-advice/) — recomandările eseului și citatul despre „localization”.
@@ -65,7 +65,7 @@ Limitele cercetării:
 - [The Harvard Crimson, 5 noiembrie 2026: Plouffe despre victoriile de la mijlocul mandatului](https://www.thecrimson.com/article/2026/11/5/plouffe-midterms-harvard-iop/) — victoriile din 2026 nu garantează 2028.
 - [Harvard Kennedy School: analiza de după alegerile din 2026](https://www.hks.harvard.edu/faculty-research/policy-topics/politics/after-historic-midterm-wins-democratic-analyst-explains) — ce trebuie să facă partidul după victorie.
 - [The Singju Post: transcrierea forumului de la Harvard](https://singjupost.com/david-plouffe-on-how-democrats-pulled-off-such-massive-election-victories-transcript/) — citatele despre corupție, despre bugetul echipelor digitale și „I didn't talk to a single person who saw this coming”.
-- [Fox News: reacția la eseul lui Plouffe din The New York Times, ianuarie 2026](https://www.foxnews.com/media/wasserman-schultz-rejects-former-obama-aides-essay-arguing-dems-will-lose-2028-without-changes.amp) — titlul și teza eseului „Democrats Will Lose in 2028 Unless They Change Course Now”.
+- [Fox News: reacția la eseul lui Plouffe din The New York Times, ianuarie 2026](https://www.foxnews.com/media/wasserman-schultz-rejects-former-obama-aides-essay-arguing-dems-will-lose-2028-without-changes.amp) — teza și temele eseului; trimite la articolul din 15 ianuarie 2026 (titlul exact nu apare în pagină).
 
 ## Portrete și analize despre el
 
@@ -84,10 +84,10 @@ Limitele cercetării:
 
 ## Teren, date și tehnologie (2008–2012)
 
-- [Edison Research: sondajul de la intrarea în caucusurile din Iowa, 5 ianuarie 2008](https://www.edisonresearch.com/edison_conducts_iowa_entrance/) — profilul participanților la caucusuri.
-- [Edison Research: „Credit to the best predictions”, 3 mai 2008](https://www.edisonresearch.com/credit_to_the_best_predictions) — cât de exactă a fost foaia de proiecții ajunsă la Bloomberg News.
+- Edison Research, sondajul de la intrarea în caucusurile din Iowa (5 ianuarie 2008), fără link: pagina nu mai este online (adresa redirecționează spre site-ul SSRS) — profilul participanților la caucusuri.
+- Edison Research, „Credit to the best predictions” (3 mai 2008), fără link: pagina nu mai este online — cât de exactă a fost foaia de proiecții ajunsă la Bloomberg News (detaliile nu au mai putut fi reverificate).
 - [AP, preluat de 6abc, 16 iunie 2008: „You have a lot of ways to get to 270”](https://6abc.com/archive/6208364/) — strategia hărții, explicată susținătorilor.
-- [inkl: rezumatul briefingului video din iunie 2008](https://www.inkl.com/news/the-obama-camp-briefs-supporters-all-of-them) — videoclipul pentru cele 1,7 milioane de donatori.
+- [inkl: rezumatul briefingului video din iunie 2008](https://www.inkl.com/news/the-obama-camp-briefs-supporters-all-of-them) — videoclipul de strategie pentru susținători (pagina a refuzat accesul la verificare; cifra de 1,7 milioane de donatori rămâne neverificată).
 - [Time Swampland: „Four Lessons in the Obama Campaign's 2012 Strategy Video”](https://swampland.time.com/?p=46392) — continuarea formatului în 2012 și briefingurile săptămânale din toamna lui 2008.
 - [Harvard Kennedy School: fișa cărții *Groundbreakers*](https://www.hks.harvard.edu/publications/groundbreakers-how-obamas-22-million-volunteers-transformed-campaigning-america) — 2,2 milioane de voluntari, echipele de cartier, liderii de echipă.
 - [MIT Technology Review: Sasha Issenberg despre datele campaniilor Obama](https://www.technologyreview.com/2012/12/19/114510/how-obamas-team-used-big-data-to-rally-voters/) — scorurile, interviurile săptămânale, Narwhal, Dashboard, „the Cave”, experimentele cu Analyst Institute.
@@ -163,7 +163,7 @@ Limitele cercetării:
 - [Kalla și Broockman (2018), „The Minimal Persuasive Effects of Campaign Contact in General Elections”, American Political Science Review](https://cambridge.org/core/journals/american-political-science-review/article/minimal-persuasive-effects-of-campaign-contact-in-general-elections-evidence-from-49-field-experiments/753665A313C4AB433DBF7110299B7433) — efectul mediu de persuasiune, aproape zero.
 - [Nickerson și Rogers (2010), „Do You Have a Voting Plan?” (PDF)](https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/Do_You_Have_a_Voting_Plan.pdf) — planul de vot crește participarea.
 - [J-PAL: rezumatul experimentului din New Haven (Gerber și Green, 2000)](https://www.povertyactionlab.org/print/pdf/node/1828?lang=en) — experimentul de teren din 1998.
-- Seth Masket, „Did Obama's Ground Game Matter? The Influence of Local Field Offices During the 2008 Presidential Election”, Public Opinion Quarterly, 2009 (fără link reconfirmat) — circa 0,6 puncte în plus în comitatele cu birou.
+- Seth Masket, „Did Obama's Ground Game Matter? The Influence of Local Field Offices During the 2008 Presidential Election”, Public Opinion Quarterly, 2009 (fără link reconfirmat) — un câștig mic pentru Obama în comitatele cu birou (cifra exactă neverificată în original).
 - Darr și Levendusky (2014), despre amplasarea și efectul birourilor de teren, pe date 2004–2012 (cunoscut dintr-o sinteză; de verificat în original).
 - Enos și Hersh (2015), American Political Science Review, despre voluntarii nereprezentativi pentru alegătorii contactați (citat din memorie).
 
@@ -172,10 +172,12 @@ Limitele cercetării:
 - Cărțile jurnaliștilor: *Game Change* (2010), *Renegade* (2009), *The Battle for America 2008* (2009), *Double Down* (2013) și *The Victory Lab* (2012); titlurile, autorii și anii sunt dați din memorie.
 - Anul primei ediții a cărții *Groundbreakers* (fișa consultată indică 2015).
 - Regula TikTok din 2019 care interzice reclamele politice.
-- Pledoaria de vinovăție a Binance în SUA, din noiembrie 2023.
 - Lipsa votului anticipat și a votului prin corespondență la alegerile locale din România.
 - Formularea exactă a lui Travis Kalanick din 2014 despre expansiunea Uber ca „campanie politică”.
-- Studiile Darr și Levendusky și Enos și Hersh, descrise mai sus.
+- Studiile Darr și Levendusky și Enos și Hersh, descrise mai sus; cifra exactă din studiul lui Masket.
+- Cifrele: 37 de birouri în Iowa, 3.600 de „Organizing Fellows”, 1,7 milioane de donatori în iunie 2008, 700 de birouri Obama contra 400 McCain, comparația „de opt ori” din *Groundbreakers*, bugetul DCCC de 95 de milioane.
+- Citatele din episodul Uber de la New York („political contributions”, „ugly and disingenuous”) și timpul de 25 de minute; formula „It was stupid and snarky”; citatul Davidsen din 2015.
+- Titlul exact al eseului din The New York Times din ianuarie 2026.
 
 ## Materialele echipei folosite pentru verificare
 
@@ -185,3 +187,9 @@ Limitele cercetării:
 - `campanie-2028/02-campanii-prezidentiale-sua/surse.md` — studiile Enos și Fowler, Kalla și Broockman.
 - `campanie-2028/03-psihologia-persuasiunii/surse.md`, `04-mesaj-narativ-brand/surse.md` și `07-teren-gotv-voluntari/surse.md` — Nickerson și Rogers, Ganz, Siroker, experimentul din New Haven, Legea 115/2015.
 - `campanie-2028/01-masterminds/aprofundare.md` — contextul echipei de agenți.
+
+## Notă de verificare
+
+- Data: 10 decembrie 2026. Au fost verificate 42 de afirmații din dosar, cu pagini citite direct (căutarea web era epuizată, așa că s-au citit doar surse cunoscute): fișele Penguin Random House, Miller Center, Salon/Portfolio, Lizza, Scheiber, Crooked Media, MIT Technology Review, ICIJ, CNBC, Fortune, PBS, Digi24, Snoop, Spotmedia, Harvard Crimson, Singju Post, FactCheck.org, Route Fifty, Kirkus, Publishers Weekly, AP/KOMO și altele.
+- Corecturi principale: amenda FEC (circa 1.300 de donații, peste 1,8 milioane de dolari); citatul atribuit lui Carson despre statele cu caucus, care nu apare în surse, a fost înlocuit; regula „cercului închis” nu e un citat al lui Rove; citatul Elmendorf vine din Chicago Tribune; Kirkus descrie rezultatul din 2016, nu o realegere; ora mesajului despre Biden (circa 3 dimineața, presa pe la 1); eseul NYT datat la mijlocul lui ianuarie 2026, nu 22 ianuarie; amenda din Chicago (vot unanim, contact din noiembrie 2015); citatul „shots on goal” corectat (ținta de 70–75 de milioane de voturi din cartea din 2020 a fost confirmată de Kirkus); linkurile Edison, moarte, transformate în text.
+- Îndoieli rămase: cifrele și citatele marcate „neverificat” (lista de mai sus), efectul exact din Masket, Darr–Levendusky și Enos–Hersh, precum și statutul legii pentru alegerea primarilor în două tururi la Camera Deputaților.

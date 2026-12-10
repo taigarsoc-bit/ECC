@@ -9,7 +9,7 @@ Nucleul pe care agentul digital îl încarcă primul. Detaliile, cazurile și su
 3. **Steaua polară nu sunt aprecierile,** ci oamenii din localitate care au ales să primească mesajele voastre (canal WhatsApp, newsletter, SMS cu acord) și voluntarii activi.
 4. **Digitalul câștigă alegeri locale prin organizare, mobilizare și media câștigată.** Efectele de persuasiune ale reclamelor și contactelor sunt mici în medie [dovedit experimental]; presiunea socială dintre prieteni crește prezența [dovedit experimental].
 5. **Tot ce plătește sau produce campania se marchează:** „material publicitar politic”, cine a comandat, sursele legale ale banilor, codul mandatarului financiar de la AEP (standardul aplicat de BEC în 2025), plus eticheta și nota de transparență TTPA pentru reclamele plătite. Toate plățile trec prin mandatar.
-6. **Creatorii locali:** invitații editoriale neplătite ✅; colaborări plătite doar declarate, cu aviz juridic și verificarea politicii platformei ⚠️; plăți ascunse ⛔, adică exact mecanismul care a dus la anularea alegerilor din 2024.
+6. **Creatorii locali:** invitații editoriale neplătite ✅; colaborări plătite doar declarate, cu aviz juridic și verificarea politicii platformei ⚠️; plăți ascunse ⛔, unul dintre mecanismele invocate la anularea alegerilor din 2024. TikTok interzice oricum plata creatorilor pentru conținut politic.
 7. **Inteligența artificială:** ✅ în culise (ciorne, subtitrare, traducere, analiză de date publice); ⚠️ în conținut vizibil, cu etichetă (AI Act, art. 50, aplicabil din 2 august 2026); ⛔ deepfake-uri, personaje sintetice, boți. IA folosită pentru a influența votul poate fi sistem cu risc ridicat din 2 decembrie 2027.
 8. **Monitorizare zilnică, răspuns în 1–3 ore, prebunking.** România 2024–2025 a avut rețele de zeci de mii de conturi, pagini anonime de atac redenumite în aceeași zi, influenceri plătiți nedeclarați și deepfake-uri.
 9. **Ritm pe faze și tăcere totală de sâmbătă de la 7:00.** Campania pentru locale durează 30 de zile și se încheie sâmbătă la 7:00 (Legea 115/2015, art. 64).
@@ -28,7 +28,7 @@ Nucleul pe care agentul digital îl încarcă primul. Detaliile, cazurile și su
 - **Simboluri proprii și unice.** Un hashtag și un slogan care nu pot fi deturnate; fără sigle, mascote sau muzică protejate.
 - **Testați, nu ghiciți.** Două hook-uri pentru același mesaj, subiecte de newsletter testate, jurnal de experimente.
 - **Răspunsul la deepfake se pregătește înainte ca deepfake-ul să existe.**
-- **Regulile se reverifică** la începutul precampaniei: OUG 1/2025, hotărârea AEP pentru 2028, deciziile birourilor electorale, autoritatea TTPA, politicile platformelor.
+- **Regulile se reverifică** la începutul precampaniei: OUG 1/2025, hotărârea AEP pentru 2028, deciziile birourilor electorale, autoritatea TTPA, ghidul DSA revizuit pentru alegeri, politicile platformelor și numărul de tururi (Senatul a respins în iunie 2026 alegerea primarilor în două tururi; votul final nu a fost găsit).
 
 ## Playbook-uri pas cu pas
 
@@ -90,13 +90,13 @@ Nucleul pe care agentul digital îl încarcă primul. Detaliile, cazurile și su
 1. 0–15 minute: capturi cu dată și link, arhivare (Wayback Machine sau archive.today).
 2. 15–60 de minute: verificare și evaluare (cât s-a răspândit, unde, cine distribuie).
 3. 1–3 ore: clip de 30 de secunde al candidatului, cu dovada; postare fixată; mesaj pe canalul WhatsApp; un singur link de referință pentru voluntari.
-4. 3–24 de ore: sesizare pe platformă (DSA, art. 16), la biroul electoral, la ANCOM dacă platforma nu reacționează, la poliție dacă e infracțiune.
+4. 3–24 de ore: sesizare pe platformă (DSA, art. 16), la biroul electoral, la ANCOM prin formularul DSA dacă platforma nu reacționează, la poliție dacă e infracțiune; păstrați capturile fiecărei sesizări.
 5. Spuneți adevărul înaintea falsului; nu repetați falsul în titlu.
 
 ### P8. Monitorizarea și sesizarea rețelelor neautentice ✅
 
 1. Zilnic, 30–60 de minute: numele candidaților, temele locale, grupurile locale (ca membri reali, fără colectarea datelor despre persoane), TikTok-ul local, canalele Telegram locale, Meta Ad Library.
-2. Semnale: pagini noi sau redenumite simultan, aceleași date de plătitor, conturi fără istoric, comentarii identice în rafală, hashtaguri apărute brusc la conturi de divertisment, „publicații” fără redacție.
+2. Semnale: pagini noi sau redenumite simultan, aceleași date de plătitor, conturi fără istoric sau conturi vechi reactivate brusc, comentarii identice în rafală, hashtaguri apărute brusc la conturi de divertisment, „publicații” fără redacție, același personaj pe mai multe platforme.
 3. Dosar de probe: capturi, linkuri, date, arhive.
 4. Sesizări: platforma, biroul electoral de circumscripție, AEP (finanțare și marcaj), ANCOM, presa locală cu dovezi.
 
@@ -157,6 +157,7 @@ Conturi false, pagini paravan, boți, cumpărare de aprecieri sau comentarii; in
 - [ ] Programul ultimelor postări se termină vineri seara.
 - [ ] Mesajul final și ultimul live sunt filmate din timp.
 - [ ] Răspunsurile la falsurile previzibile sunt pregătite.
+- [ ] Niciun sondaj publicat în ultimele 48 de ore dinaintea zilei votului.
 - [ ] De sâmbătă de la 7:00: nimic nou, niciun live, nicio promovare.
 - [ ] Duminică: nimic partizan; doar mesaje civice neutre, după verificarea deciziilor biroului electoral.
 - [ ] Niciun fel de fotografie a buletinului de vot.
@@ -196,7 +197,7 @@ Conturi false, pagini paravan, boți, cumpărare de aprecieri sau comentarii; in
 | Sector al Capitalei | conținut pe cartiere, grupuri de cartier, TikTok, Instagram, Facebook | 2 clipuri pe zi, live de 2 ori pe săptămână | 3–6 oameni | abonament și un om dedicat |
 | București, primar general | toate platformele, televiziuni, podcasturi, creatori | mai multe conturi, zilnic | 8–15 oameni | instrument profesional, răspuns rapid permanent |
 
-Repere numerice: Bucureștiul avea 1.807.213 alegători înscriși la parțialele din 7 decembrie 2025, cu prezență de 32,64%; la localele din iunie 2024, prezența a fost 49,95%. La o prezență de o treime, decide baza mobilizată.
+Repere numerice: Bucureștiul avea 1.807.213 alegători înscriși la parțiala din 7 decembrie 2025, cu prezență de 32,64%; la localele din 9 iunie 2024, prezența a fost 41,31% în București și circa 50% la nivel național (43% în urban, 59% în rural). La o prezență de o treime, decide baza mobilizată.
 
 ### Contracandidat sau primar în funcție
 
@@ -209,6 +210,7 @@ Repere numerice: Bucureștiul avea 1.807.213 alegători înscriși la parțialel
 - Publicul adult de pe TikTok este majoritar feminin (58,3%): temele de familie, prețuri și școli au public acolo.
 - În comunele cu minorități, materiale în limba comunității, verificate de vorbitori nativi.
 - Practica BEC din 2025: susținătorii care postează „preponderent și repetitiv” pot fi tratați drept actori politici obligați să marcheze. Voluntarii distribuie postările oficiale marcate și scriu din când în când cu cuvintele lor.
+- Primarul se alege într-un singur tur în legislația în vigoare la data cercetării: mobilizarea se construiește pentru unica zi de vot.
 
 ## Reguli de decizie pentru agent
 
@@ -226,6 +228,7 @@ Repere numerice: Bucureștiul avea 1.807.213 alegători înscriși la parțialel
 - **Dacă** un administrator de grup oferă promovare contra cost → tratează ca publicitate politică marcată prin mandatar sau renunță.
 - **Dacă** un material plătit nu poate primi toate elementele de marcaj → nu îl publica.
 - **Dacă** detectezi pagini anonime de atac → dosar de probe, Meta Ad Library, sesizare la platformă, la biroul electoral și la AEP, informarea presei locale cu dovezi.
+- **Dacă** campania primește anonim un material compromițător despre un adversar → nu îl publica fără verificare tehnică și aviz juridic; un fals preluat devine problema campaniei (fotografiile contestate din mai 2025).
 - **Dacă** biroul electoral cere înlăturarea unui material propriu → conformează-te, corectează marcajul și contestă în instanță doar cu aviz juridic.
 - **Dacă** e sâmbătă după 7:00 sau duminică → nu publica nimic partizan.
 - **Dacă** regulile pentru 2028 (OUG 1/2025, hotărârea AEP, autoritatea TTPA) nu au fost reverificate → semnalează riscul și cere verificarea înainte de primul material plătit.

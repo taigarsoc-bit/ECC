@@ -14,20 +14,20 @@ Convenții:
 
 ### 1.1 Ce arată cercetarea
 
-- **Efectul unui singur mesaj este mic, dar mai mare în cursele cu informație puțină.** O arhivă de 146 de experimente ale campaniilor americane pe platforma Swayable (617 reclame, peste 500.000 de respondenți) arată un efect mediu imediat de 2,3 puncte procentuale în cursele de sub nivelul prezidențial din 2018, de 1,2 în cele din 2020 și de 0,8 în cursa prezidențială din 2020 (Hewitt și colegii, American Political Science Review, 2024). Cursa de primar seamănă cu primele: alegătorii știu puțin despre candidați. [dovedit experimental]
+- **Efectul unui singur mesaj este mic, dar mai mare în cursele cu informație puțină.** O arhivă de 146 de experimente ale campaniilor americane pe platforma Swayable (617 reclame ale 51 de campanii, peste 500.000 de respondenți) arată un efect mediu imediat de 2,3 puncte procentuale în cursele de sub nivelul prezidențial din 2018, de 1,2 în cele din 2020 și de 0,8 în cursa prezidențială din 2020 (Hewitt și colegii, American Political Science Review, 2024). Cursa de primar seamănă cu primele: alegătorii știu puțin despre candidați. [dovedit experimental]
 - **Diferența dintre un mesaj bun și unul mediu este reală.** În aceeași arhivă, o reclamă e frecvent cu circa 50% mai convingătoare sau mai puțin convingătoare decât media; într-o cursă strânsă, varianta mai bună poate decide. [dovedit experimental]
 - **Teoriile despre „ce funcționează” prezic slab.** Tonul negativ, faptele noi, apelul la emoții, mărturiile: nicio rețetă nu a prezis constant care reclamă convinge, iar „ce merge” s-a schimbat de la un ciclu electoral la altul. Scrie după principii, dar alege între variante prin test. [dovedit experimental]
 - **În cursele polarizate, cu miză mare, reclamele mișcă foarte puțin.** 59 de experimente din 2016 (49 de reclame, 34.000 de participanți) au găsit efecte mici indiferent de context, mesaj, emițător sau receptor (Coppock, Hill și Vavreck, Science Advances, 2020). [dovedit experimental]
 - **Cadrele puternice bat cadrele slabe repetate.** Când oamenii aud cadrele ambelor tabere, cel puternic câștigă chiar dacă cel slab e repetat, iar două cadre puternice opuse tind să se anuleze (Chong și Druckman, APSR, 2007). Repetiția ajută doar un mesaj deja bun. [dovedit experimental]
 - **Emoția conduce, argumentul susține.** Drew Westen (The Political Brain, 2007) argumentează că alegătorii decid mai ales după sentimentele față de candidat și partid; studiile de imagistică pe care se sprijină sunt mici. [consens practicieni; detaliile neurologice: contestat]
 - **Poveștile conving prin „transportare”.** Cine este absorbit de o poveste contraargumentează mai puțin (Green și Brock, 2000); meta-analiza lui Braddock și Dillard (2016) confirmă efectul narațiunilor asupra convingerilor, atitudinilor, intențiilor și comportamentelor. [dovedit experimental]
-- **Notorietatea numelui poate ajuta în cursele cu informație puțină.** La Kam și Zechmeister (American Journal of Political Science, 2013), simpla expunere la nume a crescut sprijinul, dar efectul a dispărut în fața unui indiciu mai puternic, precum calitatea de titular; o replicare din 2025 a găsit puțin sprijin pentru ipoteză. [contestat]
+- **Notorietatea numelui poate ajuta în cursele cu informație puțină.** La Kam și Zechmeister (American Journal of Political Science, 2013), simpla expunere la nume a crescut sprijinul, dar efectul a dispărut în fața unui indiciu mai puternic, precum calitatea de titular; o replicare din 2025 ar fi găsit puțin sprijin pentru ipoteză (neverificat: replicarea nu a fost citită). [contestat]
 - **Afișele cu numele mută puțin, dar măsurabil.** Patru experimente de teren cu panouri de curte, dintre care unul pentru un candidat la primărie, au găsit cumulat un câștig mic, pe care rezumatele secundare îl estimează la puțin peste un punct procentual (Green și colegii, Electoral Studies, 2016). [dovedit experimental]
 - **Fața contează.** Judecăți de competență formate după o secundă de privit fotografiile candidaților au prezis câștigătorul în 68,8% dintre cursele pentru Senatul SUA din 2004 (Todorov și colegii, Science, 2005). Fotografia oficială a candidatului este o decizie strategică, nu cosmetică. [dovedit experimental]
 
 ### 1.2 Ce înseamnă asta pentru o cursă de primar în România
 
-- Primarul se alege acum într-un singur tur: câștigă cine are cele mai multe voturi. Câștigătorii marilor curse recente au avut între 36% și 48%: Ciprian Ciucu, București, 7 decembrie 2025, 36,16%; Nicușor Dan, București, 2020, 42,82%; Nicușor Dan, 2024, circa 47–48%. Nu ai nevoie de toți alegătorii, ci de cel mai mare bloc coerent, plus votul util al celor care vor să oprească pe altcineva.
+- Primarul se alege acum într-un singur tur: câștigă cine are cele mai multe voturi. Câștigătorii marilor curse recente au avut între 36% și 48%: Ciprian Ciucu, București, 7 decembrie 2025, 36,16%; Nicușor Dan, București, 2020, 42,81%; Nicușor Dan, 2024, 47,94%. Nu ai nevoie de toți alegătorii, ci de cel mai mare bloc coerent, plus votul util al celor care vor să oprească pe altcineva.
 - Mesajul convertește rar adversari. Face trei lucruri: îl definește pe candidat înaintea adversarului, le dă susținătorilor cuvintele cu care să-l apere și le dă indecișilor un motiv simplu să aleagă.
 - Pentru că efectele sunt mici și greu de prezis, câștigă campania cu un mesaj clar și consecvent, testat ieftin înainte de tipar și repetat disciplinat.
 
@@ -103,7 +103,7 @@ Cazuri românești care se potrivesc logicii (interpretarea noastră): după man
 
 ### 2.6 Lynn Vavreck: campanii clarificatoare și campanii insurgente
 
-În The Message Matters (Princeton University Press, 2009), Vavreck analizează alegerile prezidențiale americane din 1952–2000. Candidatul favorizat de economie (titularul când economia crește, challengerul când stagnează) trebuie să ducă o campanie „clarificatoare”: să vorbească aproape numai despre economie și să clarifice cine merită meritul sau vina. Candidatul defavorizat trebuie să ducă o campanie „insurgentă” și să mute discuția pe altă temă. În perioada studiată, 9 din 13 campanii clarificatoare au câștigat; insurgenții au câștigat de 4 ori. [analiză istorică, eșantion mic]
+În The Message Matters (Princeton University Press, 2009), Vavreck analizează alegerile prezidențiale americane din 1952–2000. Candidatul favorizat de economie (titularul când economia crește, challengerul când stagnează) trebuie să ducă o campanie „clarificatoare”: să vorbească aproape numai despre economie și să clarifice cine merită meritul sau vina. Candidatul defavorizat trebuie să ducă o campanie „insurgentă” și să mute discuția pe altă temă. În perioada studiată, majoritatea candidaților care au dus campanii clarificatoare au câștigat (raportul exact, „9 din 13”, este neverificat). [analiză istorică, eșantion mic]
 
 Tema insurgentă bună, în rezumatul nostru: majoritatea alegătorilor sunt de partea ta, iar adversarul nu te poate copia, pentru că e legat de angajamentele, voturile sau imaginea lui anterioară.
 
@@ -189,7 +189,7 @@ Chip și Dan Heath (Made to Stick, 2007) descriu șase trăsături ale ideilor m
 Marshall Ganz, organizator în mișcarea pentru drepturi civile și profesor la Harvard Kennedy School, a proiectat trainingurile „Camp Obama” din vara lui 2007 (week-enduri de trei zile), în care voluntarii învățau să-și spună povestea, nu să recite puncte de discurs. Cadrul este descris în capitolul „Public Narrative, Collective Action, and Power” (2011):
 
 - **Structura oricărei povești**: o provocare îl pune pe protagonist în fața unei alegeri, alegerea duce la un rezultat, iar rezultatul conține o morală.
-- **Povestea mea (story of self)**: valorile care te-au chemat să conduci, spuse prin momente concrete de alegere. Ganz: „If we don't author our story, others will” („Dacă nu ne scriem noi povestea, o vor scrie alții”).
+- **Povestea mea (story of self)**: valorile care te-au chemat să conduci, spuse prin momente concrete de alegere. Dacă nu îți spui tu povestea, o vor spune adversarii.
 - **Povestea noastră (story of us)**: valorile și experiențele comune ale celor pe care vrei să-i mobilizezi.
 - **Povestea lui „acum” (story of now)**: provocarea urgentă la adresa acestor valori, alegerea care trebuie făcută acum și speranța unui rezultat credibil.
 
@@ -239,7 +239,7 @@ Un rând juridic: afirmațiile factuale false despre o persoană pot aduce proce
 
 Cazuri:
 
-- **„Matematică, nu usturoi” (București, 2024).** Panourile echipei lui Nicușor Dan ironizau un adversar, Cristian Popescu Piedone, care promova usturoiul. Piedone a întors mesajul într-o temă de clasă („Sunt omul ce vorbește în limbajul celor mulți, mănâncă parizer și usturoi”), iar Dan a spus ulterior că n-ar mai lansa mesajul, deși a câștigat la mare distanță. Lecția: contrastul care sună a dispreț poate fi întors de adversar în „elita contra noi”. [anecdotic]
+- **„Matematică, nu usturoi” (București, 2024).** Panourile echipei lui Nicușor Dan ironizau un adversar, Cristian Popescu Piedone, care promova usturoiul. Piedone a întors mesajul într-o temă de clasă (s-a prezentat drept omul care mănâncă în continuare parizer și usturoi, spre deosebire de Dan, care „pune matematica înaintea usturoiului”, după Spotmedia), iar Dan a spus ulterior că n-ar mai lansa mesajul, deși a câștigat la mare distanță. Lecția: contrastul care sună a dispreț poate fi întors de adversar în „elita contra noi”. [anecdotic]
 - **Mamdani (New York, 2025)**: „dușmanul” a fost costul vieții, nu o persoană, făcut concret prin patru promisiuni (înghețarea chiriilor reglementate, autobuze rapide și gratuite, creșe universale, magazine alimentare municipale). A rămas pe tema accesibilității toată campania și a câștigat cu circa 50% contra 42% pentru Andrew Cuomo (CBS News). [anecdotic]
 
 ### 3.5 Narative locale care au funcționat
@@ -249,7 +249,7 @@ Cazuri:
 | Stagnare contra reînnoire | „Am stat pe loc; putem merge înainte” | Challenger | Clinton 1992 („change vs. more of the same”) | Pare simplă negație dacă nu are plan |
 | Orașul care poate | „Alții au reușit; noi putem mai mult” | Ambii | Oradea ca reper național; „Plán Bratislava” (Matúš Vallo, 2018) | Promisiuni grandioase fără bani |
 | Administratorul cinstit | „Fapte, nu vorbe; banii la vedere” | Titular cu bilanț sau challenger cu carieră solidă | Klaus Iohannis 2014, după Sibiu; Ilie Bolojan la Oradea | Pare rece; cere dovezi cifrate |
-| Outsiderul care repară | „Nu sunt din sistem, de aceea pot repara” | Challenger nou | Dominic Fritz, Timișoara 2020 (peste 50%, contra titularului sub 30%); Zohran Mamdani, New York 2025 | Acuzația de lipsă de experiență |
+| Outsiderul care repară | „Nu sunt din sistem, de aceea pot repara” | Challenger nou | Dominic Fritz, Timișoara 2020 (53,24%, contra 29,87% pentru titularul Nicolae Robu); Zohran Mamdani, New York 2025 | Acuzația de lipsă de experiență |
 | Ordine și normalitate | „Un oraș care funcționează, fără circ” | Ambii | „România normală” (2019); „Normalitate” (Dan, 2024); „Bucureștiul pus la punct” (Ciucu, 2025) | Uzura cuvântului „normalitate” |
 | Protectorul celor mulți | „Primăria pentru oamenii obișnuiți, nu pentru băieții deștepți” | Ambii, mai ales în comunități cu venituri mici | Mamdani (accesibilitate); Piedone („limbajul celor mulți”) | Populism fără acoperire financiară |
 | Continuitatea care termină | „Ce am început, termin” | Titular | Formula clasică „nu schimbi calul în mijlocul râului” | Pare aroganță dacă bilanțul e slab |
@@ -313,11 +313,11 @@ Sloganul este eticheta mesajului, nu mesajul. Funcțiile lui: rezumă alegerea p
 
 | Slogan | Candidat, localitate, an | Rezultat | Lecția |
 | --- | --- | --- | --- |
-| „Împreună construim Noul București” | Nicușor Dan, București, 2020 | Câștig (42,82%) | Construcție și coaliție; după un mandat al adversarului |
-| „FIREA Oamenilor” (Forță, Iubire, Realitate, Eficiență, Adevăr Oamenilor) | Gabriela Firea, București, 2020 | Înfrângere | Acronim forțat, greu de explicat; afișe fără sigla PSD |
-| „Normalitate” și „Matematică, nu usturoi” | Nicușor Dan, București, 2024 | Câștig (circa 47–48%) | Primul a sintetizat brandul; al doilea a fost întors de adversar (vezi 3.4) |
-| „Pentru București, orașul dorit de oameni” | Gabriela Firea, 2024 | Locul doi (circa 22%) | Lung și generic |
-| „Plan, echipă, rezultate” | Sebastian Burduja, 2024 | Sub 10% | Tricolon corect, dar fără conflict și fără povestea candidatului |
+| „Împreună construim Noul București” | Nicușor Dan, București, 2020 | Câștig (42,81%, contra 37,97% pentru Gabriela Firea) | Construcție și coaliție; după un mandat al adversarului |
+| „FIREA Oamenilor” (Forță, Iubire, Realitate, Eficiență, Adevăr Oamenilor) | Gabriela Firea, București, 2020 | Înfrângere | Acronim forțat, greu de explicat |
+| „Normalitate” și „Matematică, nu usturoi” | Nicușor Dan, București, 2024 | Câștig (47,94%) | Primul a sintetizat brandul; al doilea a fost întors de adversar (vezi 3.4) |
+| „Pentru București, orașul dorit de oameni” | Gabriela Firea, 2024 | Locul doi (22,17%) | Lung și generic |
+| „Plan, echipă, rezultate” | Sebastian Burduja, 2024 | Locul patru (7,79%) | Tricolon corect, dar fără conflict și fără povestea candidatului |
 | „Rezultate, nu scuze!” | Candidata AUR, Sectorul 1, 2024 | Înfrângere | Antiteză bună pentru un challenger, fără notorietate în spate |
 | „Urlați Împreună!” | Candidatul PSD, Urlați, 2024 | Ironizat online | Dublu sens neobservat: testează sloganul cu voce tare, în fața străinilor |
 | „Bucureștiul pus la punct” | Ciprian Ciucu, București, 2025 | Câștig (36,16%) | Expresie colocvială, promisiune de ordine, ușor de vizualizat |
@@ -326,8 +326,8 @@ Sloganul este eticheta mesajului, nu mesajul. Funcțiile lui: rezumă alegerea p
 
 | Slogan sau mesaj | Candidat, oraș, an | Lecția |
 | --- | --- | --- |
-| „A Mayor for All Londoners” | Sadiq Khan, Londra, 2016 | Mesaj de unitate într-o campanie în care adversarul îl prezenta ca radical; a obținut 1.148.716 voturi de prima preferință, record la acea dată |
-| „Plán Bratislava” | Matúš Vallo, Bratislava, 2018 | Planul de circa 300 de pagini, scris cu peste 70 de experți, a devenit dovada și brandul |
+| „A Mayor for All Londoners” | Sadiq Khan, Londra, 2016 | Mesaj de unitate într-o campanie în care adversarul îl prezenta ca radical; a obținut 1.148.716 voturi de primă preferință (44,2%), descrise de presa vremii drept cel mai mare mandat personal din istoria politică britanică |
+| „Plán Bratislava” | Matúš Vallo, Bratislava, 2018 | Planul detaliat (circa 300 de pagini și peste 70 de experți, cifre neverificate în această sesiune) a devenit dovada și brandul |
 | „Paris en commun” (numele listei) și „orașul de un sfert de oră” | Anne Hidalgo, Paris, 2020 | O idee mare, vizualizabilă: tot ce-ți trebuie la 15 minute de casă |
 | „Freeze the rent”, „fast and free buses” | Zohran Mamdani, New York, 2025 | Promisiuni concrete care fac vizibilă tema abstractă a accesibilității |
 | „La force tranquille” | François Mitterrand, Franța, 1981 (prezidențiale) | Challenger care liniștește: schimbare fără frică |
@@ -423,10 +423,10 @@ Scară: în comune, notorietatea se construiește la ușă, la evenimente și pr
 
 Cazuri de referință:
 
-- **Obama 2008.** Sigla cu „O” în formă de soare care răsare, proiectată de echipa lui Sol Sender, care a descris-o ca „a rising sun and a new day”, a debutat la lansarea candidaturii, pe 10 februarie 2007, la Springfield. Campania a folosit consecvent fontul Gotham (Tobias Frere-Jones, 2000) pe toate materialele. Lecția: un sistem vizual coerent, aplicat disciplinat, face ca fiecare material să le întărească pe celelalte. [consens practicieni]
+- **Obama 2008.** Sigla cu „O” în formă de soare care răsare, proiectată de firma Sender LLC din Chicago (echipă condusă de Sol Sender), gândită ca un soare care răsare peste orizont, semn al unei zile noi, a debutat la lansarea candidaturii, pe 10 februarie 2007, la Springfield. Campania a folosit consecvent fontul Gotham (Tobias Frere-Jones, 2000) pe toate materialele. Lecția: un sistem vizual coerent, aplicat disciplinat, face ca fiecare material să le întărească pe celelalte. [consens practicieni]
 - **Afișul „Hope” al lui Shepard Fairey (2008).** Lucrare independentă preluată de campanie, făcută după o fotografie din 2006 a lui Mannie Garcia pentru Associated Press. Litigiul cu AP s-a încheiat prin înțelegere în 2011, iar în 2012 Fairey, care pledase vinovat pentru sfidarea instanței (distrugere și fabricare de probe), a fost condamnat la doi ani de probațiune, 25.000 de dolari amendă și 300 de ore de muncă în folosul comunității. Lecția: drepturile asupra imaginilor se clarifică din prima zi. ✅ fotografii proprii sau licențiate; ⚠️ creații ale susținătorilor, verificate înainte de preluare; ⛔ imagini folosite fără drept.
 - **Șapca roșie „Make America Great Again”.** Reagan folosise „Let's Make America Great Again” în 1980; Trump a depus cererea de înregistrare a mărcii în noiembrie 2012. Șapca a transformat sloganul într-un obiect de identitate. Lecția: un obiect simplu, ieftin și purtabil poate fi cel mai puternic material; o copie însă se vede de departe (șepcile „România pe primul loc” ale lui Victor Ponta, 2025).
-- **România.** În 2020, Gabriela Firea și Daniel Tudorache au folosit afișe fără sigla PSD, semn că brandul de partid era văzut ca o povară în București; în 2024, candidatul AUR la Primăria Capitalei, Mihai Enache, a folosit afișe doar cu numele, sigla și un cod QR. ⚠️ Ascunderea partidului poate fi denunțată de adversari, iar afișul fără mesaj lasă definirea candidatului pe seama altora.
+- **România.** În 2020, potrivit relatărilor din presă, unii candidați PSD din București au redus sau au scos sigla partidului de pe afișe (neverificat în această sesiune); în 2024, candidatul AUR la Primăria Capitalei, Mihai Enache, a folosit afișe doar cu numele, sigla și un cod QR. ⚠️ Ascunderea partidului poate fi denunțată de adversari, iar afișul fără mesaj lasă definirea candidatului pe seama altora.
 
 Specificații practice:
 
@@ -492,7 +492,7 @@ Alan H. Monroe, profesor la Purdue, a sintetizat în anii 1930 o structură în 
 
 ### 6.4 Lecțiile marilor autori de discursuri
 
-- **Peggy Noonan** a scris pentru Ronald Reagan discursul după explozia navetei Challenger (28 ianuarie 1986), încheiat cu versuri din poemul „High Flight”, și „The Boys of Pointe du Hoc” (6 iunie 1984), iar pentru George H. W. Bush discursul de acceptare din 1988, cu „a thousand points of light” și „Read my lips: no new taxes”. În Simply Speaking (1998; ediția broșată: On Speaking Well) recomandă discursuri scurte (cel mult în jur de 20 de minute), text scris integral și citit cu voce tare: „The most moving thing in a speech is its logic” („Cel mai emoționant lucru într-un discurs este logica lui”). Paradoxul carierei ei: cea mai memorabilă replică a devenit și cea mai costisitoare promisiune.
+- **Peggy Noonan** a scris pentru Ronald Reagan discursul după explozia navetei Challenger (28 ianuarie 1986), încheiat cu versuri din poemul „High Flight”, și „The Boys of Pointe du Hoc” (6 iunie 1984), iar pentru George H. W. Bush discursul de acceptare din 1988, cu „a thousand points of light” și „Read my lips: no new taxes”. În Simply Speaking (1998; ediția broșată: On Speaking Well) recomandă discursuri scurte (cel mult în jur de 20 de minute), text scris integral și citit cu voce tare: „The most moving thing in a speech is always its logic” („Cel mai emoționant lucru într-un discurs este întotdeauna logica lui”, citat după recenzia Salon din 1998). Paradoxul carierei ei: cea mai memorabilă replică a devenit și cea mai costisitoare promisiune.
 - **Ted Sorensen**, autorul de discursuri al lui John F. Kennedy, a formulat în memoriile Counselor (2008) șase reguli, citate aici după un extras publicat online (rezumatul nostru): concizie, cuvinte alese ca instrumente de precizie, organizare care simplifică și subliniază, figuri de stil doar pentru memorare, limbaj înalt dar nu grandios, substanța înaintea efectelor. [citat secundar; verifică în carte înainte de publicare]
 - **Jon Favreau**, autorul principal de discursuri al lui Barack Obama (inclusiv „Yes We Can”, New Hampshire, ianuarie 2008), nota tot ce spunea Obama în discuțiile lor, apoi reconstruia textul. La o conferință Ragan din 2014, primul lui sfat a fost „Remember that the story is more important than the words” („Povestea e mai importantă decât cuvintele”); la plecarea de la Casa Albă, în 2013, spunea că discursurile nu sunt o colecție de replici de aplauze și de fraze de televiziune.
 
@@ -536,7 +536,7 @@ Tehnica:
 
 - **Fișa de puncte de discurs** are cinci rânduri: mesajul zilei, dovada, contrastul, puntea de întoarcere, cererea. Se trimite la 8:30 tuturor celor care vorbesc în numele campaniei.
 - **Un singur mesaj pe zi, o temă pe săptămână** (exemplu de săptămână în grila de mai jos).
-- **Fraze de 8–10 secunde.** Daniel Hallin (Journal of Communication, 1992) a arătat că fragmentul mediu de declarație al unui candidat la știrile serii din SUA a scăzut de la 43 de secunde în 1968 la circa 9 secunde în 1988. Ce nu încape în 9 secunde va fi tăiat de altcineva.
+- **Fraze de 8–10 secunde.** Daniel Hallin (Journal of Communication, 1992) a arătat că fragmentul mediu de declarație al unui candidat la știrile serii din SUA a scăzut de la peste 40 de secunde în 1968 la sub 10 secunde în 1988 (Hallin, în „Sound Bite Democracy”, Wilson Quarterly, 1992: media din 1988 a fost de 8,9 secunde). Ce nu încape în 9 secunde va fi tăiat de altcineva.
 
 ### 7.2 Grila (Alastair Campbell)
 
@@ -568,7 +568,7 @@ Reguli: grila se face cu două săptămâni înainte și se ajustează zilnic; c
 - **Punți utile:** „Întrebarea reală este...”, „Ce văd oamenii pe stradă e...”, „Să vă dau un exemplu din cartierul X...”.
 - **Sandvișul adevărului** pentru minciuni: adevărul, falsul pe scurt fără formularea adversarului, adevărul din nou.
 - **Inocularea:** avertizează-ți susținătorii înaintea atacului previzibil și dă-le răspunsul („Vor spune că nu am experiență. Iată ce am construit.”). [dovedit experimental: teoria inoculării]
-- **Gafele care rup mesajul:** Mitt Romney și „47%” (cină privată, 2012); Hillary Clinton și „basket of deplorables” (2016); în București, în 2020, eticheta „panaramă” folosită de Nicușor Dan a fost preluată de Gabriela Firea ca „Je suis Panarama” și întoarsă împotriva autorului. Regula: niciun microfon nu e închis.
+- **Gafele care rup mesajul:** Mitt Romney și „47%” (cină privată, 2012); Hillary Clinton și „basket of deplorables” (2016); în București, în 2020, o etichetă ironică folosită de Nicușor Dan ar fi fost preluată și întoarsă de tabăra Gabrielei Firea (episod neverificat în această sesiune). Regula: niciun microfon nu e închis.
 
 ### 7.5 Calendarul mesajului pe faze
 
@@ -638,7 +638,7 @@ Tabelul operațional pe niveluri este în sinteza.md.
 
 ## 11. Contextul României în 2028 care schimbă mesajul
 
-- **Taxele locale.** Pachetul fiscal adoptat în 2025 a majorat de la 1 ianuarie 2026 valorile impozabile pentru clădiri (la Bacău, pentru o categorie, de la 1.492 la 2.677 de lei pe metru pătrat, circa 79%). În 2028, „plătim mai mult, primim la fel?” va fi întrebarea naturală a challengerului, iar titularul va trebui să arate ce se face cu banii. Majorarea a fost decisă la nivel național, dar alegătorii o simt la ghișeul primăriei.
+- **Taxele locale.** Pachetul fiscal adoptat în 2025 a majorat de la 1 ianuarie 2026 valorile impozabile pentru clădiri (pentru locuințele cu utilități, valoarea de referință națională a crescut de la 1.492 la 2.677 de lei pe metru pătrat, circa 79%, după Digi24). În 2028, „plătim mai mult, primim la fel?” va fi întrebarea naturală a challengerului, iar titularul va trebui să arate ce se face cu banii. Majorarea a fost decisă la nivel național, dar alegătorii o simt la ghișeul primăriei.
 - **Reducerile din administrația locală** anunțate în 2025 pot deveni temă pentru ambele tabere: „primărie mai suplă” sau „servicii mai lente”. Verifică forma finală aplicată.
 - **Fondurile europene.** PNRR s-a încheiat în 2026: titularii vor avea dovezi (proiecte terminate, documentate din timp) sau vulnerabilități (proiecte pierdute ori neterminate).
 - **Fără reclame politice plătite pe Meta și Google.** Mesajul circulă organic, prin presa locală, tipărituri, la ușă și prin rețelele de oameni; brandul vizual și frazele memorabile contează mai mult, pentru că nu poți „cumpăra” repetiția.

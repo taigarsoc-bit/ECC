@@ -27,7 +27,7 @@ Acesta este nucleul pe care agentul de mesaj îl încarcă primul. Detaliile, ca
 - **Testul vecinului.** Orice afirmație trebuie să poată fi repetată de un susținător vecinului său, împreună cu răspunsul la „de unde știi?”.
 - **Testul parodiei și al dublului sens** pentru orice slogan și titlu („Urlați Împreună!”, 2024).
 - **Testul disprețului.** Cum sună mesajul pentru cine nu ne votează? („Matematică, nu usturoi”, 2024, întors ca „elita contra oamenii simpli”.)
-- **Fraze de 8–10 secunde.** Fragmentul mediu citat la televiziune a ajuns la circa 9 secunde (Hallin, 1992).
+- **Fraze de 8–10 secunde.** Fragmentul mediu citat la știrile TV americane a scăzut sub 10 secunde până în 1988 (Hallin, 1992).
 - **Un ghid de brand pe o pagină**, aplicat de toți: culori, fonturi cu ș și ț corecte, fotografii aprobate, slogan, trei teme, cuvinte interzise.
 - **Arhetipul se alege, nu se anunță.** Unul principal, unul secundar, compatibile cu biografia.
 - **Nimic privat nu e privat.** Orice grup de mesagerie și orice cină pot deveni publice (Romney, „47%”, 2012).
@@ -178,7 +178,7 @@ Acesta este nucleul pe care agentul de mesaj îl încarcă primul. Detaliile, ca
 - **Bugete locale strânse.** Impozitele pe proprietate au crescut de la 1 ianuarie 2026, în multe localități cu zeci de procente, s-au anunțat reduceri de personal în administrația locală, iar PNRR s-a încheiat în 2026. Mesajul credibil în 2028 vorbește despre priorități și despre fiecare leu explicat; promisiunile fără sursă de bani vor fi taxate. [consens practicieni]
 - **Fără reclame politice pe Meta și Google.** ✅ Campania online înseamnă conținut organic, grupuri locale, transmisiuni live, newsletter și mesagerie doar cu consimțământ, plus presă locală, tipărituri și contact direct.
 - **Titular sau challenger.** Titularul face campanie clarificatoare (bilanț vizibil plus pasul următor); challengerul face campanie de remediu, pe o temă unde majoritatea e de partea lui. Cutiile Tully completate pentru ambele roluri sunt în aprofundare.md (12.1 și 12.2).
-- **Afilierea de partid.** Dacă partidul e impopular local, numele candidatului vine înaintea siglei (Firea, 2020, afișe fără sigla PSD); dacă partidul e un atu, sigla devine o dovadă.
+- **Afilierea de partid.** Dacă partidul e impopular local, numele candidatului vine înaintea siglei (practică întâlnită la alegerile locale din România); dacă partidul e un atu, sigla devine o dovadă.
 - **Comunitățile maghiare și satele componente.** Materialele în limba comunității și mesajele pe sat arată respect; în 2025 Elena Lasconi și-a prezentat sloganul și în maghiară.
 
 | Nivel | Ce cântărește cel mai mult | Mesaj și poveste | Slogan și vizual | Canale și discurs | Testare ieftină |

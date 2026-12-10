@@ -21,8 +21,8 @@ Convenții folosite:
 
 - Partidul cântărește mai puțin; candidatul, reputația lui și experiența directă cu primăria cântăresc mai mult. Situația seamănă cu primarele americane, unde efectele persuasive există.
 - Informația e puțină, așa că alegătorii folosesc scurtături: cine e omul, ce a făcut, cine îl recomandă, cum se poartă. Samuel Popkin (The Reasoning Voter, 1991) numește asta „raționalitate cu informații puține”.
-- Mulți decid târziu. La alegerile pentru Primăria Generală a Capitalei din 7 decembrie 2025, un sondaj-panel al Agenției de Rating Politic (879 de respondenți, 12–18 decembrie 2025) arată că peste o treime dintre votanți au decis în ultima săptămână și aproape 10% în ziua votului; doar puțin peste o treime aveau o opțiune clară înainte de campanie.
-- Participarea e scăzută: 32,64% la acele alegeri (câștigate de Ciprian Ciucu cu 36,16%). Când votează o treime din alegători, mobilizarea propriilor susținători valorează adesea mai mult decât convertirea adversarilor.
+- Mulți decid târziu. La alegerile pentru Primăria Generală a Capitalei din 7 decembrie 2025, un sondaj postelectoral al Agenției de Rating Politic (ARP; online, 879 de respondenți, 12–18 decembrie 2025) arată că peste o treime dintre votanți au decis în ultima săptămână și aproape 10% în ziua votului; doar puțin peste o treime aveau o opțiune clară înainte de campanie. Circa 40% dintre votanții câștigătorului au decis pe ultima sută de metri, iar peste un sfert dintre cei care voiau inițial să-l voteze pe Cătălin Drulă au ajuns la Ciucu (vot util). Criteriile dominante: experiența anterioară de primar și corectitudinea percepută.
+- Participarea e scăzută: circa 32,7% la acele alegeri (AEP: 32,71% la închiderea urnelor), câștigate de Ciprian Ciucu cu 36,16%. Când votează o treime din alegători, mobilizarea propriilor susținători valorează adesea mai mult decât convertirea adversarilor.
 - Votul e retrospectiv și uneori „orb”: Achen și Bartels (Democracy for Realists, 2016) arată că alegătorii penalizează titularul chiar pentru evenimente pe care nu le controlează și au memorie scurtă, de 6–12 luni.
 
 ### 1.3 Ce înseamnă pentru agent
@@ -70,7 +70,7 @@ Institutul (New York, 1937) a publicat lista pentru a educa publicul să recunoa
 ### 2.5 Școala de la Yale: sursa, efectul „sleeper”, mesajele cu două fețe, inocularea
 
 - **Hovland și Weiss (1951)**: același mesaj convinge mai mult, imediat, când vine de la o sursă credibilă; după câteva săptămâni diferența scade, pentru că sursa se uită și mesajul rămâne (efectul „sleeper”, adormit). Meta-analiza Kumkale și Albarracín (2004) arată că efectul apare doar în anumite condiții (argumente puternice, semnalul de neîncredere primit după mesaj). [dovedit experimental, condiționat] Implicația defensivă: un zvon de la o sursă dubioasă poate prinde cu întârziere, deci „nu-l crede nimeni” nu e o strategie.
-- **Hovland, Lumsdaine și Sheffield (1949)**, experimentele cu filmele „Why We Fight”: mesajele care prezintă ambele fețe convin mai mult publicului educat și celor inițial ostili. Meta-analiza O'Keefe (1999): mesajele bilaterale care resping contraargumentul bat mesajele unilaterale; cele care doar menționează contraargumentul, fără să-l respingă, sunt mai slabe. [dovedit experimental]
+- **Hovland, Lumsdaine și Sheffield (1949)**, experimentele cu filmele „Why We Fight”: mesajele care prezintă ambele fețe conving mai mult publicul educat și pe cei inițial ostili. Meta-analiza O'Keefe (1999): mesajele bilaterale care resping contraargumentul bat mesajele unilaterale; cele care doar menționează contraargumentul, fără să-l respingă, sunt mai slabe. [dovedit experimental]
 - **McGuire (anii 1960), teoria inoculării**: expunerea la o doză slabă dintr-un argument advers, împreună cu respingerea lui, crește rezistența la atacul viitor. Este baza „prebunking-ului” modern (secțiunea 7).
 
 ### 2.6 Judecata socială, disonanța, expunerea, repetiția
@@ -198,14 +198,14 @@ Mobilizarea (GOTV, „get out the vote”, adică scoaterea la vot a susținăto
 | Mesajul „sunteți studiat” | Același studiu | +2,5 pp | ⚠️ fals dacă nu e adevărat |
 | Istoricul de vot al propriei gospodării | Același studiu | +4,9 pp | ⛔ datele individuale nu sunt accesibile |
 | Istoricul de vot al vecinilor | Același studiu | +8,1 pp; circa 1,93 USD per vot suplimentar | ⛔ imposibil și ilegal |
-| Plan de vot (când, de unde pleci, ce faci înainte) | Nickerson și Rogers 2010 (155.669 de alegători, Pennsylvania, aprilie 2008) | +4,1 pp la cei contactați; +9,1 pp în gospodăriile cu un singur alegător | ✅ |
+| Plan de vot (când, de unde pleci, ce faci înainte) | Nickerson și Rogers 2010 (N = 287.228, primarele din Pennsylvania, 2008) | +4,1 pp la cei contactați; +9,1 pp în gospodăriile cu un singur alegător | ✅ |
 | Normă descriptivă („se așteaptă participare mare”) | Gerber și Rogers 2009 | Mai eficientă decât „participare mică”, mai ales la votanții ocazionali (efect pe intenție) | ✅ doar cu date reale |
 | Formularea „fii votant” (substantiv) | Bryan și colegii 2011; replicări Gerber și colegii 2016–2020 | +11 până la +14 pp inițial; nereplicat în studii mari | ⚠️ [contestat] |
 | Angajament scris (pledge) | Costa, Schaffner și Prevost 2018 (tineri, 2016) | +3,7 pp; +5,6 pp la cei care nu votaseră niciodată | ✅ cu consimțământ |
 | Mulțumire pentru votul anterior | Panagopoulos 2011 (3 experimente) | +2 până la +3 pp | ⛔ individual; ✅ mulțumire colectivă |
 | Contact față în față de calitate | Green și Gerber, Get Out the Vote | Cea mai eficientă tactică clasică; apelurile automate au efecte apropiate de zero | ✅ |
 
-Pentru comparație, J-PAL estimează pentru campaniile americane circa 20 USD per vot suplimentar prin vizite la ușă și peste 35 USD prin apeluri telefonice, față de 1,93 USD pentru scrisoarea „vecinii”. Diferența arată cât de puternică e presiunea socială și de ce e periculoasă.
+Pentru comparație, Green și Gerber estimau (date din 2004) un vot suplimentar la circa 14 persoane contactate la ușă, adică circa 19 USD per vot, și 35–200 USD per vot prin apeluri telefonice, față de 1,93 USD pentru scrisoarea „vecinii”. Diferența arată cât de puternică e presiunea socială și de ce e periculoasă.
 
 ### 5.1 De ce varianta „vecinii” e imposibilă și ilegală în România
 
@@ -266,7 +266,7 @@ Fiecare tehnică are: ce este și de ce funcționează; un exemplu real; statutu
 
 - Ce este: scoaterea deliberată a unei teme din atenția publică: îngropată, retrasă sau niciodată publicată (concept discutat de Colistra și Buchmeier în studiile de jurnalism).
 - Exemplu: Digital News Report 2026 notează că în 2025 partidele au cheltuit 22,7 milioane de euro din subvenția de stat pentru „presă și propagandă”, iar cele două mari partide au direcționat o parte din bani către unele redacții, cu clauze de confidențialitate.
-- Statut și risc: ⚠️ comunicarea selectivă e legală; ⛔ conținutul politic plătit și nemarcat (Regulamentul UE 2024/900, OUG 1/2025).
+- Statut și risc: ⚠️ comunicarea selectivă e legală; ⛔ conținutul politic plătit și nemarcat (Regulamentul UE 2024/900 cere marcarea și transparența sponsorului).
 - Detectare: subiecte importante absente din presa care primește contracte de la primărie.
 - Contracarare: canale proprii, solicitări pe Legea 544/2001, publicarea propriilor contracte de publicitate.
 
@@ -360,4 +360,396 @@ Fiecare tehnică are: ce este și de ce funcționează; un exemplu real; statutu
 - Detectare: simboluri fără legătură cu propunerea.
 - Contracarare: legătura reală cu comunitatea (ce ai făcut pentru ea), nu cu simbolul.
 
-<!-- CONTINUARE -->
+### 6.3 Familia C: atacul asupra adversarului
+
+**17. Etichetarea și poreclele (name-calling)** ⚠️
+
+- Ce este: o etichetă scurtă, repetată, care rezumă o slăbiciune reală sau inventată; se memorează și se transmite ușor.
+- Exemplu: în primarele republicane din 2015–2016, Donald Trump l-a numit pe Jeb Bush „Low Energy Jeb” („Jeb cel fără energie”); eticheta a fixat imaginea unui candidat fără vlagă, iar Bush s-a retras în februarie 2016. În România: „ciuma roșie” (protestele anti-PSD de după 2017), „baronul local”.
+- Statut și risc: legal dacă nu e defăimare; la nivel local pare mârlănie și poate aduce simpatie celui atacat; ⛔ etichetele care incită la ură.
+- Detectare: aceeași etichetă, repetată identic, de mai multe voci.
+- Contracarare: nu repeta eticheta; un răspuns scurt, cu umor, o singură dată, sau dovada contrară (pentru „leneș”: agenda publică a zilei), apoi înapoi la temele tale.
+
+**18. Atacul la persoană și vinovăția prin asociere (ad hominem)** ⚠️
+
+- Ce este: discreditarea mesagerului în locul argumentului („omul lui X”, „n-a muncit o zi”).
+- Exemplu: în 2009, vizita lui Mircea Geoană la Sorin Ovidiu Vântu a fost folosită ca să-l lege de un patron controversat de presă (tehnica 24).
+- Statut și risc: legitim când asocierea e reală și relevantă (cine finanțează, cine numește); defăimare când e inventată.
+- Detectare: atacul nu atinge propunerea; asocierea nu are dovadă (contract, act, întâlnire documentată).
+- Contracarare: separă omul de proiect („Să zicem că nu vă plac eu. Canalizarea tot trebuie făcută; cine are alt plan?”); dacă asocierea e reală, spune-o tu primul (secțiunea 7.3).
+
+**19. Omul de paie (strawman)** ⚠️
+
+- Ce este: atribui adversarului o poziție deformată, ușor de atacat.
+- Exemplu: în 2009, Sarah Palin a descris reforma sănătății a lui Obama ca având „death panels” („comisii ale morții”); PolitiFact a numit afirmația „minciuna anului”. Local: „vor să desființeze toate parcările”, despre un plan de reglementare a parcării.
+- Statut și risc: legal; recul când publicul compară cu propunerea reală.
+- Detectare: compară „citatul” cu documentul original.
+- Contracarare: „Propunerea are trei pagini și e publică. Spune X, nu Y.”
+
+**20. Whataboutism și falsa echivalență** ⚠️
+
+- Ce este: răspunzi criticii cu „dar voi?”; falsa echivalență pune pe același plan o greșeală minoră și una gravă.
+- Exemplu: tactică sovietică clasică (criticile despre drepturile omului „răspunse” cu segregarea din SUA); termenul a fost popularizat în 2008 de Edward Lucas, în The Economist.
+- Statut și risc: legal; implicit recunoaște acuzația.
+- Detectare: răspunsul relativizează, nu neagă.
+- Contracarare: „Am înțeles că nici predecesorul n-a făcut-o. Întrebarea rămâne: dumneavoastră de ce nu?”
+
+**21. Kompromat și scurgerile de „dosare”** ⚠️ / ⛔
+
+- Ce este: materiale compromițătoare (reale, trunchiate sau false) scoase la momentul de maximă pagubă, de regulă chiar înainte de vot.
+- Exemplu: „Macron Leaks”: pe 5 mai 2017, cu ore înainte de tăcerea electorală, au fost publicați circa 9 GB de e-mailuri sustrase de la campania lui Emmanuel Macron, amestecate, potrivit campaniei, cu falsuri. Campania pregătise dinainte conturi și documente-capcană ca să încurce atacatorii, iar presa franceză a evitat amplificarea. Macron a câștigat.
+- Statut și risc: ✅ cercetarea de opoziție (opposition research) din surse publice: declarații de avere, contracte, hotărâri de consiliu, procese; ⛔ înregistrări ilegale, conturi sparte, falsuri.
+- Detectare: momentul (ultimele 72 de ore), lipsa sursei, amestecul de autentic și fals.
+- Contracarare: auditul propriilor vulnerabilități făcut devreme („ce ar găsi un adversar despre mine?”), dezvăluirea proactivă, protocol de răspuns rapid.
+
+**22. Campania de șoaptă și insinuarea („doar întreb”)** ⛔ / ⚠️
+
+- Ce este: zvonuri fără autor („se zice că...”), răspândite oral sau în grupuri închise; insinuarea sub formă de întrebare ocolește răspunderea pentru afirmație.
+- Exemplu: în primarele din Carolina de Sud din 2000, alegătorii au primit telefoane care insinuau că John McCain ar avea un copil nelegitim de altă rasă, deformând faptul că familia McCain înfiase o fetiță din Bangladesh. Sursa nu a fost stabilită (tabăra Bush și Karl Rove au negat); McCain a pierdut statul.
+- Statut și risc: ⛔ când zvonul e fals și defăimător; dacă sursa se află, campania autorului e terminată.
+- Detectare: aceeași „poveste” apare simultan în mai multe cartiere sau sate, cu formulări identice.
+- Contracarare: rețea de „urechi” (voluntari care raportează zvonurile în 24 de ore); răspuns prin aceiași mesageri de încredere, cu un fapt verificabil, nu printr-un comunicat de negare.
+
+**23. Sondajul-capcană (push poll)** ⛔
+
+- Ce este: un fals sondaj care transmite o acuzație sub formă de întrebare („Ați mai vota cu X dacă ați afla că...?”), la mii de oameni.
+- Exemplu: apelurile din Carolina de Sud, 2000; asociația profesională a sondorilor americani (AAPOR) condamnă public practica.
+- Statut și risc: ⛔ dezinformare; local, aproape sigur expus. Legitim e altceva: testarea mesajelor într-un sondaj real, pe eșantion, cu metodologie.
+- Detectare: interviu scurt, fără întrebări demografice, apelant care refuză să spună cine a comandat.
+- Contracarare: cere numele institutului și al comanditarului; avertizare publică: „Nu e un sondaj, e o campanie de calomniere.”
+
+**24. Ambuscada în dezbatere** ✅ / ⚠️
+
+- Ce este: o întrebare-surpriză, documentată, pusă live, când adversarul nu are timp să-și pregătească răspunsul.
+- Exemplu: în dezbaterea finală din 3 decembrie 2009, Traian Băsescu l-a întrebat insistent pe Mircea Geoană despre vizita făcută cu o seară înainte la Sorin Ovidiu Vântu, relatată în aceeași zi de HotNews și Academia Cațavencu. Geoană a părut prins nepregătit; Băsescu a câștigat turul al doilea cu 50,33%, la 70.048 de voturi diferență. Ponderea episodului nu poate fi măsurată, dar e citat constant ca moment-cheie.
+- Statut și risc: ✅ dacă faptul e adevărat și relevant; ⚠️ dacă e trunchiat; ⛔ dacă e fabricat.
+- Apărare: „interogatoriu ostil” la repetiții (top 10 întrebări-capcană, răspunsuri de 20 de secunde) și regula de aur: nu nega ce poate fi dovedit.
+
+**25. Victimizarea și acuzația în oglindă** ⚠️
+
+- Ce este: atacatorul se prezintă ca victimă („sunt atacat pentru că sunt incomod”) sau își acuză adversarul exact de ce face el.
+- Exemplu: după 2016, Donald Trump a preluat eticheta „fake news” (folosită inițial pentru site-urile care fabricau știri) și a întors-o împotriva presei critice; după anularea alegerilor din decembrie 2024, Călin Georgescu a prezentat decizia drept o călcare în picioare a democrației, ca să-și transforme candidatura într-o cauză.
+- Statut și risc: legal; mobilizează baza loială, nu convinge indecișii care cer dovezi.
+- Detectare: o acuzație concretă primește drept răspuns o acuzație generală de persecuție.
+- Contracarare: readu discuția la faptul concret și la documente; nu intra în concursul de victimizare.
+
+### 6.4 Familia D: identitate, frică și polarizare
+
+**26. Noi contra lor** ✅ / ⚠️ / ⛔
+
+- Ce este: lumea împărțită în „noi” (poporul, cartierul, oamenii cinstiți) și „ei” (elitele, „Bucureștiul”, „mafia imobiliară”). Cas Mudde (2004) definește populismul ca opoziția dintre „poporul pur” și „elita coruptă”.
+- De ce funcționează: identitatea socială (Tajfel); o identitate amenințată mobilizează.
+- Statut și risc: ✅ identitatea comună pozitivă („noi, cei din Tătărași”); ⚠️ când „ei” sunt concetățeni, pe care primarul va trebui să-i guverneze; ⛔ incitarea la ură.
+- Detectare: „ei” nu au nume, doar etichete; există dușman, nu și soluție.
+- Contracarare: lărgește cercul („Suntem din același oraș; problema e țeava spartă, nu vecinul”); numește interese concrete, nu grupuri.
+
+**27. Țapul ispășitor** ⚠️ / ⛔
+
+- Ce este: un grup sau o persoană e făcută vinovată pentru o problemă complexă.
+- Exemplu: campania guvernului Orbán „Stop Soros” (2017–2018); în România, narativul „statului paralel” (PSD, 2017–2019), folosit pentru a explica anchetele penale.
+- Statut și risc: ⚠️ atribuirea responsabilității unui decident e legitimă; ⛔ ura împotriva unor grupuri etnice, religioase sau vulnerabile.
+- Detectare: o singură cauză pentru o problemă cu multe cauze; ținta nu are putere reală asupra problemei.
+- Contracarare: explică mecanismul real în trei pași, oferă soluția, apără public ținta vulnerabilă.
+
+**28. Alarmismul (fearmongering)** ⚠️
+
+- Ce este: amplificarea unei amenințări fără soluție sau dincolo de dovezi.
+- Exemplu: spotul „Daisy” al lui Lyndon Johnson (1964), cu o fetiță care numără petale, urmată de o explozie nucleară; difuzat o singură dată ca reclamă plătită, a fost reluat gratuit de știri.
+- De ce funcționează sau eșuează: negativitatea captează atenția, dar fără soluție oamenii resping mesajul (EPPM, secțiunea 4.6).
+- Statut și risc: ✅ avertizarea bazată pe fapte, cu soluție; ⚠️ exagerarea; ⛔ pericolele inventate.
+- Contracarare: cifre reale, plan concret, ton calm; liniștești fără să negi problema.
+
+**29. Fluierul pentru câini (dog whistle)** ⛔ / ⚠️
+
+- Ce este: mesaj care sună neutru pentru public, dar transmite excludere unui grup-țintă.
+- Exemplu: spotul „Weekend Passes” (1988), făcut de un comitet independent pro-Bush despre Willie Horton, un deținut de culoare care a comis o crimă în timpul unei permisii, a folosit tema „siguranței” ca să activeze prejudecata rasială; în Europa Centrală, mulți analiști au descris „Soros” ca semnal codat antisemit.
+- Statut și risc: ⛔ discursul de ură și simbolurile interzise (în România, inclusiv cultul legionar); scandal garantat.
+- Detectare: cuvinte aparent neutre („cei care nu muncesc”, „anumite cartiere”) folosite consecvent pentru același grup.
+- Contracarare: numește codul calm și explică-l public; nu răspunde cu insultă.
+
+**30. Temele-pană (wedge issues)** ⚠️
+
+- Ce este: o temă aleasă tocmai pentru că desparte coaliția adversarului sau o mobilizează pe a ta.
+- Exemplu: referendumul pentru redefinirea familiei (6–7 octombrie 2018) a avut 21,1% prezență, sub pragul de 30%, și a eșuat: boicotul a fost mai eficient decât mobilizarea. În SUA, referendumurile despre căsătoria între persoane de același sex din 11 state, în 2004, sunt exemplul clasic.
+- Statut și risc: legal; local, temele-pană (romii, ONG-urile, o biserică nouă) lasă răni care fac orașul greu de guvernat.
+- Detectare: o temă împinsă de un candidat care, ca primar, n-ar avea nicio putere asupra ei.
+- Contracarare: „Primarul nu decide asta. Decide însă unde se face școala.”
+
+**31. Momeala de furie (rage bait)** ⚠️
+
+- Ce este: conținut făcut să enerveze, pentru că furia aduce comentarii, distribuiri și reach algoritmic. Oxford University Press a ales „rage bait” cuvântul anului 2025, după ce folosirea termenului s-a triplat într-un an.
+- De ce funcționează: Rathje și colegii (2021): fiecare cuvânt despre grupul advers a crescut cu 67% șansele de distribuire; Vosoughi, Roy și Aral (Science, 2018): știrile false au avut cu 70% mai multe șanse să fie redistribuite decât cele adevărate, mai ales prin noutate și emoții puternice.
+- Statut și risc: legal; produce vizibilitate, nu încredere, și îi mobilizează și pe adversari.
+- Detectare: provocare plus cerere de reacție („spuneți-vă părerea!”).
+- Contracarare: nu da reach (fără citare sau distribuire; captură de ecran dacă trebuie să răspunzi); răspunde la problema reală din spate.
+
+**32. Contagiunea emoțională** ✅ / ⚠️
+
+- Ce este: emoțiile trec de la om la om și prin rețele (Hatfield, Cacioppo și Rapson, 1994).
+- Exemplu: experimentul Facebook (Kramer, Guillory și Hancock, PNAS, 2014), pe 689.003 utilizatori: mai puține postări pozitive în flux au dus la postări ușor mai negative; efectele au fost foarte mici, iar lipsa consimțământului a produs scandal.
+- Statut și risc: ✅ energia reală a evenimentelor și a voluntarilor; ⚠️ manipularea emoțiilor fără știrea oamenilor.
+- Contracarare: calmul liderului e și el contagios; în criză, vorbește încet, clar, cu pași concreți.
+
+**33. Identitatea de tip sectă și „bombardamentul cu iubire” (love bombing)** ⚠️ / ⛔
+
+- Ce este: mișcarea devine identitate totală: lider salvator, limbaj propriu, critici numiți trădători; noii veniți primesc o avalanșă de afecțiune și apartenență, care apoi devine dependență.
+- Repere: Robert J. Lifton (Thought Reform and the Psychology of Totalism, 1961) a descris opt criterii ale „totalismului”, între care controlul mediului și limbajul încărcat; Steven Hassan propune modelul BITE (controlul comportamentului, informației, gândurilor și emoțiilor).
+- Exemplu: retorica mesianică și mistică din campania lui Călin Georgescu din 2024, analizată pe larg de presă (descriere jurnalistică, nu diagnostic).
+- Statut și risc: ⚠️ comunitatea și entuziasmul voluntarilor sunt legitime; ⛔ izolarea, intimidarea, controlul vieții personale.
+- Detectare: „nu citi presa dușmană”, criticii interni excluși, lider infailibil.
+- Contracarare: nu ataca identitatea oamenilor („sunteți spălați pe creier” îi întărește); oferă apartenență alternativă și ieșiri onorabile („Mulți au crezut asta. Ce v-a făcut să vă îndoiți?”).
+
+### 6.5 Familia E: logică și dezbatere
+
+**34. Falsa dilemă** ⚠️
+
+- Ce este: doar două opțiuni, dintre care una inacceptabilă.
+- Exemplu: George W. Bush, 20 septembrie 2001: „Ori sunteți cu noi, ori sunteți cu teroriștii.” Local: „Ori votați continuitatea, ori se opresc toate lucrările.”
+- Detectare: lipsesc variantele intermediare evidente.
+- Contracarare: numește a treia cale: „Lucrările continuă oricine câștigă; contractele sunt semnate. Întrebarea e cine le termină la timp.”
+
+**35. Peștele roșu (red herring)** ⚠️
+
+- Ce este: o temă irelevantă introdusă ca să abată discuția (varianta conversațională a „pisicii moarte”).
+- Exemplu: întrebat despre depășirea costului unui pod, candidatul vorbește despre corupția fostului primar.
+- Detectare: răspunsul nu conține niciun cuvânt din întrebare.
+- Contracarare: repetă calm întrebarea, în aceeași formulare, o singură dată, și las-o publicului să judece.
+
+**36. Galopul Gish și mutarea porților** ⚠️
+
+- Ce este: un torent de afirmații slabe sau false, mai multe decât pot fi respinse în timpul disponibil; termenul a fost creat în 1994 de Eugenie Scott, după creaționistul Duane Gish. Mutarea porților: când o acuzație cade, apare alta, cu alt criteriu.
+- De ce funcționează: afirmația durează secunde, respingerea durează minute (asimetria numită „legea lui Brandolini”).
+- Contracarare: metoda lui Mehdi Hasan (Win Every Argument, 2023): numește tactica, alege cea mai slabă afirmație și demonteaz-o complet, apoi spune că restul sunt la fel; publică în aceeași zi verificarea punct cu punct.
+
+**37. Măsluirea cărților și selecția convenabilă (card stacking, cherry-picking)** ⚠️
+
+- Ce este: doar faptele favorabile, perioade alese convenabil, grafice cu axe trunchiate, procente fără bază (Darrell Huff, How to Lie with Statistics, 1954).
+- Exemplu: „Criminalitatea a crescut cu 100%”, adică de la 2 la 4 cazuri.
+- Detectare: întreabă baza („din cât?”), perioada („de ce acest an?”) și sursa („cine a măsurat?”).
+- Contracarare: fișa faptelor cu serii complete pe 5–10 ani și surse oficiale; propriile cifre întotdeauna cu bază și perioadă.
+
+**38. Repetiția și adevărul iluzoriu** ✅ / ⛔
+
+- Ce este: repetarea face o afirmație să pară adevărată (secțiunea 2.6). Hassan și Barber (2021): credibilitatea crește cu fiecare repetare, până la 27 testate, cel mai mare salt fiind la a doua expunere; efectul apare indiferent dacă afirmația e adevărată.
+- Statut: ✅ repetarea disciplinată a propriului mesaj adevărat; ⛔ repetarea unei minciuni.
+- Contracarare: nu repeta minciuna (nici în titlul dezmințirii); repetă propriul fapt mai des decât repetă adversarul minciuna; „sandvișul adevărului” (secțiunea 7.2).
+
+### 6.6 Familia F: dezinformare și ecosistemul informațional
+
+**39. Minciuna mare (big lie)** ⛔
+
+- Ce este: o minciună atât de mare încât oamenii nu cred că cineva ar îndrăzni s-o inventeze. Expresia apare în Mein Kampf (1925), unde Hitler acuza alții de această practică; ulterior a ajuns să descrie propaganda nazistă însăși.
+- Exemplu contemporan: afirmația lui Donald Trump că alegerile din 2020 i-au fost „furate”, respinsă de zeci de instanțe, numită de critici „the Big Lie”, dar crezută de o mare parte din electoratul republican, pentru că se sprijinea pe identitate și repetare.
+- Contracarare: dovezi independente și voci credibile din tabăra celor care cred minciuna; Berinsky (2017) a arătat că o corectură venită de la o sursă „neașteptată”, din propria tabără, convinge mai mult.
+
+**40. Furtunul de minciuni (firehose of falsehood)** ⛔
+
+- Ce este: modelul descris de RAND (Christopher Paul și Miriam Matthews, 2016) pentru propaganda rusă: volum mare și multe canale; rapid, continuu și repetitiv; fără angajament față de realitate; fără angajament față de consecvență. Scopul nu e convingerea, ci confuzia și cinismul („nu mai știi ce să crezi”).
+- Contracarare (recomandările RAND): nu răspunde la fiecare minciună; avertizează dinainte (prebunking); contracarează efectele, nu fiecare mesaj; construiește un flux propriu, constant, de informații adevărate.
+
+**41. Inundarea zonei și supraîncărcarea informațională** ⚠️ / ⛔
+
+- Ce este: atât de multe anunțuri, scandaluri și afirmații încât presa și publicul nu mai pot urmări nimic. Steve Bannon, potrivit relatării lui Michael Lewis din februarie 2018: „Adevărata opoziție e presa. Iar felul în care te ocupi de ea e să inunzi zona cu porcării.”
+- De ce funcționează: Pennycook și Rand (2019) arată că oamenii cad în capcana știrilor false mai ales din lipsă de reflecție, nu din partizanat; supraîncărcarea reduce exact reflecția.
+- Contracarare: o singură poveste centrală, dusă până la capăt; rezumatul săptămânal „ce s-a întâmplat de fapt”; refuzul de a fi tras în fiecare scandal.
+
+**42. Gaslighting** ⚠️ / ⛔
+
+- Ce este: negarea insistentă a unor fapte documentate, până când publicul își pune la îndoială propria memorie (numele vine din piesa Gas Light, de Patrick Hamilton, 1938, și din filmul din 1944).
+- Exemplu: „N-am spus niciodată asta” despre o declarație înregistrată; „strada e gata” în fața unui șantier vizibil.
+- Contracarare: arhivă proprie (declarații, înregistrări, fotografii datate) și comparații „atunci și acum”, fără adjective.
+
+**43. Narativele conspiraționiste** ⛔ / ⚠️
+
+- Ce este: explicații prin comploturi secrete ale unor grupuri puternice. Douglas, Sutton și Cichocka (2017): ele răspund nevoilor de înțelegere, de siguranță și de imagine pozitivă despre sine și grup și prosperă când oamenii se simt neputincioși.
+- Exemplu: în 2025 s-au viralizat în România falsuri ca „războiul care începe în septembrie” sau „barajele demolate la ordinul UE” (inventarul Europa Liberă).
+- Statut și risc: ⛔ fabricarea și răspândirea lor; ⚠️ ironizarea celor care le cred (îi întărește).
+- Contracarare: prebunking pe tehnică, nu pe conținut; respect pentru temerile reale din spate (scumpiri, război, abandon); soluții locale concrete pentru sentimentul de neputință.
+
+**44. Mesaje contradictorii pe nișe („dark posts”)** ⛔ / ⚠️
+
+- Ce este: promisiuni diferite, chiar opuse, transmise unor grupuri diferite prin reclame vizibile doar țintei.
+- Exemplu: Cambridge Analytica (dezvăluit în 2018): date despre circa 87 de milioane de utilizatori Facebook, obținute fără consimțământul lor, folosite pentru profilare politică.
+- Context 2028: Regulamentul UE 2024/900 cere transparență pentru fiecare reclamă politică; Meta (din 6 octombrie 2025) și Google au oprit reclamele politice în UE (de reverificat înainte de campanie), deci contradicțiile devin vizibile și se întorc împotriva autorului.
+- Contracarare: un singur set de promisiuni, publicat integral; expunerea documentată a contradicțiilor adversarului.
+
+**45. Editarea selectivă (cheapfakes)** ⛔ / ⚠️
+
+- Ce este: material autentic tăiat, încetinit, scos din context sau cu subtitrare falsă, fără inteligență artificială.
+- Exemplu: în mai 2019, un clip cu Nancy Pelosi încetinit la circa 75% din viteză o făcea să pară beată; Facebook l-a etichetat parțial fals și i-a redus distribuirea, dar nu l-a șters.
+- Statut și risc: ⛔ când creează o impresie falsă; ⚠️ montajul comparativ corect, cu sursa completă atașată, e legitim.
+- Contracarare: înregistrează integral fiecare apariție proprie, ca să ai originalul în câteva minute; publică varianta completă alături de cea trunchiată.
+
+**46. Deepfake-urile** ⛔
+
+- Ce este: audio sau video generat cu inteligență artificială în care o persoană reală spune sau face ce n-a făcut.
+- Exemple: Slovacia, septembrie 2023: cu două zile înainte de vot, în tăcerea electorală, a circulat o înregistrare falsă în care liderul Slovaciei Progresiste, Michal Šimečka, ar fi discutat cu o jurnalistă despre fraudarea alegerilor; efectul asupra rezultatului nu a putut fi demonstrat. România 2025: MAI a avertizat asupra clipurilor deepfake de pe TikTok care urmăreau discreditarea unui candidat, iar Bitdefender a semnalat reclame-înșelătorie cu deepfake-uri ale lui Nicușor Dan și George Simion.
+- Contracarare: protocol pregătit (cine verifică, cine anunță, în cât timp), relații cu verificatori de fapte, avertizarea publicului din timp („în ultimele zile vor apărea falsuri”), înregistrări originale disponibile pentru comparație.
+
+**47. Presa captivă și publicitatea politică nemarcată** ⚠️ / ⛔
+
+- Ce este: presă locală finanțată din contracte cu primăria sau din subvenția partidelor, care preia mesaje fără marcaj și ignoră temele incomode (filtrele lui Herman și Chomsky la scară locală).
+- Exemplu: Digital News Report 2026 notează că partidele au cheltuit în 2025 22,7 milioane de euro din subvenția de stat pentru „presă și propagandă”, iar cele două mari partide au direcționat o parte semnificativă către unele redacții, cu clauze de confidențialitate; încrederea în știri a scăzut la 23%.
+- Statut și risc: ⚠️ publicitatea marcată e legală; ⛔ conținutul plătit prezentat ca jurnalism.
+- Contracarare: canale proprii (newsletter, pagină, întâlniri), relații cu presa independentă, publicarea propriilor cheltuieli de presă și angajamentul pentru contracte de publicitate transparente după alegeri.
+
+### 6.7 Familia G: rețele false și atacuri coordonate
+
+**48. Astroturfing (falsul val popular)** ⛔
+
+- Ce este: o campanie organizată și plătită, deghizată în mișcare spontană a cetățenilor (după AstroTurf, o marcă de gazon artificial).
+- Exemplu: în decembrie 2024, Snoop.ro a relatat, pe baza unor surse din ANAF, că o campanie TikTok cu influenceri plătiți, comandată de PNL prin agenția Kensington Communication și platforma FameUp, a ajuns sub hashtagul #echilibrusiverticalitate să-l promoveze pe Călin Georgescu; Kensington a negat și a spus că hashtagul a fost schimbat fără știrea ei. Documentele declasificate menționau plăți de 381.000 de dolari, între 24 octombrie și 24 noiembrie 2024, către utilizatori TikTok care l-au promovat pe Georgescu.
+- Lecția: influencerii plătiți fără marcaj și hashtagurile „deturnabile” scapă de sub control și pot ajunge să servească altcuiva.
+- Contracarare: documentare și raportare (platformă, autorități electorale), expunere publică numai cu dovezi; propria mobilizare reală, vizibilă și asumată.
+
+**49. Conturi-marionetă și boți (sock puppets, bots)** ⛔
+
+- Ce este: conturi false, operate de oameni sau automat, care simulează sprijin, atacă sau inundă discuțiile.
+- Exemple: documentele CSAT desecretizate pe 4 decembrie 2024 descriau circa 25.000 de conturi TikTok devenite foarte active cu două săptămâni înaintea turului întâi; TikTok a raportat ulterior o rețea de peste 27.000 de conturi false care a susținut campaniile lui Georgescu și AUR; Meta a eliminat în primul trimestru al anului 2025 o rețea din România (658 de conturi Facebook, 14 pagini, circa 177.000 de dolari în reclame) ai cărei operatori se dădeau drept localnici și comentau la postările politicienilor.
+- Detectare: conturi recente, fără prieteni reali, poze generice, postări la ore fixe, comentarii identice, vârfuri bruște de activitate.
+- Contracarare: nu discuta cu boții; raportează în bloc, cu capturi; explică publicului ce se întâmplă („pagina e atacată de conturi false; iată cum le recunoașteți”).
+
+**50. Brigading și trolling coordonat** ⚠️ / ⛔
+
+- Ce este: valuri coordonate de comentarii, raportări în masă pentru suspendarea unui cont, recenzii negative, hărțuire.
+- Statut și risc: ⚠️ critica organizată și asumată e legală; ⛔ hărțuirea, amenințările, doxxing-ul (publicarea datelor private).
+- Detectare: zeci de comentarii în câteva minute, de la conturi care n-au mai interacționat cu pagina.
+- Contracarare: regulament de moderare publicat dinainte, ascunderea comentariilor abuzive, păstrarea dovezilor, sesizarea platformei și, la amenințări, a poliției; răspunsuri pentru oamenii reali, nu pentru troli.
+
+### 6.8 Familia H: tehnici de complianță și reciprocitate
+
+**51. Piciorul în ușă (foot-in-the-door)** ✅ / ⚠️
+
+- Mecanism: o cerere mică acceptată crește șansa acceptării uneia mari (consecvența). Freedman și Fraser (1966): 76% dintre cei care puseseră anterior un mic autocolant au acceptat apoi un panou mare „Conduceți cu grijă” în curte, față de 17% în grupul de control; în meta-analize efectul mediu e mai modest.
+- Folosire legitimă: semnătura pentru o petiție locală, apoi o întâlnire de cartier, apoi o oră de voluntariat. ⚠️ Escaladarea ascunsă (omul nu știe ce urmează) e manipulare.
+
+**52. Ușa în nas (door-in-the-face)** ✅ / ⚠️
+
+- Mecanism: o cerere mare, refuzată, urmată de una mai mică, acceptată ca „concesie reciprocă”. Cialdini și colegii (1975): după refuzul de a consilia delincvenți juvenili două ore pe săptămână timp de doi ani, 50% au acceptat să-i însoțească o zi la grădina zoologică, față de 17% când li s-a cerut direct doar asta.
+- Folosire: „Ne-ar trebui un coordonator pe stradă... Înțeleg. Ne-ați ajuta măcar sâmbăta asta?” ⚠️ Cererea inițială fictivă, doar de formă, e manipulare.
+
+**53. Mingea joasă (low-ball)** ⚠️
+
+- Mecanism: obții acordul pentru o cerere ieftină, apoi dezvălui costul real; oamenii rămân angajați. Cialdini, Cacioppo, Bassett și Miller (1978): când ora 7 dimineața a fost dezvăluită după acceptare, circa 53% s-au prezentat, față de circa 24% când ora fusese anunțată de la început.
+- Regula: cu voluntarii și susținătorii, costul real (ore, bani, expunere publică) se spune de la început; altfel pierzi oamenii exact când ai nevoie de ei.
+
+**54. Efectul-momeală (decoy)** ⚠️
+
+- Mecanism: o a treia opțiune, vădit inferioară, face una dintre celelalte două să pară mai bună (Huber, Payne și Puto, 1982). Exemplul lui Dan Ariely (Predictably Irrational, 2008): un abonament doar tipărit, la același preț ca pachetul tipărit plus online, a dus alegerea pachetului de la 32% la 84%. Ariely e un autor contestat (un studiu al lui despre onestitate a fost retras în 2021), iar efectul e mai slab în viața reală. [contestat parțial]
+- În politică: trei variante de proiect, dintre care una vădit proastă, ca să pară bună cea preferată. Detectare: o variantă pe care n-ar alege-o nimeni, pusă doar ca termen de comparație.
+
+**55. „Dar sunteți liber să refuzați” (but you are free)** ✅
+
+- Mecanism: amintirea explicită a libertății de alegere crește acceptarea și reduce reactanța, adică rezistența la presiune (Guéguen și Pascual, 2000). O reanaliză preînregistrată din 2020 (52 de experimente, 19.528 de participanți) a găsit un efect mediu, dar cu semne de publicare selectivă. [contestat parțial]
+- Folosire: „Votul e decizia dumneavoastră. Vă las programul și numărul meu de telefon.” Funcționează și pentru că e adevărat și respectuos.
+
+**56. Reciprocitatea clientelară (daruri sau amenințări pentru voturi)** ⛔
+
+- Ce este: bani, alimente, lemne, ajutoare sau favoruri în schimbul votului, ori amenințarea cu pierderea lor; exploatează norma reciprocității, frica și dependența.
+- Ce arată cercetarea: Isabela Mares și Lauren Young (Conditionality and Coercion, 2019) disting între stimulente și constrângeri, cu resurse private sau ale statului; Mares, Muntean și Petrova (2017) arată că, în România și Bulgaria, politizarea resurselor statului e mai frecventă în localitățile cu aceiași aleși de mult timp; majoritatea alegătorilor îi judecă aspru pe cei care recurg la asemenea practici.
+- Statut: ⛔ infracțiune (coruperea alegătorilor). Detectare și contracarare: secțiunea 9.5.
+
+## 7. Apărarea: detectare, inoculare și răspuns
+
+### 7.1 Inocularea și prebunking-ul
+
+- Teoria inoculării (McGuire) a fost testată la scară: Roozenbeek, van der Linden și colegii (Science Advances, 2022) au făcut clipuri de 90 de secunde despre cinci tehnici (limbaj emoțional manipulator, incoerență, false dileme, țap ispășitor, atac la persoană). În studiul de teren pe YouTube, cu 22.632 de respondenți, capacitatea de a recunoaște tehnicile a crescut în medie cu circa 5%, la fel la liberali și conservatori. [dovedit experimental]
+- Principiul: inoculezi împotriva tehnicii, nu a fiecărui conținut. O singură avertizare bună („în ultimele zile vor apărea «înregistrări secrete» și «sondaje» fără sursă; iată cum le recunoașteți”) protejează împotriva unei întregi familii de atacuri.
+
+### 7.2 Corectarea: sandvișul adevărului
+
+The Debunking Handbook 2020 (Lewandowsky, Cook, Ecker și încă 19 autori) recomandă patru pași:
+
+- FAPT: spune întâi adevărul, simplu și concret, ca să conduci cu propriul cadru.
+- MIT: avertizează că urmează o informație falsă și menționeaz-o o singură dată.
+- EROARE: explică de ce e greșită și ce tehnică folosește (selecție convenabilă, falsă dilemă etc.).
+- FAPT: repetă adevărul, cu o explicație cauzală alternativă, ca faptul să fie ultimul lucru reținut.
+
+Tot acolo: dacă un mit e puțin cunoscut, monitorizezi și nu-l amplifici; dacă prinde, corectezi devreme, vizibil și repetat. Efectele de recul sunt rare (Wood și Porter, 2019), deci tăcerea nu e o strategie implicită.
+
+### 7.3 Furatul tunetului (stealing thunder)
+
+Williams, Bourgeois și Croyle (1993), în două procese simulate: informația negativă dezvăluită de partea afectată, înaintea adversarului, a cântărit mult mai puțin la jurați, pentru că a crescut credibilitatea celui care a dezvăluit-o. [dovedit experimental, în context judiciar; extrapolarea la campanii e o practică larg folosită, netestată riguros] Aplicat: auditul de vulnerabilități făcut în primele săptămâni de campanie, apoi dezvăluirea, cu context, a ce poate fi descoperit oricum.
+
+### 7.4 Atenția la acuratețe și mesagerii potriviți
+
+- Pennycook și colegii (Nature, 2021): un simplu îndemn de a te gândi dacă o știre e adevărată îmbunătățește calitatea a ceea ce oamenii distribuie. În grupurile de voluntari: „Înainte să dați mai departe: e adevărat? De unde știm?” [dovedit experimental]
+- Corecturile prind mai bine când vin de la surse în care publicul are deja încredere sau de la surse „neașteptate” (Berinsky, 2017). La nivel local: preotul, medicul, directorul de școală, vecinul respectat.
+
+### 7.5 Matricea de reacție
+
+| Situația | Reacția recomandată |
+| --- | --- |
+| Zvon necunoscut, fără tracțiune | Monitorizare, fapte pregătite, fără amplificare |
+| Zvon care circulă în comunitate | Corectare prin mesageri locali, în formatul fapt–mit–eroare–fapt |
+| Fals cu potențial mare de daune (deepfake, „document”) | Răspuns în aceeași zi, dovada originalului, raportare la platformă și autorități |
+| Atac adevărat, dar incomplet | Context complet, asumare, trecere la propria temă |
+| Atac adevărat și grav | Recunoaștere rapidă, scuze, măsură concretă; negarea transformă greșeala în scandal |
+
+## 8. Etica: persuasiune sau manipulare
+
+- **Definiția de lucru.** Cass Sunstein (The Ethics of Influence, 2016; Manipulation: What It Is, Why It's Bad, What to Do About It, 2025): „Manipularea este o formă de influență care nu respectă capacitatea victimei de a alege reflexiv și deliberat.” Persuasiunea oferă motive și dovezi pe care omul le poate cântări; manipularea ocolește judecata prin înșelăciune, ascundere sau exploatarea unei slăbiciuni.
+- **Principiul publicității.** Thaler și Sunstein (Nudge) preiau de la John Rawls regula: nu folosi o metodă de influență pe care n-ai fi dispus s-o aperi public.
+- **Testul ziarului.** Warren Buffett, în 1991, la curățarea băncii Salomon Brothers, le-a cerut angajaților să se întrebe dacă ar accepta ca fapta lor să apară a doua zi pe prima pagină a ziarului local, citită de familie și prieteni.
+- **Jocul lung.** Un primar guvernează patru ani cu încrederea câștigată în campanie. Într-o comunitate mică, „jocul” se repetă zilnic: fiecare manipulare descoperită se transmite din gură în gură și devine temă pentru adversar.
+- **Patru întrebări pentru orice tactică:** (1) E adevărat? (2) Aș accepta să se afle cum am făcut-o? (3) Aș accepta ca adversarul să-mi facă la fel? (4) Îl ajută pe alegător să judece sau îl împiedică să judece? Un singur „nu” mută tactica în ⚠️ sau ⛔.
+
+## 9. România: contextul psihologic al votului local
+
+### 9.1 Neîncredere în instituții, încredere în oameni
+
+- INSCOP (ianuarie 2026, încredere „destul de multă” și „foarte multă”): Biserica 63,9%, Armata 61,8%, Poliția 50%, Președinția 27,9%, Justiția 25,4%, Guvernul 18,4%, Parlamentul 11,9%.
+- OECD (sondajul despre încredere publicat în 2026): 30% dintre români au încredere ridicată sau moderat ridicată în guvern, față de 40% media OECD. Încrederea în știri: 23% (Digital News Report 2026).
+- Paradoxul: Eurostat plasează România pe primul loc în UE la încrederea declarată în ceilalți oameni (2024: 7,3 din 10, față de 5,8 media UE). [măsură declarativă, de interpretat cu prudență]
+- Implicația: mesajul instituțional („Primăria informează”) e discontat, iar mesajul purtat de oameni cunoscuți trece. Cinismul se combate cu dovezi mici și verificabile, nu cu promisiuni mari.
+
+### 9.2 Religiozitatea
+
+- Recensământul din 2021: circa 13,9 milioane de persoane s-au declarat ortodoxe (aproape trei sferturi din populație), iar circa 15% nu și-au declarat religia.
+- Sfântul Sinod cere clericilor neutralitate în campanii, iar în februarie 2025 a aprobat „dojana sinodală scrisă” pentru cei care n-au respectat hotărârile privind viața politică. Preotul e lider de opinie, nu agent electoral; a-l pune în poziție partizană îl expune și produce recul.
+- ✅ Prezența respectuoasă în viața comunității (hramuri, sărbători) și proiecte comunitare nepartizane cu parohia; ⚠️ fotografiile de campanie în biserică; ⛔ presiunea pe cler sau folosirea resurselor bisericii.
+
+### 9.3 Clivaje și emoții după 2024
+
+- Pe 24 noiembrie 2024, Călin Georgescu, aproape necunoscut cu câteva săptămâni înainte, a ieșit primul cu 22,94%; Curtea Constituțională a anulat alegerile pe 6 decembrie 2024, după desecretizarea documentelor CSAT. În mai 2025, George Simion a luat 40,96% în primul tur, iar Nicușor Dan a câștigat turul al doilea cu 53,60%.
+- Lecțiile: furia antisistem e mare și se mută repede; un candidat „din afară” poate crește în câteva săptămâni cu o poveste simplă și o rețea online; tinerii, diaspora și ruralul pot vota foarte diferit de orașele mari.
+- Pesimismul domină: în sondajul ARP din București (decembrie 2025), 52,6% spuneau că orașul merge într-o direcție greșită, iar 66,8% spuneau același lucru despre țară.
+- Pentru un candidat la primărie: canalizează furia spre competență („ce nu merge și cum repar”), nu spre resentiment; evită semnele de „sistem” (aroganță, limbaj de lemn, inaccesibilitate), chiar cu un partid mare în spate.
+
+### 9.4 „Gospodarul”: cum își judecă românii primarii
+
+- Așteptarea dominantă: un administrator vizibil, care „face”. INSCOP (aprilie 2024, 1.100 de interviuri telefonice): prioritatea viitorului primar ar trebui să fie locurile de muncă și investitorii (24,4%), sănătatea (19,4%), educația (14,2%), drumurile (13,6%) și utilitățile (12,5%).
+- Persoana contează mai mult decât partidul: în același sondaj, 32,3% spuneau că la europarlamentare vor vota alt partid decât cel al candidatului preferat la primărie. Expert Forum: în 2024, 415 primari în funcție (13%) au candidat din partea altui partid decât în 2020, iar 134 de primari (4%) au fost aleși fără contracandidat.
+- La București, în 2025, criteriile dominante au fost experiența de primar și corectitudinea percepută (ARP).
+- Indicii mici, judecăți mari (Popkin): asfaltul, iluminatul, gunoiul ridicat la timp, telefonul răspuns, audiențele, prezența la înmormântări și hramuri. Integritatea e cerută declarativ (într-un sondaj IPP, 86% spuneau că n-ar vota un primar cercetat pentru conflict de interese), dar în practică e cântărită împreună cu „a făcut ceva”.
+
+### 9.5 Psihologia clientelismului și cum se rupe legal
+
+- De ce funcționează: reciprocitatea („mi-a dat, îi datorez”), frica („află cum am votat”, „îmi taie ajutorul”), dependența economică, lipsa unei alternative credibile. Mares și coautorii arată că presiunea cu resurse publice apare acolo unde primarul are discreție asupra beneficiilor și a muncii în folosul comunității.
+- Ce merge, legal: ✅ mesajul repetat al secretului votului („Nimeni nu poate afla cu cine ați votat; în cabină sunteți singur”); ✅ „Ajutoarele sunt drepturi prin lege, nu cadouri de la primar; nimeni nu vi le poate tăia pentru vot”; ✅ reciprocitate legitimă: ajutor real, gratuit și necondiționat (acte, dosare, sesizări rezolvate), oferit tuturor, înainte și după alegeri; ✅ angajamentul public „fără pomeni”, cu oameni de încredere care documentează și sesizează abuzurile.
+- Tonul: niciodată rușinarea oamenilor săraci; ținta e mecanismul de presiune, nu omul presat.
+
+### 9.6 Vorba din gură în gură și liderii de opinie
+
+- Fluxul în doi pași (Katz și Lazarsfeld, Personal Influence, 1955): mesajele trec prin lideri de opinie care le filtrează pentru ceilalți. În comune și orașe mici: preotul, învățătoarea, medicul de familie, farmacista, patronul magazinului, fostul primar, familiile mari.
+- Cu reclamele politice oprite de Meta și Google în UE din 2025, conținutul organic, grupurile locale de WhatsApp și Facebook și conversațiile față în față cântăresc și mai mult.
+- Regula: dă-le liderilor de opinie lucruri ușor de spus mai departe (o cifră, o poveste, o fotografie înainte/după), nu broșuri.
+
+### 9.7 Diferențe de scară
+
+| Localitate | Ce domină psihologic | Accent pentru persuasiune |
+| --- | --- | --- |
+| Comună | Relații personale, reputația familiei, zvonuri, risc clientelar maxim | Vizite acasă, lideri de opinie, prezență constantă, protecție împotriva presiunilor |
+| Oraș mic | Rețele de cunoștințe, presă locală mică, grupuri online | Contact direct plus 2–3 canale online locale |
+| Municipiu | Servicii publice (trafic, căldură, parcări), presă locală, rețele sociale | Trei teme clare, voluntari pe cartiere, dezbateri |
+| Sector al Capitalei | Identitate de cartier slabă, presă națională, participare scăzută | Identitate de cartier construită, mobilizare pe secții |
+| București (primar general) | Media națională, polarizare, decizie târzie, prezență în jur de o treime | Narațiune puternică, dezbateri, inoculare împotriva atacurilor, mobilizare |
+
+Trusa practică de 25 de tehnici etice, cu formulări-model, și „detectorul de manipulare” pentru echipă sunt în `sinteza.md`.
+
+## 10. Ce nu am putut verifica
+
+- Cifra încrederii în autoritățile locale din Eurobarometrul 2025 și o rată oficială de realegere a primarilor în 2024.
+- Cât din campania #echilibrusiverticalitate e atribuibil fiecărui actor (PNL, Kensington, FameUp): cazul rămâne disputat.
+- Dacă „furatul tunetului” a fost testat experimental în campanii electorale, nu doar în procese simulate.
+- Politica platformelor privind reclamele politice în 2028: se poate schimba până atunci.

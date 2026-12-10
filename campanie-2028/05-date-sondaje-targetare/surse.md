@@ -141,12 +141,14 @@ Bibliografie adnotată pentru agentul de date, sondaje și targetare. Pentru fie
 - [Anunțul Meta despre oprirea reclamelor politice în UE (25 iulie 2025)](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/)
 - [TechCrunch despre decizia Meta privind reclamele politice în UE](https://techcrunch.com/2025/07/25/meta-to-stop-selling-political-ads-in-the-eu-from-october)
 - [Tech Policy Press despre efectele interdicțiilor Meta și Google](https://techpolicy.press/meta-and-googles-ad-ban-upends-political-campaigning-in-europe)
+- [Comisia Europeană: procedura formală împotriva TikTok privind riscurile electorale (17 decembrie 2024)](https://ec.europa.eu/commission/presscorner/detail/en/ip_24_6487)
 
 ### Cazuri și istorie
 
 - [Wikipedia: scandalul Facebook–Cambridge Analytica](https://en.wikipedia.org/wiki/Facebook%E2%80%93Cambridge_Analytica_data_scandal)
 - [Wikipedia: Cambridge Analytica](https://en.wikipedia.org/wiki/Cambridge_Analytica)
 - [Wikipedia: AggregateIQ](https://en.wikipedia.org/wiki/AggregateIQ)
+- [Wikipedia: Vote Leave, amenda Comisiei Electorale din 2018](https://en.wikipedia.org/wiki/Vote_Leave)
 - [Wikipedia: Brad Parscale și campania digitală Trump 2016](https://en.wikipedia.org/wiki/Brad_Parscale)
 - [Wikipedia: cazul Anna-Michelle Asimakopoulou și amenzile autorității grecești](https://en.wikipedia.org/wiki/Anna-Michelle_Assimakopoulou)
 - [MIT Technology Review: cum a folosit echipa Obama datele în 2012](https://www.technologyreview.com/2012/12/19/114510/how-obamas-team-used-big-data-to-rally-voters/)

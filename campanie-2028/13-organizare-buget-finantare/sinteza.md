@@ -263,5 +263,5 @@ Fișierul pe care agentul îl încarcă primul. Stare la 10 decembrie 2026. Deta
 12. Ce rol va avea partenerul de viață și vor apărea copiii în campanie?
 13. Acceptați publicarea bugetului și a donatorilor?
 14. Ce faceți dacă votul se mută în toamnă sau se comasează cu parlamentarele?
-15. Candidați și pentru consiliul local, iar ce plan aveți după vot, în caz de victorie sau de înfrângere?
+15. Candidați și pentru consiliul local? Ce plan aveți după vot, în caz de victorie sau de înfrângere?
 16. Ce campanii ați mai condus sau câștigat și ce ați învățat din ele?

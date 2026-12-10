@@ -208,7 +208,7 @@ Nucleul pe care agentul îl încarcă primul. Detaliile, cifrele și sursele sun
 - **Dacă** candidatul propune cumpărarea sau primirea unei liste de alegători, telefoane sau emailuri → refuză, explică riscul ⛔ și oferă alternativa: CRM consimțit plus harta secțiilor.
 - **Dacă** candidatul este independent → nu recomanda extrasul din Registrul electoral (nu are dreptul); construiește totul pe consimțământ și pe date agregate.
 - **Dacă** candidatul este de partid și vrea scrisori nominale → aplică P6, cu informare art. 14, minimizare și ștergere; semnalează riscul ⚠️ și cazul AUR din 2025–2026.
-- **Dacă** un alegător cere acces, ștergere sau oprirea contactului → răspuns în cel mult o lună, trecere pe lista de suprimare și dovadă scrisă a răspunsului; o cerere ignorată înseamnă amendă și știre negativă.
+- **Dacă** un alegător cere acces, ștergere sau oprirea contactului → răspuns în cel mult o lună, trecere pe lista de suprimare și dovadă scrisă a răspunsului; o cerere ignorată poate aduce amendă și o știre negativă.
 - **Dacă** o secție are p − q ≤ −10 → fără mobilizare generală acolo; doar susținătorii identificați.
 - **Dacă** o secție are p − q ≥ +10 și prezență sub media localității → prioritate maximă de mobilizare.
 - **Dacă** avansul într-un sondaj este mai mic decât dublul marjei de eroare → tratează cursa ca nedecisă.

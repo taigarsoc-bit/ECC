@@ -162,10 +162,10 @@ Sfaturile din fișă: adaptează mesajul la public (percepțiile diferă după p
 - **Salon, „Why should we trust this man?" (26 mai 2000).** Critica cea mai documentată: cazul AAPOR, sondorul care comentează fără să citeze cifre, testul cu manete de la o dezbatere din Hartford (1996) descris ca o experiență „terifiantă", pentru că afirmații asemănătoare primeau reacții opuse.
 - **NPR, Fresh Air (2007).** Confruntarea cu Terry Gross despre „explorare" și „orwellian" (prin Wikipedia).
 - **The American Prospect, „Meet Mr. Death" (mai 2001).** Campania pentru abolirea impozitului pe succesiuni și rolul expresiei „death tax" (prin Wikipedia).
-- **The Atlantic, „The Agony of Frank Luntz" (Molly Ball, 6 ianuarie 2014).** Criza personală de după 2012 (site inaccesibil aici; prin Wikipedia și National Review).
+- **The Atlantic, „The Agony of Frank Luntz" (Molly Ball, 6 ianuarie 2014).** Criza personală de după 2012 (site inaccesibil aici; doar prin Wikipedia).
 - **The Washington Post Magazine (K. K. Ottesen, ianuarie 2016).** Interviu despre „vremurile furioase" (neconsultat direct).
 - **Amanpour & Co., PBS (26 martie 2019), și TED (16 aprilie 2019).** Retorica toxică, cuvintele care unesc (descrise pe site-ul lui).
-- **VICE News Tonight (HBO) și 60 Minutes (CBS).** Focus grupuri filmate cu susținători ai lui Roy Moore (Alabama), ai lui Ted Cruz și Beto O'Rourke (Texas), cu alegători în weekendul dinaintea alegerilor din 2016 și cu musulmani americani (2016); exemple de moderare în direct.
+- **VICE News Tonight (HBO), 60 Minutes și CBS News.** Focus grupuri filmate cu susținători ai lui Roy Moore (Alabama) și ai lui Ted Cruz și Beto O'Rourke (Texas), pentru VICE; cu alegători în weekendul dinaintea alegerilor din 2016, pentru 60 Minutes; cu musulmani americani, în campania din 2016, pentru CBS News (după lista de pe site-ul lui). Exemple de moderare în fața camerei.
 - **Grist (25 iulie 2019).** Mărturia despre climă și lista de cuvinte.
 - **The Guardian (27 ianuarie 2022) și New York Magazine (mai 2023).** Interviul despre „otrava" politicii americane și fragmentul „Frank Luntz Can't Quit" din cartea jurnalistului Ben Terris *The Big Break* (2023). Ambele inaccesibile aici; folosite doar prin Wikipedia.
 - **C-SPAN (aprilie 2024).** Reflecții despre boală și apelul la civilitate.
@@ -258,7 +258,7 @@ Trusa are trei familii: instrumentele de cercetare (3.1), tehnicile de formulare
 - **Ce este:** după ce își testează formulările, Luntz îi pune pe participanți să scrie propriile variante.
 - **De ce a mers:** cele mai bune fraze sunt co-create de public; sună autentic pentru că sunt autentice.
 - **Eticheta:** ✅
-- **Echivalentul legal în 2028:** întrebări deschise în sondaje („cum i-ați explica asta vecinului?"), notițe fără date personale de la voluntarii care merg din ușă în ușă, analiza comentariilor publice de pe paginile locale.
+- **Echivalentul legal în 2028:** întrebări deschise în sondaje („cum i-ați explica asta vecinului?"), notițe fără date personale de la voluntarii care merg din ușă în ușă, citirea comentariilor publice de pe paginile locale pentru vocabular, fără a le copia cu nume într-o bază de date (⚠️ dacă se colectează sistematic, pentru că pot dezvălui opinii politice).
 - **Apărarea:** monitorizează vocabularul adversarului; o expresie care apare peste tot deodată indică un dicționar comun.
 
 #### 3.1.6 Ținta „persuadabililor"
@@ -563,7 +563,7 @@ Tehnicile de mai jos sunt documentate în munca lui Luntz sau în tradiția din 
 
 - **Măsoară bine:** înțelegerea, intensitatea reacției, cuvintele care deranjează, vocabularul publicului.
 - **Nu măsoară:** efectul de convingere comparat cu un grup de control. Un mesaj care „rupe manetele" poate să nu mute niciun vot.
-- **Corecția modernă:** Kalla și colegii (PNAS, 2024) arată că nici profesioniștii, nici publicul nu pot ghici ce mesaj convinge; Kalla și Broockman (APSR, 2018), pe 49 de experimente de teren, găsesc efecte de persuasiune apropiate de zero în alegerile generale americane, dar mai mari acolo unde lipsește scurtătura partizană (primare, referendumuri), adică exact situația multor curse locale. Metoda completă pentru 2028: calitativ în stil Luntz pentru a genera formulări, experiment de sondaj cu grup de control pentru a le alege.
+- **Corecția modernă:** Kalla și colegii (PNAS, 2024) arată că nici profesioniștii, nici publicul nu pot ghici ce mesaj convinge; Kalla și Broockman (APSR, 2018), pe 49 de experimente de teren, găsesc efecte de persuasiune apropiate de zero în alegerile generale americane, dar mai mari în primare și la referendumuri, unde lipsește scurtătura partizană. Alegerile locale românești sunt mai personale și mai puțin partizane, deci persuasiunea poate conta mai mult, dar aceasta e o ipoteză de testat (baza de cunoștințe a echipei). Metoda completă pentru 2028: calitativ în stil Luntz pentru a genera formulări, experiment de sondaj cu grup de control pentru a le alege.
 
 ### 4.3 Psihologia din spate și cât de solidă e
 
@@ -573,12 +573,12 @@ Tehnicile de mai jos sunt documentate în munca lui Luntz sau în tradiția din 
 | cuvântul schimbă decizia | efectele de încadrare (Tversky și Kahneman, 1981) | solide în laborator; mai slabe în competiție (Chong și Druckman, 2007) |
 | repetă până te saturi | efectul adevărului iluzoriu (1977) | solid; funcționează și pentru falsuri, de aici obligația de onestitate |
 | credibilitatea înaintea clarității | încrederea în sursă (școala de la Yale) | solid |
-| empatie întâi | reducerea reactanței; conversațiile fără judecată (Kalla și Broockman, 2020) | promițător, cu efecte durabile în experimente de teren |
+| empatie întâi | reducerea reactanței; conversațiile fără judecată (Kalla și Broockman, 2020) | promițător: efecte durabile în unele experimente de teren, dar nu pe orice temă |
 | vorbește în valorile publicului | reîncadrarea morală (Feinberg și Willer, 2015) | efecte moderate, replicate |
 | frica mobilizează | aversiunea față de pierdere | solid, dar cu risc de respingere când e evident exagerată |
 
 ### 4.4 Limbajul și datele în campaniile americane
 
-Luntz lucrează „în amonte" de targetare: produce cuvintele, iar alte firme decid cine le primește. În SUA, campaniile combină listele de alegători cu date comerciale cumpărate de la brokeri de date pentru a trimite fiecărui segment altă variantă de mesaj. Cazul-limită este Cambridge Analytica, care a obținut date despre până la 87 de milioane de utilizatori Facebook și a promis targetare după profil psihologic; dovezile că psihografia a mutat voturi sunt slabe (dosarele `14-industria-datelor-campanii-sua` și `messina` ale echipei).
+Luntz lucrează „în amonte" de targetare: produce cuvintele, iar alte firme decid cine le primește. Mașina americană are cinci piese: fișierul public de alegători, datele cumpărate de la brokeri și atașate fiecărui nume, scorurile modelate pentru fiecare alegător, instrumentele platformelor care transformă o listă în public pentru reclame și testarea masivă a mesajelor; Luntz ține de ultima piesă. Mașina e legală în SUA pentru că lipsesc regulile: nu există o lege federală generală a datelor. Cazul-limită este Cambridge Analytica, care a obținut date despre până la 87 de milioane de utilizatori Facebook și a promis targetare după profil psihologic; autoritatea britanică ICO a găsit metode standard și o acuratețe mult mai mică decât cea pretinsă. Cercetarea recentă arată că personalizarea fină aduce puțin peste un mesaj bun adresat câtorva grupuri mari (Tappin și colegii, 2023; Hackenburg și Margetts, 2024), adică exact terenul lui Luntz: calitatea formulării (dosarele `14-industria-datelor-campanii-sua` și `messina` ale echipei).
 
 În România, în 2028, versiunea americană nu e disponibilă legal: opiniile politice sunt date cu caracter special (art. 9 GDPR), Regulamentul 2024/900 interzice targetarea reclamelor politice cu astfel de date și cere consimțământ explicit separat, iar Meta și Google nu mai vând reclame politice în UE. În aprilie 2025, Autoritatea Electorală Permanentă a trimis la ANSPDCP plângerile privind scrisorile personalizate trimise de AUR pensionarilor, iar în 2026 ANSPDCP a amendat AUR, pentru campania din 2025, pentru că nu a răspuns unei cereri de acces la date (baza de cunoștințe a echipei). Echivalentul legal al metodei Luntz ✅: testezi formulările pe eșantioane reprezentative prin institut, apoi le difuzezi tuturor, adaptate pe cartiere și pe canale (afiș, ușă, presa locală, pagini proprii), nu pe profiluri individuale; listele proprii (voluntari, abonați la newsletter) se construiesc doar cu consimțământ.

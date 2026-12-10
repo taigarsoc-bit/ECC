@@ -119,7 +119,7 @@ Linkuri preluate din baza de cunoștințe, necitite direct în această cercetar
 - *Time*, 3 iulie 1972, și prezentarea cărții *You Are the Message* din 1988 — prin articolul Time din 2017.
 - *Marketplace*, 18 mai 2017 — citatul despre oamenii care vor „să se simtă informați”, prin Wikiquote; sursa primară nu a fost găsită.
 - *The Daily Beast*, Howard Kurtz, 17 noiembrie 2010 — prin Wikiquote.
-- Reuters, 18 martie 2017 — mărturii despre comportamentul lui Ailes, din surse anonime, prin Wikiquote.
+- Reuters, 18 martie 2017 — mărturii despre comportamentul lui Ailes, în parte din surse anonime, prin Wikiquote.
 - *The New York Times*, Maggie Haberman și Ashley Parker, 16 august 2016 — Ailes și pregătirea lui Trump pentru dezbateri, prin Wikipedia.
 - *The Washington Post*, Bob Woodward, decembrie 2012 — episodul Petraeus, prin Wikipedia [relatare].
 - *Vanity Fair* și Zev Chafets (2013) — citatul despre hemofilie, prin Wikipedia.

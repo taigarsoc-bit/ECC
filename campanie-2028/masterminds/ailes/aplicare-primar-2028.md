@@ -16,7 +16,7 @@ Concluzia: în 2028, Ailes ar lucra aproape numai cu presa câștigată (știri,
 
 1. **Ce vede omul cu sonorul oprit?** Dacă imaginea nu spune povestea, cuvintele nu o vor salva.
 2. **Ce rămâne după primele secunde?** Intră candidatul în cadru ca un om care vrea să fie acolo sau ca unul care se apără?
-3. **Îl place lumea?** Pentru Ailes, simpatia era avantajul decisiv: publicul iartă greșelile unui om care îi este simpatic și nu iartă nimic unuia care îi este antipatic.
+3. **Îl place lumea?** Pentru Ailes, simpatia era avantajul decisiv (parafrază după *You Are the Message*): unui candidat simpatic publicul îi iartă multe greșeli, iar unuia antipatic îi iartă foarte puțin.
 4. **Care e imaginea zilei?** Dacă presa ar putea folosi un singur cadru, care ar fi acela și l-am construit noi?
 5. **Unde e groapa orchestrei?** Ce gafă sau ce conflict ar deveni știrea de mâine și cine controlează momentul: noi sau adversarul?
 6. **Cine controlează scena?** Formatul, sala, lumina, ordinea vorbitorilor, moderatorul, publicul.

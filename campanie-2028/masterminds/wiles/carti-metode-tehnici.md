@@ -30,7 +30,7 @@ Memoriul (în engleză, memo) este instrumentul lor preferat: o notă scurtă, c
 
 ### Interviurile și conferințele
 
-- **Wiles, CBS News (septembrie 2016):** prima descriere publică a metodei: echipa comună campanie–partid–comitet național, rulote folosite ca birouri mobile, refuzul de a număra birourile.
+- **Wiles, CBS News (9 septembrie 2016):** prima descriere publică a metodei: echipa comună campanie–partid–comitet național, rulote folosite ca birouri mobile, numărătoarea birourilor respinsă ca o măsurătoare „old school”, care creează „a false narrative”.
 - **Wiles, WJCT (septembrie 2018):** la preluarea campaniei DeSantis: calmul și „singurul sondaj care contează”.
 - **Wiles, NBC News (martie 2024, Jonathan Allen și Matt Dixon):** unul dintre puținele profiluri din timpul campaniei la care a participat; meritele le atribuie lui Trump.
 - **Wiles, Axios (ianuarie 2025, interviu prin e-mail):** regulile de conducere: fără bârfe, fără vedete, obiective și termene.
@@ -42,7 +42,7 @@ Memoriul (în engleză, memo) este instrumentul lor preferat: o notă scurtă, c
 - **LaCivita, Associated Press (iulie 2023):** strategia regulilor de delegați.
 - **LaCivita și Fabrizio, Politico (Jonathan Martin, decembrie 2024):** persuadabilii, alegătorii rari, cuvintele adversarei.
 - **Conferința managerilor de campanie a Institutului de Politică de la Harvard (decembrie 2024):** echipele Trump și Harris față în față; rezumate de TIME și Harvard Gazette.
-- **Fabrizio, PBS Frontline (decembrie 2016):** cel mai detaliat interviu despre metoda de sondare din 2016.
+- **Fabrizio, PBS Frontline (interviu pentru documentarul „Trump's Road to the White House”, 2017):** cel mai detaliat interviu despre metoda de sondare din 2016.
 
 ## Lucrări despre ei
 
@@ -268,9 +268,9 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 ### C9. Distanța față de un aliat toxic ✅
 
 - **Ce este:** când un aliat sau un document asociat candidatului devine o povară, campania rupe rapid legătura, în public, în loc să-l apere.
-- **Cazul:** Virginia, 2021: i se atribuie lui Wiles o parte din victoria lui Glenn Youngkin, pentru că l-a ținut pe Trump departe de stat (Wikipedia, după Politico). 2024: programul „Project 2025” al unor aliați conservatori devenise ținta democraților; LaCivita: „Obviously, we recognized that it was an issue, and we needed to kill it quickly.” (Harvard Gazette, decembrie 2024).
+- **Cazul:** Virginia, 2021: lui Wiles i se atribuie un merit în victoria lui Glenn Youngkin, pentru că l-a ținut pe Trump departe de stat (Wikipedia); strategul lui Youngkin, Jeff Roe, a spus pentru Politico Magazine că a lucrat „with Susie Wiles the whole way through”. 2024: programul „Project 2025” al unor aliați conservatori devenise ținta democraților; LaCivita: „Obviously, we recognized that it was an issue, and we needed to kill it quickly.” (Harvard Gazette, decembrie 2024).
 - **De ce a funcționat:** adversarul nu mai poate lega candidatul de o povară pe care acesta a respins-o devreme și explicit.
-- **Consecințe:** Youngkin a câștigat un stat democrat; în 2024, „Project 2025” a rămas o temă a democraților, dar nu a devenit programul asumat al lui Trump.
+- **Consecințe:** Youngkin a câștigat un stat pe care Biden îl câștigase în 2020; în 2024, „Project 2025” a rămas o temă a democraților, dar nu a devenit programul asumat al lui Trump.
 - **Eticheta:** ✅ (o decizie de comunicare, fără nimic ascuns).
 - **Primar 2028:** dacă liderul național al partidului, un fost primar compromis sau un sponsor controversat îi scade candidatului voturile în oraș, campania își asumă public distanța: evenimente fără el, program local propriu, răspuns clar la întrebarea „cine vă susține?”.
 - **Apărare:** dacă adversarul se distanțează de un aliat toxic, verifică din surse publice (declarații de avere și de interese, contracte, finanțări raportate) dacă distanța este reală și spune-o cu documente.
@@ -300,7 +300,7 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 ### D3. „Marele multiplicator”: partidul și campania, o singură operațiune ✅
 
 - **Ce este:** o singură operațiune de teren pentru campanie, comitetul național și partidul din stat, în locul a trei operațiuni paralele.
-- **Cazul:** Florida, 2016: „We are a team of the RNC, the Trump campaign and the Republican Party of Florida.” și „That is the great multiplier.” (CBS, septembrie 2016). Wiles a planificat 25 de birouri împreună cu partidul, a folosit trei rulote ca birouri mobile („traveling billboards”) și a împins votul prin corespondență. Rezultat: 49,0% la 47,8%.
+- **Cazul:** Florida, 2016: „We are a team of the RNC, the Trump campaign and the Republican Party of Florida.” și „That is the great multiplier.” (CBS, septembrie 2016). Wiles a planificat 25 de birouri împreună cu partidul, a folosit trei rulote ca birouri mobile („traveling billboards”) și, în ultimele săptămâni, a împins un program de vot prin corespondență (Wikipedia). Rezultat: 49,0% la 47,8%.
 - **De ce a funcționat:** listele, voluntarii și birourile partidului au lucrat după un singur plan.
 - **Consecințe:** modelul a fost reluat în 2024, la scară națională, prin preluarea comitetului național.
 - **Eticheta:** ✅ pentru operațiunea comună; rulotele-afiș nu se transferă: în România, vehiculele inscripționate cu mesaje electorale sau care difuzează mesaje audio sunt interzise în campanie (regulile aplicate în 2025, de reverificat pentru 2028) ⛔.
@@ -315,7 +315,7 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 - **Consecințe:** 89% dintre alegătorii lui Trump din 2020 au votat din nou, față de 85% dintre ai lui Biden (Pew); contribuția votului anticipat la această diferență nu poate fi izolată.
 - **Eticheta:** ✅ în SUA. În România, la locale nu există vot anticipat sau prin corespondență, deci tehnica nu se transferă direct. Urna mobilă este doar pentru alegătorii care nu se pot deplasa, la cererea lor scrisă, cu acte doveditoare: să-i informezi este ✅; orice implicare a campaniei în strângerea cererilor este ⚠️ (risc de presiune asupra unor oameni vulnerabili și de suspiciune de fraudă).
 - **Primar 2028:** planul zilei votului: fiecare susținător care votează rar știe secția și ora la care merge; toate mesajele de mobilizare pleacă înainte de sâmbătă, ora 7:00, când se încheie campania. Transportul alegătorilor plătit de campanie rămâne în afara planului ⚠️ (zonă gri, ușor de prezentat drept avantaj material).
-- **Apărare:** urmărește în ziua votului prezența pe secții, publicată de AEP aproape în timp real, și trimite voluntarii spre secțiile unde ai bază și prezență mică.
+- **Apărare:** dacă adversarul își aduce la vot alegătorii rari printr-o rețea bine organizată, răspunsul este propria rețea, cu toată mobilizarea încheiată până sâmbătă la ora 7:00; în ziua votului, prezența pe secții, publicată de AEP aproape în timp real, se folosește doar pentru analiză, iar reprezentanții din secții veghează la legalitatea votului.
 
 ### D5. Terenul externalizat ⚠️
 

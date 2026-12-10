@@ -107,7 +107,7 @@ Wiles și LaCivita au condus împreună campania, cu Wiles ca primă între egal
 
 ### Chris LaCivita
 
-Născut în 1966 la McKeesport, Pennsylvania, crescut apoi lângă Richmond, Virginia. Absolvent de științe politice la Virginia Commonwealth University (1989). Pușcaș marin, rănit în Războiul din Golf (1991): a fost lovit în față, iar vesta de kevlar l-a protejat de schije (Salena Zito); decorat cu Purple Heart. Este președintele firmei Advancing Strategies (din 2004) și a fost partener la FP1 Strategies (din 2019).
+Născut în 1966 la McKeesport, Pennsylvania, crescut apoi lângă Richmond, Virginia. Absolvent de științe politice la Virginia Commonwealth University (1989). Pușcaș marin, rănit în Războiul din Golf (1991): a fost împușcat în față, iar vesta de kevlar, lovită de schije, „likely saved his life” (a rămas cu trei coaste fisurate, după Salena Zito); decorat cu Purple Heart. Este președintele firmei Advancing Strategies (din 2004) și a fost partener la FP1 Strategies (din 2019).
 
 | An | Candidat sau organizație | Rolul lui | Rezultat | Ce se reține |
 | --- | --- | --- | --- | --- |

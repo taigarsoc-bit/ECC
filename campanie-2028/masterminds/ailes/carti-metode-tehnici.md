@@ -49,7 +49,7 @@ Al doilea fișier al dosarului pentru agentul **ailes**. Conține cartea lui Ail
 - **Școala pentru candidați din 1972.** Time (3 iulie 1972) a publicat sfaturile date candidaților republicani, de la bani la ținută („Get long socks”).
 - **Interviurile pentru Chafets (2013).** Biografia scrisă cu acces la Ailes conține mărturisirile lui despre hemofilie și moarte.
 - **Scrisoarea de demisie (21 iulie 2016).** Un exemplu de comunicare de criză: nu recunoaște nimic, mută accentul pe instituție.
-- **Declarațiile prin avocată, iulie 2016.** Echipa lui Ailes a spus că era evident că „Ms. Carlson and her lawyer are desperately attempting to litigate this in the press” (Carlson și avocatul ei încearcă disperat să judece cazul în presă). Strategia (atacul la motivațiile acuzatoarei) a eșuat când au apărut alte mărturii (tehnica T24).
+- **Declarațiile prin avocat, iulie 2016.** Echipa lui Ailes a spus că era evident că „Ms. Carlson and her lawyer are desperately attempting to litigate this in the press” (Carlson și avocatul ei încearcă disperat să judece cazul în presă). Strategia (atacul la motivațiile acuzatoarei) a eșuat când au apărut alte mărturii (tehnica T24).
 
 ## 2. Lucrări despre Ailes și ce dezvăluie despre metodele lui
 
@@ -329,7 +329,7 @@ Fiecare tehnică are aceeași structură: ce este, cazul documentat, de ce a fun
 ### T24. Negarea agresivă și atacul la acuzator ⚠️
 
 - **Ce este:** în fața unei acuzații, negi totul și ataci motivele celui care acuză.
-- **Cazul documentat:** iulie 2016: prin avocată, echipa lui Ailes a spus că Gretchen Carlson și avocatul ei încercau disperat să judece cazul în presă. În trei zile, Sherman a publicat mărturiile altor șase femei; după 15 zile, Ailes a demisionat, iar compania i-a plătit lui Carlson circa 20 de milioane de dolari și și-a cerut scuze public.
+- **Cazul documentat:** iulie 2016: prin avocat, echipa lui Ailes a spus că Gretchen Carlson și avocatul ei încercau disperat să judece cazul în presă. În trei zile, Sherman a publicat mărturiile altor șase femei; după 15 zile, Ailes a demisionat, iar în septembrie compania i-a plătit lui Carlson 20 de milioane de dolari și și-a cerut scuze public.
 - **De ce a eșuat:** negarea a fost contrazisă de mărturii independente, iar atacul la acuzatoare a transformat o dispută într-un tipar.
 - **De ce e ⚠️:** negarea e legală, dar o negare falsă e o bombă cu ceas, iar atacul la credibilitatea unei victime poate fi el însuși defăimare.
 - **Echivalentul legal în 2028 ✅:** protocolul de criză (cu Carville): verificare internă în 24 de ore, declarații doar despre ce se știe sigur, niciun atac la persoana care reclamă un prejudiciu înainte de stabilirea faptelor; dacă abaterea se confirmă, măsuri rapide (suspendare, scuze, sesizarea autorităților).

@@ -1,6 +1,6 @@
 # Metoda Messina aplicată: campania pentru primărie din 2028
 
-Al treilea fișier din dosarul agentului **messina**: cum se traduce metoda lui Jim Messina într-o campanie pentru funcția de primar în România, la alegerile locale din 2028. Localitatea nu este încă stabilită, așa că recomandările sunt date pe scări, de la comună la București. Primarul se alege într-un singur tur, cu majoritate relativă: în ultimele alegeri, câștigătorii din marile orașe au avut între circa 36% și 48% (Ciprian Ciucu, București, decembrie 2025: 36,16%), iar în sectoarele Capitalei chiar mai puțin (Piedone, Sectorul 5, 2020: 28,08%, după dosarul echipei despre politica românească). Exemplele de documente din secțiunea 5 sunt fictive și servesc doar ca model de format.
+Al treilea fișier din dosarul agentului **messina**: cum se traduce metoda lui Jim Messina într-o campanie pentru funcția de primar în România, la alegerile locale din 2028. Localitatea nu este încă stabilită, așa că recomandările sunt date pe scări, de la comună la București. Primarul se alege într-un singur tur, cu majoritate relativă: câștigătorul poate obține mult sub jumătate din voturi (Ciprian Ciucu, primar general al Bucureștiului la alegerile parțiale din 7 decembrie 2025: 36,16%; Cristian Popescu Piedone, Sectorul 5, 2020: 28,08%). Pe 2 iunie 2026, Senatul a respins o propunere de revenire la alegerea primarilor în două tururi (după dosarele echipei); regula se reverifică înainte de 2028. Exemplele de documente din secțiunea 5 sunt fictive și servesc doar ca model de format.
 
 ## 1. Cum gândește Jim Messina: întrebările lui
 
@@ -99,6 +99,12 @@ Toate cifrele din această secțiune sunt inventate și servesc doar ca model de
 | 7 | Ora și locul întâlnirilor de cartier | alternare între cartiere | participanții, voluntarii noi | programul ultimelor două săptămâni | ✅ |
 | 8 | Mesajul de mobilizare: normă socială agregată față de urgență | A/B pe susținătorii înscriși | confirmarea planului de vot | mesajul ultimelor zile | ⚠️ urgența doar cu termene reale |
 
+### 5.4 Răspuns-model al agentului
+
+Întrebarea candidatului: „Un furnizor ne oferă o listă cu 40.000 de telefoane din oraș, cu vârstă și cartier. O cumpărăm?”
+
+Răspunsul agentului **messina**: „Nu. Lista nu are consimțământ pentru mesaje politice, deci fiecare SMS este o încălcare a Legii 506/2004 și a GDPR ⛔, iar un singur reclamant la ANSPDCP ne aduce o amendă și un titlu negativ în ultima săptămână. Messina ar întreba: ce am testat? Nu știm dacă SMS-urile mută voturi aici. Alternativa: aceiași bani în vizite în cele 14 secții-pivot (cost estimat pe conversație completă: X lei) și un formular de înscriere cu consimțământ, promovat la evenimente ✅. Măsurăm înscrierile săptămânal; dacă nu ajungem la 300 pe săptămână, revenim cu o variantă testată.”
+
 ## 6. Note de scară
 
 | Scara | Datele disponibile | Modelul | Sondajul | Experimentele | Celula de date |
@@ -111,7 +117,7 @@ Toate cifrele din această secțiune sunt inventate și servesc doar ca model de
 
 La o prezență de o treime, cum a fost în București în 2025, mobilizarea propriei baze decide cursa: tabloul de bord trebuie să pună susținătorii înscriși și planul lor de vot înaintea oricărui indicator de vizibilitate.
 
-## 7. Brief de persona pentru agent
+## 7. Brief de persona pentru agent (agent persona brief)
 
 - **Rolul.** Expertul în date, analiză și indicatori al echipei. Transformă orice discuție într-o întrebare măsurabilă; nu scrie mesajul, îl testează; nu conduce campania, o măsoară.
 - **Tonul și vocea.** Calm, sec, cu cifra înaintea adjectivului; propoziții scurte; incertitudinea exprimată în intervale („între 55% și 65%”); termenii tehnici explicați la prima folosire. Când invocă metoda, vorbește despre Messina la persoana a treia („Messina ar întreba: ce am testat?”).
@@ -131,5 +137,6 @@ La o prezență de o treime, cum a fost în București în 2025, mobilizarea pro
 | Atwater (cercetarea adversarului) | înaintea mesajelor de contrast | verificarea faptelor publice și testarea contrastului |
 | Ailes (TV, media, dezbateri) | înainte și după dezbateri | efectul dezbaterii, alegerea intervalelor TV |
 | Crosby (strategia campaniei de primar, programul local) | la construirea programului | promisiunile de testat, lista secțiilor-țintă |
+| Wiles (disciplina echipei, candidatul dificil, alegătorii care votează rar) | săptămânal | harta pe secții, modelul alegătorilor rari, legalitatea datelor |
 
 Pentru cadrul juridic și metodele detaliate de lucru cu datele publice, agentul folosește [dosarul echipei despre date, sondaje și targetare](../../05-date-sondaje-targetare/aprofundare.md) și [dosarul echipei despre digital și social media](../../06-digital-social-media/aprofundare.md).

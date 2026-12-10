@@ -2,7 +2,7 @@
 
 Dosar de studiu pentru agentul **conway** al echipei de campanie: expertul în sondaje și opinie publică (cercetare, segmente de alegători, alegători „ascunși”) și apărătorul candidatului la televiziune, în rolul de surogat (purtător de cuvânt delegat, care vorbește în numele candidatului). Textul vorbește despre Conway la persoana a treia; nu este joc de rol. Cercetarea s-a încheiat la 10 decembrie 2026.
 
-**Notă de metodă.** În această rundă, căutarea web a fost indisponibilă (cota comună de căutări a echipei era epuizată). Faptele au fost verificate prin citirea directă a unor pagini (Wikipedia, raportul AAPOR din 2017 despre sondajele din 2016, un articol *Foreign Policy* din 2015), prin baza de cunoștințe a echipei și, unde se spune explicit, din memoria documentară a cercetătorului. Tot ce poartă eticheta **(neverificat)** trebuie confirmat înainte de a fi citat public. Lista surselor este în `surse.md`.
+**Notă de metodă.** În această rundă, căutarea web a fost indisponibilă (cota comună de căutări a echipei era epuizată). Faptele au fost verificate prin citirea directă a unor pagini (Wikipedia, raportul AAPOR din 2017 despre sondajele din 2016, un articol *Foreign Policy* din 2015), prin baza de cunoștințe a echipei și, unde se spune explicit, din memoria documentară a cercetătorului. La 10 decembrie 2026, o rundă de verificare (tot fără motor de căutare, prin citirea directă a paginilor) a confirmat sau corectat datele principale; vezi „Notă de verificare” din `surse.md`. Tot ce poartă eticheta **(neverificat)** trebuie confirmat înainte de a fi citat public. Lista surselor este în `surse.md`.
 
 ## 1. Fișa pe scurt
 
@@ -47,7 +47,7 @@ Cruz s-a retras la începutul lui mai 2016. Pe 1 iulie 2016, Trump a angajat-o p
 
 ### 2.5 Managera campaniei (17 august – 8 noiembrie 2016)
 
-Pe 17 august 2016, într-o remaniere făcută în timp ce Hillary Clinton conducea în sondaje, Steve Bannon a devenit director executiv (CEO) al campaniei, iar Conway managera ei; Paul Manafort a demisionat pe 19 august (NPR, citat în baza de cunoștințe a echipei; Wikipedia indică 19 august ca dată a numirii, după plecarea lui Manafort). Era a treia conducere a campaniei, după Corey Lewandowski și Manafort.
+Pe 17 august 2016, într-o remaniere făcută în timp ce Hillary Clinton conducea în sondaje, Steve Bannon a devenit director executiv (CEO) al campaniei, iar Conway managera ei; Paul Manafort, marginalizat prin remaniere, și-a dat demisia două zile mai târziu, pe 19 august (Wikipedia, pagina despre Manafort; pagina despre Conway leagă numirea ei de această demisie). Era a treia conducere a campaniei, după Corey Lewandowski și Manafort.
 
 Primele săptămâni au adus o serie de gesturi de lărgire a electoratului, pe care presa le-a pus pe seama noii conduceri, fără ca fiecare să poată fi atribuit personal lui Conway (date **neverificate** în această cercetare, cu excepția primei):
 
@@ -71,7 +71,7 @@ Trump a anunțat numirea pe 22 decembrie 2016. Primele luni au fixat imaginea pu
 - **13 februarie 2017:** spune că consilierul pentru securitate națională Michael Flynn are „încrederea deplină” a președintelui; Flynn demisionează câteva ore mai târziu. Două zile după aceea, emisiunea *Morning Joe* (MSNBC) anunță că nu o mai invită.
 - **29 noiembrie 2017:** preia coordonarea efortului Casei Albe împotriva epidemiei de opioide.
 
-Hatch Act a devenit al doilea front. După o plângere din noiembrie 2017 privind declarațiile ei împotriva candidatului democrat Doug Jones, OSC a constatat pe 6 martie 2018 două încălcări. Pe 13 iunie 2019, OSC i-a recomandat președintelui îndepărtarea ei din funcție pentru încălcări repetate, o recomandare pe care consilierul special Henry Kerner a numit-o fără precedent; la audierea din 26 iunie 2019, Kerner a vorbit de două încălcări în 2018 și 11 în 2019. Trump a calificat recomandarea drept „foarte nedreaptă” și nu a dat-o afară. Reacția ei publică din mai 2019, citată pe larg în presă, a fost sfidătoare: dacă cineva vrea s-o reducă la tăcere prin Hatch Act, „let me know when the jail sentence starts” (anunțați-mă când începe pedeapsa cu închisoarea) (**neverificat** pe sursa primară).
+Hatch Act a devenit al doilea front. După o plângere depusă în noiembrie 2017 de Walter Shaub, fostul șef al Oficiului pentru Etică Guvernamentală, privind declarațiile ei împotriva candidatului democrat Doug Jones, OSC a constatat pe 6 martie 2018 două încălcări, în interviuri televizate din noiembrie și decembrie 2017. Pe 13 iunie 2019, OSC i-a recomandat președintelui îndepărtarea ei din funcție pentru încălcări repetate, o recomandare pe care consilierul special Henry Kerner a numit-o fără precedent; la audierea din 26 iunie 2019, Kerner a vorbit de două încălcări în 2018 și 11 în 2019. Trump a spus că recomandarea pare să-i încalce dreptul la liberă exprimare și nu a dat-o afară. Reacția ei publică din mai 2019 a fost sfidătoare: „Let me know when the jail sentence starts” (anunțați-mă când începe pedeapsa cu închisoarea) (Wikipedia).
 
 Pe 23 august 2020 și-a anunțat plecarea, ca să petreacă mai mult timp cu familia, și a părăsit Casa Albă la sfârșitul lunii. Formula din declarația ei, „less drama, more mama” (mai puțină dramă, mai multă mamă), a fost citată pe larg (**neverificat**).
 
@@ -82,7 +82,7 @@ Pe 23 august 2020 și-a anunțat plecarea, ca să petreacă mai mult timp cu fam
 - **1 martie 2023:** discută cu procurorii din Manhattan în ancheta penală privind plățile făcute de Trump. În martie 2023, ea și George Conway, avocat și critic vocal al lui Trump, își anunță divorțul după 22 de ani de căsnicie.
 - **Decembrie 2023:** le cere parlamentarilor republicani să susțină protecția accesului la contracepție, invocând opinia publică: o mișcare tipică de sondoare, care împinge partidul spre poziția majoritară pe o temă sensibilă.
 - **2024:** este plătită de grupul Club for Growth să pledeze în Congres pentru TikTok și ByteDance, în timpul dezbaterii despre restricționarea aplicației; prezintă emisiunea *Here's The Deal with Kellyanne Conway* pe Fox Nation (iulie–noiembrie); vorbește în a treia seară a convenției republicane.
-- **2025–2026:** sursele consultate nu consemnează funcții sau proiecte noi. Detaliu util pentru capitolul despre sondaje: procesul intentat de Trump sondoarei Ann Selzer după sondajul greșit din Iowa (2024) a fost respins de un tribunal din Iowa pe 23 septembrie 2026, cu interdicția de a fi reintrodus (Wikipedia).
+- **2025–2026:** sursele consultate nu consemnează funcții sau proiecte noi. Detaliu util pentru capitolul despre sondaje: procesul intentat de Trump sondoarei Ann Selzer după sondajul greșit din Iowa (2024) a fost respins pe 23 septembrie 2026 de judecătorul Scott Beattie (districtul judiciar 5 din Iowa), cu interdicția de a fi reintrodus (Wikipedia).
 
 ## 3. Campaniile, pe scurt
 
@@ -122,9 +122,9 @@ Conway nu a scris un manual de metodă. Doctrina ei se reconstituie din declara�
 - **Despre alegătorul ascuns (august 2016, neverificat):** „undercover Trump voter” (alegătorul lui Trump „sub acoperire”), cel care nu recunoaște la telefon, în fața unui operator, ce va vota. Teza: Trump iese mai bine în sondajele online, unde respondentul nu vorbește cu un om.
 - **Despre deficit (23 octombrie 2016, neverificat):** „We are behind” (suntem în urmă). Recunoașterea controlată a veștii proaste, însoțită de explicații despre avantajele adversarei.
 - **Despre fapte (22 ianuarie 2017):** purtătorul de cuvânt a prezentat „alternative facts” (fapte alternative). Ulterior a explicat formula prin „additional facts and alternative information” (fapte suplimentare și informații alternative) și, într-un interviu din martie 2017, prin exemplul „Two plus two is four. Three plus one is four.” (Doi plus doi fac patru. Trei plus unu fac patru.)
-- **Despre verificatorii de fapte (2017, la radio):** „Americans are their own fact checkers” (americanii își verifică singuri faptele), cu argumentul că verificatorii profesioniști ar fi părtinitori.
+- **Despre verificatorii de fapte (februarie 2018, la radio, în emisiunea lui Mark Simone):** „Americans are their own fact checkers” (americanii își verifică singuri faptele), cu argumentul că verificatorii profesioniști ar fi părtinitori.
 - **Despre produsele Ivankăi Trump (9 februarie 2017):** „Go buy it today, everybody” (duceți-vă să le cumpărați azi, toată lumea).
-- **Despre Hatch Act (mai 2019, neverificat):** „Let me know when the jail sentence starts” (anunțați-mă când începe pedeapsa cu închisoarea).
+- **Despre Hatch Act (mai 2019):** „Let me know when the jail sentence starts” (anunțați-mă când începe pedeapsa cu închisoarea).
 - **Despre plecare (august 2020, neverificat):** „less drama, more mama” (mai puțină dramă, mai multă mamă).
 
 Ce reiese, citit ca doctrină: (1) cifrele sunt punctul de plecare, dar alegătorii care nu apar în cifre sunt la fel de reali; (2) vestea proastă se recunoaște, apoi se încadrează; (3) la televiziune nu accepți premisa întrebării; (4) loialitatea publică față de candidat este totală; (5) regulile instituționale sunt tratate ca un teren de luptă, nu ca o limită. Ultimele două puncte au produs cele mai mari costuri din cariera ei (secțiunea 7).
@@ -159,7 +159,7 @@ Lista de mai jos este o sinteză a cercetătorului, nu un text al lui Conway. Fi
 - **Credibilitate în fața candidatului.** Îi putea spune lui Trump că e în urmă și de ce, cu cifre, fără să piardă accesul.
 - **Rețele.** Mișcarea conservatoare, evanghelicii, familia Mercer, Pence: oamenii care trebuiau liniștiți în august 2016 o cunoșteau deja.
 - **Rezistență la presiune.** Ani la rând a acceptat interviuri ostile zilnic, fără să-și piardă calmul în direct.
-- **Simțul pentru alegătorul care nu apare în tabele.** Teza alegătorului ascuns a fost, ca explicație, în mare parte infirmată de AAPOR, dar instinctul din spatele ei (oamenii nu spun tot, iar unii nu răspund deloc) a rămas corect: sondajele l-au subestimat pe Trump în statele-cheie, iar Trafalgar, firma care a inclus în eșantion alegători inactivi de ani buni, a anticipat victoriile lui din Michigan și Pennsylvania (detalii în `carti-metode-tehnici.md`).
+- **Simțul pentru alegătorul care nu apare în tabele.** Teza alegătorului ascuns a fost, ca explicație, în mare parte infirmată de AAPOR, dar instinctul din spatele ei (oamenii nu spun tot, iar unii nu răspund deloc) a rămas corect: sondajele l-au subestimat pe Trump în statele-cheie, iar Trafalgar, firma care a inclus în eșantion alegători inactivi de ani buni, a anticipat victoriile lui din Michigan și Pennsylvania. Aceeași firmă l-a supraestimat însă pe Trump în toate cele șase state disputate pe care le-a sondat (detalii în `carti-metode-tehnici.md`).
 
 ## 7. Eșecuri, scandaluri și lecții
 
@@ -181,9 +181,9 @@ Lecția comună: aproape toate costurile au venit din același loc, loialitatea 
 
 - **Chuck Todd (NBC, 22 ianuarie 2017):** faptele alternative „are not facts. They're falsehoods.” (nu sunt fapte, sunt falsuri).
 - **Dan Rather:** formula este „orwelliană”. **Jill Abramson**, fost redactor-șef al *New York Times*: faptele alternative sunt „pur și simplu minciuni”. Vânzările romanului *1984* al lui George Orwell au urcat pe primul loc pe Amazon după interviu, iar editura Penguin a comandat un tiraj suplimentar de 75.000 de exemplare (Wikipedia).
-- **Profesia de relații publice:** Public Relations Society of America a criticat folosirea formulei de un purtător de cuvânt de rang înalt. Lingviștii germani au desemnat „alternative Fakten” cuvântul nepotrivit al anului 2017; au urmat lingviștii austrieci.
-- **Avocații:** un grup de profesori de drept a depus o plângere disciplinară împotriva ei la baroul din Washington, invocând declarațiile false.
-- **Trump:** a numit „foarte nedreaptă” recomandarea OSC și a păstrat-o în funcție până când a plecat ea, în august 2020.
+- **Profesia de relații publice:** Public Relations Society of America a criticat folosirea formulei de un purtător de cuvânt de rang înalt. Lingviștii austrieci au ales formula „cuvântul nepotrivit al anului” în decembrie 2017, iar cei germani au desemnat „alternative Fakten” drept „Unwort” al anului 2017, pe 16 ianuarie 2018.
+- **Avocații:** pe 23 februarie 2017, cincisprezece profesori de drept au depus o plângere disciplinară împotriva ei la baroul din Washington (D.C. Bar), invocând regula care interzice necinstea și declarațiile false.
+- **Trump:** a respins recomandarea OSC, invocând dreptul ei la liberă exprimare, și a păstrat-o în funcție până când a plecat ea, în august 2020.
 - **Celinda Lake**, sondoare democrată, a semnat cu ea o carte în 2005, semn de respect profesional peste linia de partid.
 - **Recunoașterea profesională:** premiul „Crystal Ball” (2004) și titlul, nedisputat, de primă femeie care a condus o campanie prezidențială americană câștigătoare.
 - **Ironia culturii pop:** premiul Zmeura de Aur (Golden Raspberry) pentru cea mai proastă actriță în rol secundar, în 2019, pentru apariția ei în documentarul *Fahrenheit 11/9*.
@@ -227,7 +227,7 @@ Lecția comună: aproape toate costurile au venit din același loc, loialitatea 
 
 ## 10. Ce nu a putut fi verificat
 
-- Citatele „undercover Trump voter” (august 2016), „We are behind” (octombrie 2016), „Let me know when the jail sentence starts” (mai 2019) și „less drama, more mama” (august 2020) sunt larg citate, dar nu au fost confruntate cu sursa primară.
+- Citatele „undercover Trump voter” (august 2016), „We are behind” (octombrie 2016) și „less drama, more mama” (august 2020) sunt larg citate, dar nu au fost confruntate cu sursa primară. Citatul despre „jail sentence” (mai 2019) este confirmat de Wikipedia.
 - Gesturile de campanie din august–septembrie 2016 (Louisiana, „What do you have to lose?”, Mexic, Detroit, planul pentru copii) și relatarea despre contul de Twitter sunt din memoria documentară a cercetătorului.
 - Anii contractelor cu Kemp, Quayle, Thompson și Pence; rolul ei în alegerea lui Pence pe tichet.
 - Episodul „cuptoarelor-cameră” (martie 2017).

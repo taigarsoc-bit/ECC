@@ -21,7 +21,10 @@ Lista surselor folosite pentru dosarul agentului **conway**, cu statutul fiecăr
 
 - [Wikipedia: Kellyanne Conway](https://en.wikipedia.org/wiki/Kellyanne_Conway) — biografia, clienții, campania din 2016, mandatul de consilieră, Hatch Act, activitățile din 2021–2024. Citită integral, inclusiv lista de referințe.
 - [Wikipedia: Alternative facts](https://en.wikipedia.org/wiki/Alternative_facts) — schimbul de replici cu Chuck Todd, explicațiile ulterioare, reacțiile (Dan Rather, Jill Abramson, PRSA), vânzările romanului *1984*, plângerea la barou.
-- [Wikipedia: Hatch Act of 1939](https://en.wikipedia.org/wiki/Hatch_Act_of_1939) — plângerea din noiembrie 2017, constatările OSC și recomandarea din iunie 2019.
+- [Wikipedia: Hatch Act of 1939](https://en.wikipedia.org/wiki/Hatch_Act_of_1939) — plângerea lui Walter Shaub din noiembrie 2017, constatările OSC și recomandarea din iunie 2019.
+- [Wikipedia: Paul Manafort](https://en.wikipedia.org/wiki/Paul_Manafort) — remanierea din 17 august 2016 și demisia lui Manafort, două zile mai târziu.
+- [Channel 4 News: „Revealed: Trump campaign strategy to deter millions of Black Americans from voting in 2016” (28 septembrie 2020)](https://www.channel4.com/news/revealed-trump-campaign-strategy-to-deter-millions-of-black-americans-from-voting-in-2016) — categoria „Deterrence” și cei 3,5 milioane de afro-americani marcați astfel.
+- [Wikipedia: Cambridge Analytica](https://en.wikipedia.org/wiki/Cambridge_Analytica) — cele circa 87 de milioane de profiluri, investiția Mercer, amenda FTC de 5 miliarde de dolari aplicată Facebook.
 - [Wikipedia: Donald Trump 2016 presidential campaign](https://en.wikipedia.org/wiki/Donald_Trump_2016_presidential_campaign) — doar caseta cu echipa (Conway manager, Fabrizio sondor); restul paginii nu a fost procesat.
 - [Foreign Policy, Eli Clifton: „Meet Donald Trump's Islamophobia Expert” (8 decembrie 2015)](https://foreignpolicy.com/2015/12/08/donald-trump-frank-gaffney-islamophobia-poll/) — sondajul „the Polling Company/Woman Trend” pentru Center for Security Policy: 600 de respondenți, panel opt-in, critica AAPOR.
 - [Wikipedia: Center for Security Policy](https://en.wikipedia.org/wiki/Center_for_Security_Policy) și [Wikipedia: Frank Gaffney](https://en.wikipedia.org/wiki/Frank_Gaffney) — contextul organizației care a comandat sondajul și critica lui Eli Clifton.
@@ -57,7 +60,7 @@ Lista surselor folosite pentru dosarul agentului **conway**, cu statutul fiecăr
 
 ### Pagini și articole
 
-- [NPR: remanierea din campania Trump (17 august 2016)](https://www.npr.org/2016/08/17/490324249/trump-shakes-up-top-campaign-staff-with-less-than-three-months-to-election-day) — accesul a fost refuzat la verificare; data numirii lui Conway este preluată din baza de cunoștințe a echipei.
+- [NPR: remanierea din campania Trump (17 august 2016)](https://www.npr.org/2016/08/17/490324249/trump-shakes-up-top-campaign-staff-with-less-than-three-months-to-election-day) — pagina nu a răspuns la verificare (eroare 503); data de 17 august este confirmată de pagina Wikipedia despre Manafort.
 - [The Hill: emisiunea lui Kellyanne Conway pe Fox Nation (8 iulie 2024)](https://thehill.com/homenews/media/4760089-kellyanne-conway-fox-nation-show/) — referință din pagina Wikipedia.
 - [The Washington Post: anunțul divorțului soților Conway (4 martie 2023)](https://www.washingtonpost.com/lifestyle/2023/03/04/kellyanne-conway-george-conway-divorce/) — referință din pagina Wikipedia.
 - [Bloomberg: Trump spune că se aștepta să piardă din cauza sondajelor (decembrie 2016)](https://www.bloomberg.com/politics/articles/2016-12-14/trump-says-he-expected-to-lose-election-because-of-poll-results) — citat în raportul AAPOR.
@@ -68,8 +71,8 @@ Lista surselor folosite pentru dosarul agentului **conway**, cu statutul fiecăr
 
 ### Cărți
 
-- Kellyanne Conway și Celinda Lake, *What Women Really Want: How American Women Are Quietly Erasing Political, Racial, Class, and Religious Lines to Change the Way We Live* (2005; editura, Free Press, neverificată).
-- Kellyanne Conway, *Here's the Deal: A Memoir* (2022; editura, Threshold Editions, neverificată).
+- Kellyanne Conway și Celinda Lake, *What Women Really Want: How American Women Are Quietly Erasing Political, Racial, Class, and Religious Lines to Change the Way We Live* (Free Press, 2005; editura confirmată de Wikipedia, subtitlul neverificat).
+- Kellyanne Conway, *Here's the Deal: A Memoir* (Threshold Editions, 2022; editura confirmată de Wikipedia).
 - Richard Wirthlin și Wynton C. Hall, *The Greatest Communicator: What Ronald Reagan Taught Me About Politics, Leadership, and Life* (2004).
 - Stan Greenberg: *Middle Class Dreams* (1995), *The Two Americas* (2004), *Dispatches from the War Room* (2009), *America Ascendant* (2015), *RIP GOP* (2019).
 - Mark Penn și E. Kinney Zalesne, *Microtrends* (2007); Mark Penn, *Microtrends Squared* (2018).
@@ -87,8 +90,14 @@ Lista surselor folosite pentru dosarul agentului **conway**, cu statutul fiecăr
 
 ## Ce trebuie reverificat înainte de folosirea publică
 
-- Citatele marcate „neverificat” în celelalte trei fișiere: „undercover Trump voter”, „We are behind”, „Let me know when the jail sentence starts”, „less drama, more mama”, declarația despre „inima” candidatului.
-- Subtitlul și editura cărții din 2005; editura și data memoriilor din 2022; editurile cărților lui Wirthlin, Greenberg și Penn.
+- Citatele marcate „neverificat” în celelalte trei fișiere: „undercover Trump voter”, „We are behind”, „less drama, more mama”, declarația despre „inima” candidatului.
+- Subtitlul cărții din 2005; luna apariției memoriilor din 2022; editurile cărților lui Wirthlin, Greenberg și Penn.
 - Atribuirile din campania din 2016 (gesturile din august–septembrie, controlul contului de Twitter).
 - Detaliile metodelor lui Wirthlin (sistemul de simulare din 1980, testarea discursurilor cu butoane) și titlul memoriului lui Caddell din 1979.
 - Orice activitate a lui Conway din 2025–2026, nedocumentată în sursele consultate.
+
+## Notă de verificare
+
+- **Data și volumul:** 10 decembrie 2026; 41 de afirmații verificate prin citirea directă a paginilor (Wikipedia, raportul AAPOR din 2017 extras din PDF, *Foreign Policy*, Channel 4 News); motorul de căutare nu a fost disponibil (cota epuizată).
+- **Corecturi principale:** remanierea din 17 august 2016 și demisia lui Manafort pe 19 august; „Americans are their own fact checkers” datează din februarie 2018, nu din 2017; austriecii au ales „alternative facts” înaintea germanilor (decembrie 2017, respectiv 16 ianuarie 2018); plângerea la barou a 15 profesori (23 februarie 2017); reacția lui Trump la OSC a invocat libertatea de exprimare; procesul Selzer, mutat la instanța statală în iunie 2025 și respins de judecătorul Scott Beattie; Trafalgar l-a supraestimat pe Trump în toate cele șase state; Greenberg a folosit, nu a inventat, „Biden Republicans”; confirmate citatul „jail sentence” și editurile Free Press și Threshold.
+- **Îndoieli rămase:** citatele „undercover Trump voter”, „We are behind”, „less drama, more mama” și declarația despre „inima” lui Trump; subtitlul cărții din 2005; detaliile metodelor lui Wirthlin; memoriul „Of Crisis and Destiny”; cifrele din Legea 115/2015 pentru 2028; orice activitate a lui Conway în 2025–2026 (nimic consemnat în sursele citite).

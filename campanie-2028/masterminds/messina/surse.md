@@ -30,6 +30,8 @@ Sursele dosarului agentului **messina**, consultate până la 10 decembrie 2026.
 - [Adrian Durbin, „You're Writing for the Wrong Reader”, 17 iunie 2026](https://messinamemo.substack.com/p/youre-writing-for-the-wrong-reader) — scrisul pentru asistenții AI.
 - [„Same Band, Bigger Stage”, 14 octombrie 2026](https://messinamemo.substack.com/p/same-band-bigger-stage) — anunțul Fortius Global.
 - [Eseul despre cei patru M republicat pe site-ul The Messina Group](https://themessinagroup.com/op-ed-the-4-ms-that-make-or-break-a-campaign/) — aceeași doctrină, versiunea firmei.
+- [Ben Mallet, „Executives Function”, 6 august 2026](https://messinamemo.substack.com/p/executives-function) — preferința alegătorilor pentru experiența executivă.
+- [Jim Messina și Hannah Muldavin, „How Democrats Can Start 2027 on the Right Foot”, 9 decembrie 2026](https://messinamemo.substack.com/p/how-democrats-can-start-2027-on-the) — victoria timpurie pe costul vieții.
 
 ## Campania din 2012: reportaje
 
@@ -44,12 +46,13 @@ Sursele dosarului agentului **messina**, consultate până la 10 decembrie 2026.
 - [InfoWorld despre analiza de date în campania Obama](https://www.infoworld.com/article/2613587/the-real-story-of-how-big-data-analytics-helped-obama-win.html) — infrastructura, Airwolf, Media Optimizer.
 - [Sasha Issenberg despre Project Narwhal, Slate, februarie 2012](https://www.slate.com/articles/news_and_politics/victory_lab/2012/02/project_narwhal_how_a_top_secret_obama_campaign_program_could_change_the_2012_race_.html) — baza de date unică.
 - [Articolul Wikipedia despre Project Narwhal](https://en.wikipedia.org/wiki/Project_Narwhal) — inginerii, exercițiile de criză.
-- [RealClearInvestigations despre tweetul lui Carol Davidsen, martie 2018](https://www.realclearinvestigations.com/links/2018/03/19/obama_staffer_facebook_knew_campaign_improperly_took_data_110669.html) — citatul despre rețeaua de prieteni.
+- [AP, preluat de KOMO News, 21 martie 2018](https://komonews.com/news/nation-world/obama-campaign-advisers-say-they-used-facebook-data-properly-03-21-2018) — tweeturile lui Carol Davidsen din 18 martie 2018 și replica lui Rayid Ghani.
+- [ABC News, 2 iulie 2012](https://abcnews.com/blogs/politics/2012/07/friends-with-benefits-pro-obama-superpac-running-almost-100-of-all-anti-bain-ads/) — spoturile anti-Bain, după Kantar CMAG.
+- [Fișa FEC a comitetului Obama for America, ciclul 2012](https://www.fec.gov/data/committee/C00431445/?cycle=2012) — încasările și cheltuielile din iunie 2012.
 
 ## Campania din 2012: documente ale echipei
 
 - [Bilanțul „Obama by the numbers”, arhivat de p2012.org](https://www.p2012.org/obama/obamabythenumbers.html) — birouri, echipe de cartier, contacte.
-- [Studiul de caz Blue State Digital despre Quick Donate](https://bluestate.co/?p=1521) — cifrele plății dintr-un clic (sursă interesată: firma care l-a construit).
 - [Prezentarea „Inside the Cave”, circulată online](https://www.slideshare.net/slideshow/inside-the-cave-49082901/49082901) — nu a putut fi citită.
 
 ## Biografie, Casa Albă și controverse
@@ -72,24 +75,23 @@ Sursele dosarului agentului **messina**, consultate până la 10 decembrie 2026.
 - [Channel 4 News despre campania digitală conservatoare din 2015](https://channel4.com/news/conservative-snp-election-victory-social-media-behind-scenes) — publicul-țintă de 100.000 de oameni.
 - [The Register despre Facebook și alegerile britanice, 30 mai 2017](https://www.theregister.co.uk/2017/05/30/facehook_and_british_general_elections) — cheltuielile pe Facebook, datele Acxiom.
 - [Oxford Internet Institute despre partidele britanice după 2015](https://www.oii.ox.ac.uk/digital-era-political-parties-post-ge2015/) — comparația cheltuielilor digitale ale partidelor.
-- [Jim Waterson, BuzzFeed, despre cele 1,2 milioane de lire cheltuite pe Facebook](https://www.buzzfeed.com/jimwaterson/how-the-tories-spent-ps12-million-on-facebook-adverts-in-run-up-to-election) — strategii digitali ai campaniei.
 - [Mark Pack despre rolul lui Messina în referendumul european](https://markpack.org.uk/137073/jim-messina-european-referendum) — rolul lui Messina la referendumul european.
 - [Articolul Wall Street Journal din 23 februarie 2016 (copie PDF)](https://www.gunsterstrategies.com/app/uploads/2023/10/wsj-brexit-1-2.23.16.pdf) — angajarea la Britain Stronger in Europe.
 - [Daily Caller, 24 februarie 2016](https://dailycaller.com/2016/02/24/obamas-campaign-manager-takes-top-job-with-conservative-prime-minister/) — aceeași angajare.
-- [The Nation, „In Brexit's Wake”](https://www.thenation.com/article/archive/in-brexits-wake/) — modelul care dădea „Remain” 52–48.
+- [John Harris, The Nation, 21 martie 2017](https://www.thenation.com/article/archive/in-brexits-wake/) — modelul care dădea „Remain” 52–48.
 - [Il Post despre Messina și referendumul italian, 5 decembrie 2016](https://www.ilpost.it/2016/12/05/jim-messina/) — prima întâlnire cu Renzi și rolul în campanie.
-- [Linkiesta, mai 2016](https://www.linkiesta.it/2016/05/referendum-renzi-e-la-maledizione-del-guru-americano/) — strategia „Sì” și limitele impuse de confidențialitatea datelor.
-- [La Voce di New York, 7 decembrie 2016](https://lavocedinewyork.com/news/politica/2016/12/07/referendum-ma-quanti-errori-nella-comunicazione-del-si/) — onorariul raportat de circa 400.000 de euro.
+- [Articolul Wikipedia despre referendumul constituțional italian din 2016](https://en.wikipedia.org/wiki/2016_Italian_constitutional_referendum) — rezultatul (59,11% „Nu”) și demisia lui Renzi.
+- [Linkiesta, 19 mai 2016](https://www.linkiesta.it/2016/05/referendum-renzi-e-la-maledizione-del-guru-americano/) — strategia „Sì” și limitele impuse de confidențialitatea datelor.
+- [Francesco Taddeucci, La Voce di New York, 7 decembrie 2016](https://lavocedinewyork.com/news/politica/2016/12/07/referendum-ma-quanti-errori-nella-comunicazione-del-si/) — onorariul raportat de circa 400.000 de euro.
 - [La Notizia despre onorariul italian](https://www.lanotiziagiornale.it/?p=114907) — varianta de circa 100.000 de euro.
 - [Vozpópuli despre consilierul secret al Partidului Popular](https://www.vozpopuli.com/espana/mariano_rajoy-elecciones_26j-partido_popular_pp-secreto-asesor-isabelle_wright-campana-partido_popular-obama-elecciones_26j_0_931706849.html) — contractul spaniol din 2016.
 - [Bloomberg, 24 aprilie 2017](https://www.bloomberg.com/news/articles/2017-04-24/may-said-to-hire-jim-messina-for-u-k-conservative-election-team-j1vx4am1) — angajarea de către Theresa May.
 - [IBTimes UK despre disputele din tabăra conservatoare după vot](https://www.ibtimes.co.uk/barack-obamas-election-guru-caught-tory-blame-games-over-uk-vote-1626290) — afirmația lui Nick Timothy.
 - [Shropshire Star, relatare PA despre cartea lui Cowley și Kavanagh, 27 septembrie 2018](https://www.shropshirestar.com/news/uk-news/2018/09/27/obama-advisers-catastrophic-modelling-made-tories-confident-for-2017-election/) — citatele lui Cowley, preluate din rezultatele căutării; pagina nu a putut fi deschisă direct.
-- [Recenzia LSE a cărții *The British General Election of 2017*](https://blogs.lse.ac.uk/politicsandpolicy/book-review-the-british-general-election-of-2017) — contextul volumului.
 
 ## Cărți
 
-- [*Campaign for President: The Managers Look at 2012*, fișa de carte (ISBN 978-1-4422-2246-5)](https://www.bookwire.com/book/USA/Campaign-for-President-9781442222465-Harvard-Kennedy-School-The-Institute-of-Politics--42996545) și [pagina conferinței Harvard din 2012](https://iop.harvard.edu/programs/conferences/campaign-managers-conference/2012-conference) — dialogul dintre managerii de campanie.
+- [*Campaign for President: The Managers Look at 2012*, fișa de carte (ISBN 978-1-4422-2246-5)](https://rowman.com/ISBN/9781442222465/Campaign-for-President-The-Managers-Look-at-2012) și [pagina conferinței Harvard din 2012](https://iop.harvard.edu/programs/conferences/campaign-managers-conference/2012-conference) — dialogul dintre managerii de campanie.
 - [Richard Wolffe, *The Message*, pagina editurii](https://www.hachettebookgroup.com/titles/richard-wolffe/the-message/9781455581566/) și [recenzia Kirkus](https://www.kirkusreviews.com/book-reviews/richard-wolffe/the-message/print) — campania din interior și scepticismul față de mitul tehnologiei.
 - [Mark Halperin și John Heilemann, *Double Down*, pagina editurii](https://penguinrandomhouse.com/books/308448/double-down-by-mark-halperin-and-john-heilemann) și [articolul Wikipedia despre carte](https://en.wikipedia.org/wiki/Double_Down_%28book%29) — cronica jurnalistică a cursei din 2012.
 - [Articolul Wikipedia despre Tim Shipman](https://en.wikipedia.org/wiki/Tim_Shipman) — cărțile *All Out War* și *Fall Out*.
@@ -107,6 +109,8 @@ Sursele dosarului agentului **messina**, consultate până la 10 decembrie 2026.
 - [Research Live despre rebranding și lansarea britanică](https://www.research-live.com/article/news/rebrand-and-uk-launch-for-the-messina-group/id/5153836) — MCM² și biroul de la Londra.
 - [Provoke Media despre lansarea Fortius Global](https://www.provokemedia.com/latest/article/obama-campaign-manager-jim-messina-launches-fortius-global) — cele cinci arii de practică.
 - [PublicAffairsNetworking despre Fortius și MCM²](https://www.publicaffairsnetworking.com/news/obama-s-campaign-manager-jim-messina-expands-to-the-uk-with-fortius-and-mcm-) — Ben Mallet, Ty Matsdorf.
+- [Site-ul The Messina Group](https://themessinagroup.com/) — clienții și liderii menționați promoțional.
+- [Site-ul Greenbrier](https://greenbrier.partners/) — „a division of The Messina Group”.
 
 ## Dan Wagner și Civis Analytics
 
@@ -114,8 +118,12 @@ Sursele dosarului agentului **messina**, consultate până la 10 decembrie 2026.
 - [Bloomberg despre investiția lui Eric Schmidt, 30 mai 2013](https://www.bloomberg.com/news/articles/2013-05-30/googles-eric-schmidt-invests-in-obamas-big-data-brains) — fondarea Civis.
 - [Built In Chicago despre runda de 22 de milioane de dolari](https://www.builtinchicago.org/articles/civis-lands-22m-fresh-funding-drive-capital-alphabet-s-eric-schmidt-others) și [despre runda de 30 de milioane](https://www.builtinchicago.org/articles/civis-analytics-raises-30m-series-b-hiring) — finanțarea.
 - [Civis despre produsul Creative Focus](https://medium.com/civis-analytics/find-your-best-messages-with-creative-focus-c59dacde98af) și [analiza „popularity does not equal persuasiveness”](https://medium.com/civis-analytics/with-message-testing-popularity-does-not-equal-persuasiveness-2da200ecc3a8) — testarea randomizată a mesajelor.
-- [Raportul Civis despre testarea reclamelor pentru Senat în 2020](https://www.civisanalytics.com/research-report/2020-senate-creative-testing-analysis/) — spoturile cu oameni obișnuiți.
 - [Comunicatul Civis despre autorizarea FedRAMP Moderate](https://www.civisanalytics.com/press-releases/civis-achieves-fedramp-moderate-authorization) și [despre competența AWS în AI generativ](https://www.civisanalytics.com/press-releases/civis-achieves-aws-generative-ai-competency) — evoluția recentă a firmei.
+
+## Alegerile locale din România
+
+- [Articolul Wikipedia despre alegerile pentru primăria Bucureștiului din 2025](https://en.wikipedia.org/wiki/2025_Bucharest_mayoral_election) — scorul lui Ciprian Ciucu și prezența.
+- [Articolul Wikipedia în limba română despre alegerile locale din București din 2020](https://ro.wikipedia.org/wiki/Alegeri_locale_%C3%AEn_Bucure%C8%99ti,_2020) — scorurile din sectoare.
 
 ## Dosarele echipei folosite
 
@@ -128,13 +136,21 @@ Sursele dosarului agentului **messina**, consultate până la 10 decembrie 2026.
 
 ## Ce nu am putut verifica
 
-- Articolul Time din 7 noiembrie 2012 nu a putut fi deschis direct; citatele lui sunt preluate prin Vice și Marketplace, iar eșantionul de 29.000 de interviuri în Ohio, menționat în alte dosare ale echipei, nu a putut fi reconfirmat.
-- Eseul lui Messina din Financial Times despre „trei M” (2020) și titlul articolului din New York Times din noiembrie 2016 menționat de The Outline.
-- Plata de circa 276.000 de lire pentru campania „Remain”: am văzut doar rezumatul unui motor de căutare al articolului din Scottish Daily Mail (martie 2017).
-- Onorariul din Italia: sursele dau fie circa 400.000, fie circa 100.000 de euro.
-- Consultanța pentru Enrique Peña Nieto și Mauricio Macri și afirmația că firma a lucrat pentru peste 15 lideri: apar doar în materiale promoționale.
-- Ce scriu exact despre Messina cărțile lui Tim Shipman și cartea lui Tim Ross, *Why the Tories Won* (an, editură, conținut): bugetul de căutări s-a epuizat înainte de verificare.
-- Sfatul atribuit lui Steven Spielberg („blow up the campaign”), găsit într-un singur rezultat de căutare.
-- Cifra de 78% pentru distribuirea țintită (afirmația lui Messina) și statisticile Quick Donate (afirmația firmei care l-a construit).
-- Cifrele din eseul lui Adrian Durbin despre asistenții AI și conținutul eseului „Executives Function” (august 2026), cunoscut doar din descrierea din arhivă.
+- Articolul Time din 7 noiembrie 2012 și articolele Bloomberg Businessweek (iunie și noiembrie 2012) nu au putut fi deschise direct; citatele sunt preluate prin Vice, Marketplace, Fortune și Mark Pack. Cifra de circa 690 de milioane de dolari, afirmația că „I will be outspent” a bătut 17 variante și fraza lui Ben LaBolt despre „nuclear codes” rămân neverificate direct.
+- Formularea atribuită lui Carol Davidsen despre extragerea „the whole social graph”; citatul atribuit lui Eric Schmidt despre „cea mai bine condusă campanie” și distincția „fraudulos” atribuită lui Messina în 2018 au fost eliminate, fiindcă nu au fost găsite în surse.
+- Citatele directe ale lui Philip Cowley din presă și detaliile relatării PA; am păstrat doar comunicatul QMUL.
+- Plata de circa 276.000 de lire pentru campania „Remain” (doar un rezumat de motor de căutare al unui articol din Scottish Daily Mail) și onorariul din Italia (circa 400.000 sau circa 100.000 de euro, după sursă).
+- Consultanța pentru Enrique Peña Nieto și Mauricio Macri și afirmația că firma a lucrat pentru peste 15 lideri: apar doar în materiale promoționale. Anul în care Greenbrier a devenit divizie a grupului.
+- Episodul Romanoff: numărul exact de posturi discutate („trei”).
+- Ce scriu exact despre Messina cărțile lui Tim Shipman și cartea lui Tim Ross, *Why the Tories Won*.
+- Raportul Civis din 2020 despre testarea reclamelor (nu mai este online), statisticile Quick Donate, cifra de 78% pentru distribuirea țintită (afirmația lui Messina) și statisticile din eseul lui Adrian Durbin, preluate din surse terțe.
+- Titlul articolului de opinie din New York Times din noiembrie 2016 menționat de The Outline și eseul despre „trei M” din Financial Times (2020).
+- Respingerea în Senat (2 iunie 2026) a alegerii primarilor în două tururi și decizia Google din noiembrie 2024 privind reclamele politice: preluate din dosarele echipei, fără verificare proprie în această rundă; votul final al Camerei Deputaților nu a fost găsit.
 - Textul volumului *Campaign for President* și prezentarea „Inside the Cave”, la care nu am avut acces.
+
+## Notă de verificare
+
+- Verificare făcută pe 10 decembrie 2026: circa 75 de afirmații confruntate cu surse accesibile online (presă, documente ale campaniei, newsletterul lui Messina, FEC, Wikipedia, texte de lege).
+- Corecturi principale: citatul despre Reddit aparține unui oficial anonim, nu lui Messina; cele 66.000 de simulări sunt relatarea presei; citatul lui Eric Schmidt și distincția „fraudulos” au fost eliminate; „Executives Function” este scris de Ben Mallet; datele conferinței de la Harvard (28–29 noiembrie 2012), cheltuielile pe Facebook din 2015 și accesul la Registrul electoral (doar partidele) au fost corectate.
+- Au fost eliminate cinci linkuri moarte (BuzzFeed, LSE, Bookwire, Civis, Blue State Digital) și înlocuite sursele inaccesibile cu AP, ABC News și FEC.
+- Îndoieli rămase: articolele Bloomberg și Time citite doar indirect, cifrele promoționale ale firmelor lui Messina și regulile electorale românești pentru 2028, care trebuie reverificate înainte de campanie.

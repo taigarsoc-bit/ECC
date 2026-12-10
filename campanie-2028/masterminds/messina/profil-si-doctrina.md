@@ -161,7 +161,7 @@ Citatele sunt verificate în sursele indicate; traducerile aparțin dosarului.
 - **„Targeted sharing” (distribuirea țintită).** Aplicația de Facebook din 2012 a folosit date despre prietenii celor care o instalau, fără acordul acelor prieteni. Pe 18 martie 2018, Carol Davidsen, fosta directoare pentru integrarea datelor și analiza media a campaniei (care coordonase și instrumentul Optimizer), a scris pe Twitter că Facebook le permisese accesul „because they were on our side” (pentru că era de partea noastră) și că proiectul fusese singurul care „felt creepy, even though we played by the rules” (a părut înfiorător, deși am respectat regulile) (AP, 21 martie 2018). Formularea, larg citată, despre extragerea „the whole social graph” (întreaga rețea de prieteni) nu a fost verificată direct. Rayid Ghani, șeful echipei științifice a campaniei, a replicat că echipa nu a obținut datele de contact ale prietenilor și nu i-a contactat direct. PolitiFact (22 martie 2018) a calificat drept „Half True” comparația cu Cambridge Analytica: aplicația lui Obama fusese descărcată de peste un milion de ori, iar în niciunul dintre cazuri prietenii nu își dăduseră acordul. Lecție: în UE, în 2028, o asemenea extragere ar fi ilegală (⛔).
 - **Anul 2016.** Patru curse, trei înfrângeri mari: Brexit, referendumul lui Renzi și Clinton. Cu cinci zile înainte de alegerile americane, într-un articol de opinie din New York Times, minimaliza riscul unui șoc „de tip Brexit” (după The Outline; titlul articolului nu a fost verificat).
 - **Anul 2017.** Modelul greșit, ironia la adresa YouGov, majoritatea pierdută.
-- **Conflicte de interese.** În 2019, Popular Information a scris că TMG avea peste 70 de clienți corporativi, majoritatea nedezvăluiți, în timp ce Messina comenta politică la televiziune.
+- **Conflicte de interese.** În 2019, Popular Information a scris că TMG avea peste 70 de clienți corporativi, majoritatea nedezvăluiți, și că Messina stătea în consiliul de administrație al PillPack, în timp ce comenta politică la televiziune.
 - **OFA.** Criticii de stânga spun că mișcarea de voluntari din 2008–2012 a devenit un aparat condus de sus.
 
 Lecția de ansamblu: Messina a fost excelent în optimizarea unei mașini care avea deja un candidat puternic și un mesaj clar. Acolo unde candidatul, mesajul sau contextul erau slabe (2016, 2017), datele n-au putut compensa, iar încrederea excesivă în model a agravat eroarea.
@@ -169,9 +169,9 @@ Lecția de ansamblu: Messina a fost excelent în optimizarea unei mașini care a
 ## 8. Colegi, admiratori și critici
 
 - **Colegi de echipă.** Dan Wagner (Peștera, apoi fondatorul Civis Analytics), Mitch Stewart și Jeremy Bird (teren), Ethan Roeder (date), Harper Reed (tehnologie), Carol Davidsen (cumpărarea de spațiu TV cu „Optimizer”), David Nickerson (experimente), Lynton Crosby (2015, 2017), Tara Corrigan, Ty Matsdorf și Ben Mallet (MCM²).
-- **Admiratori.** Eric Schmidt; jurnalista Katty Kay („never bet against Jim Messina's election savvy”, nu paria niciodată împotriva instinctului electoral al lui Jim Messina); Tim Shipman, care numea modelul lui „the gold standard” (standardul de aur). Ultimele două citate apar pe site-ul firmei, deci sunt selectate promoțional.
-- **Critici.** Ari Berman (The Nation, 2011, „Obama's Enforcer”); Alex Nichols (The Outline, 2017), care îl numește „fraud” (impostor); Walker Bragman (Paste, 2017), care se întreabă dacă e cel mai slab consultant politic din lume; Judd Legum (Popular Information, 2019). Un strateg democrat anonim, citat de The Outline: „There is not a bone in [Messina's] body that speaks to or comprehends the idea of a movement” (nu are niciun os în corp care să înțeleagă ideea de mișcare).
-- **Critica academică.** Eitan Hersh (*Hacking the Electorate*, 2015) arată că imaginea pe care o au campaniile despre alegători depinde de datele publice disponibile; Nickerson și Rogers avertizează că rolul datelor cumpărate este supraevaluat.
+- **Admiratori.** Eric Schmidt, pe care l-a consultat în 2011 și care a finanțat ulterior Civis Analytics (fără un citat verificat); jurnalista Katty Kay (BBC: „never bet against Jim Messina's election savvy”, nu paria niciodată împotriva instinctului electoral al lui Jim Messina); Tim Shipman, care scria că modelul lui Messina era cel pe care campania îl considera „the gold standard” (standardul de aur) și că „Jim Messina's model very accurately predicted the results” (modelul lui a prezis foarte exact rezultatele). Ultimele două citate apar pe site-ul firmei, deci sunt selectate promoțional.
+- **Critici.** Ari Berman (The Nation, 2011, „Obama's Enforcer”); Alex Nichols (The Outline, 2017), care îl numește „fraud” (impostor); Walker Bragman (Paste, 2017), care se întreabă dacă e cel mai slab consultant politic din lume; Judd Legum (Popular Information, 2019). Un strateg democrat anonim, citat inițial de The Nation (2011) și preluat de The Outline: „There is not a bone in [Messina's] body that speaks to or comprehends the idea of a movement and that grassroots energy” (nu are niciun os în corp care să înțeleagă ideea de mișcare și energia de la bază).
+- **Critica academică.** Eitan Hersh (*Hacking the Electorate*, 2015) arată că imaginea pe care o au campaniile despre alegători depinde de datele publice disponibile, iar cercetarea lui, citată de PolitiFact (2018), a găsit că nici tacticile din 2012, nici cele ale Cambridge Analytica nu au fost foarte eficiente; Nickerson și Rogers avertizează că rolul datelor cumpărate este supraevaluat.
 
 ## 9. Cronologie
 
@@ -184,13 +184,13 @@ Lecția de ansamblu: Messina a fost excelent în optimizarea unei mașini care a
 - **iunie 2008** — șef de cabinet național al campaniei Obama.
 - **2009–2011** — adjunct al șefului de cabinet la Casa Albă (20 ianuarie 2009 – 26 ianuarie 2011).
 - **ianuarie 2011** — manager al campaniei de realegere; video-ul de strategie apare pe 25 aprilie.
-- **iunie 2011** — Dan Wagner devine director de analiză.
+- **iunie 2011** — Dan Wagner este deja director de analiză.
 - **6 noiembrie 2012** — Obama este reales: 51,1%, 332 de voturi electorale.
 - **2013** — președinte al Organizing for Action; fondează The Messina Group; în august este angajat de conservatorii britanici.
 - **23 ianuarie 2014** — anunțat copreședinte al Priorities USA Action.
 - **7 mai 2015** — conservatorii câștigă majoritatea absolută (330 de locuri).
 - **2016** — Brexit (23 iunie, pierdut), Spania (26 iunie, PP crește), Clinton (8 noiembrie, pierdut), Italia (4 decembrie, pierdut).
-- **8 iunie 2017** — conservatorii pierd majoritatea (317 locuri); în același an TMG cumpără Greenbrier.
+- **8 iunie 2017** — conservatorii pierd majoritatea (317 locuri).
 - **2019** — Popular Information scrie despre clienții corporativi nedezvăluiți.
 - **august 2025** — eseul „The 1988 Trap” în *The Messina Memo*.
 - **aprilie–iulie 2026** — seria „Mythbusting Before the Midterms” și eseul despre cei patru M.

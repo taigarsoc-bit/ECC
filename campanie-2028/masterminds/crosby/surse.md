@@ -51,7 +51,6 @@ Nu am găsit un documentar, o prelegere video sau un interviu lung, verificabil,
 - [Articolul Wikipedia despre alegerile generale britanice din 2015](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election) (citită direct).
 - [Articolul Wikipedia despre Craig Mackinlay și dosarul South Thanet](https://en.wikipedia.org/wiki/Craig_Mackinlay) (citită direct).
 - [Articolul Wikipedia despre Grant Shapps](https://en.wikipedia.org/wiki/Grant_Shapps) (citită direct).
-- [Declarația Crown Prosecution Service despre cheltuielile electorale, 2017](http://cps.gov.uk/news/latest_news/cps-statement-election-expenses/).
 - [Channel 4 News despre condamnarea pentru declarațiile de cheltuieli din South Thanet](https://www.channel4.com/news/tory-party-worker-convicted-over-election-expenses-breach).
 - [Articolul Wikipedia despre alegerile generale britanice din 2017](https://en.wikipedia.org/wiki/2017_United_Kingdom_general_election) (citită direct).
 - [The Telegraph despre rolul lui Crosby în campania din 2017](https://www.telegraph.co.uk/news/2017/04/18/sir-lynton-crosby-play-key-role-theresa-mays-general-election/).
@@ -72,7 +71,7 @@ Nu am găsit un documentar, o prelegere video sau un interviu lung, verificabil,
 - [Andrew Gilligan, The Daily Telegraph, 17 martie 2012, despre aranjamentele fiscale ale lui Livingstone](https://www.telegraph.co.uk/news/politics/london-mayor-election/9150576/Inquiry-as-Ken-Livingstone-saves-thousands-in-tax-bill.html).
 - [Daily Mirror despre altercația din lift, 3 aprilie 2012](https://www.mirror.co.uk/news/uk-news/boris-johnson-in-sweary-lift-rant-780736).
 - [Rezultatele sondajului YouGov din martie 2012 pentru primăria Londrei (PDF)](https://cdn.yougov.com/cumulus_uploads/document/vrobpzwo69/Copy%20of%20Results%20120315%20London%20Mayor.pdf).
-- [Yvette Cooper, „Zac Goldsmith's dog-whistle is becoming a racist scream”, aprilie 2016](http://www.yvettecooper.com/yvette_s_article_for_the_times_zac_goldsmith_s_dog_whistle_is_becoming_a_racist_scream).
+- Yvette Cooper, „Zac Goldsmith's dog-whistle is becoming a racist scream”, The Times, aprilie 2016 (pagina de pe site-ul autoarei nu mai răspunde; citatul, prin articolul Wikipedia despre Zac Goldsmith).
 - [Articolul de opinie din The Independent despre rolul lui Crosby în campania lui Goldsmith, 2016](https://www.independent.co.uk/voices/its-lynton-crosby-who-made-zac-goldsmiths-campaign-so-nasty-and-now-hes-being-knighted-a7016801.html).
 
 ## Pisica moartă, pana și fluierul pentru câini
@@ -96,7 +95,6 @@ Nu am găsit un documentar, o prelegere video sau un interviu lung, verificabil,
 - [The Guardian despre clienții firmei și conflictul de interese, 21 iulie 2013](https://www.theguardian.com/politics/2013/jul/21/tory-strategist-lynton-crosby-lobbying) (acces refuzat; faptele, prin Wikipedia).
 - [Financial Times despre campania lui Ranil Wickremesinghe din Sri Lanka, 2015](https://www.ft.com/content/ad3c0b0e-45a3-11e5-b3b2-1672f710807b) (cu abonament).
 - [Articolul Wikipedia despre Libertas.eu](https://en.wikipedia.org/wiki/Libertas.eu) (citită direct).
-- [The Irish Times despre preluarea campaniei Libertas, 24 martie 2009](http://www.irishtimes.com/newspaper/world/2009/0324/1224243317760.html).
 
 ## Alți strategi de primării
 
@@ -136,3 +134,9 @@ Nu am găsit un documentar, o prelegere video sau un interviu lung, verificabil,
 - Wikiquote nu are o pagină despre Lynton Crosby; articolul Wikipedia despre strategia „țintei mici” și paginile despre campania lui Mamdani nu au putut fi descărcate.
 - Conținutul cărților lui Pamela Williams, David Marr și Marian Wilkinson, Tim Ross și Michael Ashcroft, precum și al celor trei cărți ale lui Necati Özkan, nu a fost citit; detaliile lor sunt marcate [neverificat] în dosar.
 - Eticheta „40/40” a listei de locuri din 2015, activitatea lui Crosby în 2025–2026, deznodământul procesului cu Mike Kelly și stadiul acuzațiilor din investigația Financial Times din 2024 rămân de verificat.
+
+## Notă de verificare
+
+- Verificare adversarială la 10 decembrie 2026: 41 de afirmații controlate pe Wikipedia (textul-sursă), The Globe and Mail, New Statesman, Fount Media și dosarele echipei; căutarea web era epuizată, așa că s-au citit direct paginile.
+- Corecturi principale: rezultatele lui Mamdani (50,78%, 41,32%, 7,01%), rolul lui Levido în 2024 (strategie cu Sunak, nu conducerea campaniei), Libertas (peste 600 de candidați cu supleanți; Crosby consultant), contextul prelegerii din 2013 (Patchwork Foundation), anul campaniei pentru „barnacles” (2015), stadiul dosarului Özkan; trei linkuri moarte eliminate (CPS, The Irish Times, site-ul Yvettei Cooper).
+- Rămân neverificate: eticheta „40/40”, deznodământul procesului Crosby–Kelly, rezultatul acuzațiilor FT din 2024, activitatea lui Crosby în 2025–2026, autorul formulei „radikal sevgi” și stadiul procesului lui Özkan după martie 2026.

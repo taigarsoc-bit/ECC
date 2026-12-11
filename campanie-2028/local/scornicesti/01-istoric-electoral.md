@@ -17,7 +17,7 @@ Convenții:
   - Au câștigat după trecerea la PNL: Nedelea în 2008, Davidescu în 2012, Prioteasa în 2016.
   - Au pierdut după plecarea din PNL, ca primari în funcție: Nedelea (trecut la PSD) în 2012, la 30 de voturi; Prioteasa (trecut la PRO România) în 2020, cu 2,88%.
   - Excepția: Tudor a trecut de la PNL la PSD în martie 2024 și a câștigat cu 93,04%, într-un an în care PSD și PNL au avut listă comună la europarlamentare [verificat] (S1, S7, S9, S10, S11).
-- **Marjele au fost foarte mici până în 2020.** Turul 2 s-a câștigat cu 147 voturi în 1996, 360 în 2000 și 284 în 2004. Alegerea din 2012 s-a decis la 30 de voturi [verificat] (S1).
+- **Mai multe alegeri s-au decis la marje mici.** Turul 2 s-a câștigat cu 147 voturi în 1996, 360 în 2000 și 284 în 2004. Alegerea din 2012 s-a decis la 30 de voturi. În 2008, 2016 și 2020, marjele au fost mai mari: 787, 1.301 și 733 de voturi [verificat] (S1).
 - **Prezența la locale este peste media județului din 2012 încoace.** În 2024: 69,58% la Scornicești, față de 60,21% în Olt [verificat] (S1, S7).
 - **Satele votează mult mai mult decât centrul.** În 2024, prezența a fost de 75,0% în sate și 60,2% în centru. Centrul are 36,7% dintre înscriși, dar a dat doar 31,7% dintre voturi [verificat] (S7).
 - **La scrutinele naționale, Scornicești a fost mai „liberal” decât Olt între 2014 și 2020.**
@@ -36,7 +36,7 @@ Convenții:
 | Componență | localitatea componentă Scornicești + 13 sate: Bălțați, Bircii, Chițeasca, Constantinești, Jitaru, Mărgineni-Slobozia, Mihăilești-Popești, Mogoșești, Negreni, Piscani, Rusciori, Șuica, Teiuș | [verificat] (S8, S21) |
 | Populație, recensământul 2021 | 10.795 locuitori | [verificat] (S8) |
 | Populație, recensământul 2011 | 11.766 locuitori | [verificat] (S8) |
-| Populație, 1992 | 13.998 locuitori | [neverificat] |
+| Populație, 1992 | 13.998 locuitori | [verificat] (S26; aceeași cifră din recensământul INS 1992 în dosarul 02) |
 | Consilieri locali | 17 (din 2004); 19 în 1996 și 2000 | [verificat] (S1, S8) |
 | Secții de votare (2024) | 11 (nr. 111–121) | [verificat] (S7) |
 | Înscriși pe liste, locale 2024 | 9.794 total PV (a); 9.366 pe listele permanente (a1) | [verificat] (S7) |
@@ -248,7 +248,9 @@ Tur unic (27 septembrie 2020): 10.065 înscriși, 6.528 votanți, 6.309 voturi v
 | Gheorghiță Brînaru | PSD | 2.454 | 38,90% |
 | Viorel-Ion Barbu | ALDE | 443 | 7,02% |
 | Ioan Prioteasa | PRO România | 182 | 2,88% |
-| Andreea Durlă | independent | 43 | 0,68% |
+| Andreea Durlă | independent în S1 (ziare.com o indică la Partidul RE:START România [neverificat], S32) | 43 | 0,68% |
+
+Atenție la cifrele din presă pentru 2020: ziare.com afișează Tudor 3.496, Brînaru 2.672, Barbu 506, Prioteasa 208 și Durlă 59 voturi (S32). Suma lor (6.941) depășește numărul total de votanți din PV (6.528), deci aceste cifre nu pot fi corecte. Dosarul folosește valorile finale din S1, care se închid aritmetic (3.187 + 2.454 + 443 + 182 + 43 = 6.309 voturi valabile) [verificat] (S1). Dosarul 03 preia cifrele ziare.com și trebuie corectat.
 
 Consiliul Local 2020 (17 mandate, 6.252 voturi valabile) [verificat] (S1):
 
@@ -260,9 +262,9 @@ Consiliul Local 2020 (17 mandate, 6.252 voturi valabile) [verificat] (S1):
 | PRO România | 248 | 3,97% | 0 |
 | Iosif-Iulian Varan (independent) | 184 | 2,94% | 0 |
 | Valeriu Gogoț-Teodorescu (independent) | 157 | 2,51% | 0 |
-| PRR (REPER) | 65 | 1,04% | 0 |
+| Partidul RE:START România (PRR) | 65 | 1,04% | 0 |
 
-Pagina „Componența Consiliului Local” de pe site-ul primăriei arată o componență pentru mandatul 2020–2024: PSD 8, PNL 7, ALDE 2 [verificat] (S20). Față de rezultatul alegerilor (PNL 8, PSD 7), asta înseamnă cel puțin o migrare de la PNL la PSD în timpul mandatului. Data paginii nu este afișată.
+Pagina „Componența Consiliului Local” de pe site-ul primăriei arată, la 10.12.2026, o componență nedatată și nereactualizată, cu 17 nume: PSD 8, PNL 7, ALDE 2 (printre consilierii ALDE: Florin Trașcă) [verificat] (S20). Față de rezultatul alegerilor (PNL 8, PSD 7), asta sugerează cel puțin o trecere de la PNL la PSD în timpul mandatului 2020–2024 [neverificat, deducție].
 
 ### 3.10 Alegerile din 2024
 
@@ -288,29 +290,39 @@ Calendar procedural 2024 la BEC nr. 8 Scornicești [verificat] (S23):
 - 01.05.2024: admiterea candidaturilor lui Florea Tudor (PNL) și Constantin Ilie (SOS), plus listele lor pentru CL.
 - 08.05.2024: rămânerea definitivă a candidaturilor.
 
-Doar trei partide au depus candidați la primar. ALDE, AUR și USR nu au avut candidați la primărie în 2024 [verificat] (S1, S23).
+Pe pagina BEC nr. 8 apar hotărâri de admitere doar pentru candidații și listele PSD, PNL și S.O.S. România, iar pe buletinul de vot au rămas doar acești trei candidați [verificat] (S1, S23). Alte formațiuni:
+
+- AUR anunțase un candidat la primărie, Sorin Liță. Pe 8 mai 2024, ziua rămânerii definitive a candidaturilor, acesta a declarat public că îl susține pe Daniel Tudor (PSD) și „marea echipă a PSD”, într-o postare cu fotografii de la sediul PSD Scornicești [verificat] (S25). Pe pagina BEC nr. 8 nu apare nicio hotărâre privind o candidatură AUR (S23).
+- ALDE nu mai exista ca partid separat: a fuzionat prin absorbție cu PNL în martie 2022 [verificat] (S27).
+- USR: nu a fost găsită nicio candidatură la primărie sau la CL în 2024.
+
+În județul Olt, la primăriile din 2024 (112 UAT), câștigătorii au fost: PSD 95, PNL 14, AUR 2, USR 1 [verificat] (S7, calcul din cele 112 fișiere PV de primar). Cifra coincide cu „95 din 112” invocată de președintele PNL Olt în noiembrie 2024 (S28).
 
 ### 3.11 Cine a fost primar, când
 
 | Perioada | Primar | Partid | Cum a ajuns / cum a plecat | Status |
 |---|---|---|---|---|
-| 1979–1989 | Constantin Neacșu | negăsit | primar înainte de 1989, conform presei | [neverificat] (S22) |
+| 1979–1989 | Constantin Neacșu | — (regim de partid unic) | EVZ (26.01.2014) îl numește „fost primar al Scorniceștiului între 1979-1989”; după decembrie 1989, vicepreședinte al CFSN Scornicești | [verificat] (S22); nu s-a confirmat că este aceeași persoană cu candidatul PDSR din 1996 [neverificat] |
 | 1990–1996 | negăsit | negăsit | — | negăsit |
 | 1996–2000 | Constantin Neacșu | PDSR | câștigă turul 2 cu 51,32% | [verificat] (S1) |
 | 2000–2004 | Tiberiu-Florian Mateescu | PDSR | câștigă turul 2 cu 53,17% | [verificat] (S1) |
 | 2004–2008 | Constantin Nedelea | PSD | câștigă turul 2 cu 52,66% | [verificat] (S1) |
 | 2008–2012 | Constantin Nedelea | PNL | trece de la PSD la PNL; câștigă turul 2 cu 56,51% | [verificat] (S1, S12) |
 | 2012–11.05.2015 | Nicolae-Cătălin Davidescu | PNL | câștigă la 30 de voturi; mandatul încetează de drept prin ordinul prefectului, după decizia ANI de incompatibilitate (constatată în 2011; litigiu până în toamna lui 2014) | [verificat] (S1, S11) |
-| 2015–2016 | Ion Prioteasa | PSD | ocupă postul rămas liber (interimar) | [verificat] (S11) |
-| 2016–2020 | Ioan Prioteasa | PNL | trece de la PSD la PNL în aprilie 2016; câștigă cu 38,10% | [verificat] (S1, S10) |
-| 2020–2024 | Daniel Tudor | PNL | câștigă cu 50,52%; trece la PSD pe 27.03.2024, fiind prim-vicepreședinte PNL Olt | [verificat] (S1, S9) |
+| 2015–2016 | Ion Prioteasa | PSD | ocupă postul rămas liber (primar interimar) | [verificat] (S10, S11) |
+| 2016–2020 | Ioan Prioteasa | PNL | trece de la PSD la PNL în aprilie 2016 (anunț din 25.04.2016); câștigă cu 38,10% | [verificat] (S1, S10) |
+| 2020–2024 | Daniel Tudor | PNL | câștigă cu 50,52%; trecerea la PSD, ca prim-vicepreședinte PNL Olt, este anunțată de PSD Olt și relatată de presă pe 27.03.2024 | [verificat] (S1, S9) |
 | 2024–2028 | Daniel Tudor | PSD | realeș cu 93,04% | [verificat] (S1, S21) |
 
-Viceprimar 2024–prezent: Florin Trașcă [verificat] (S21). Apartenența lui politică actuală nu este afișată pe site; pe pagina CL nereactualizată apare ca ALDE [verificat] (S20). Partidul actual: negăsit.
+Viceprimar: Florin Cristinel Trașcă [verificat] (S21, S24).
+
+- Pagina primăriei îl prezintă ca viceprimar „2024 – prezent” (S21). Lista declarațiilor de avere și interese din 2021 îl arată tot ca viceprimar, deci a avut funcția și în mandatul 2020–2024 (S24).
+- Traseu politic public: candidat PSD la primărie în 2016 (1.033 voturi, 16,86%) (S1, S14); consilier ALDE în mandatul 2020–2024, potrivit paginii CL nereactualizate (S20) [verificat].
+- Partidul actual: neconfirmat. Dosarul 03 citează declarațiile de interese din 2024 și 2025, cu mențiunea „ALDE – președinte interimar”. Declarațiile sunt scanate și nu au putut fi citite automat în această verificare. ALDE a fuzionat însă cu PNL în martie 2022 (S27). Cum în CL 2024 au intrat doar PSD (15), PNL (1) și SOS (1), Trașcă a fost probabil ales pe lista PSD [neverificat, deducție].
 
 În 2012, Davidescu era cel mai tânăr primar de oraș din țară, sub 30 de ani; candidase anterior în 2008, din partea PDL [verificat] (S11).
 
-Președintele PSD Scornicești în 2024 era Ionuț Pîrvu, prezentat de PSD Olt ca parte din echipa lui Daniel Tudor [verificat] (S9).
+Președintele PSD Scornicești în 2024 era Ionuț Pîrvu, prezentat de PSD Olt ca parte din echipa lui Daniel Tudor [verificat] (S9, S25). Pe pagina CL nereactualizată, Valentin Ionuț Pîrvu apare drept consilier PSD în mandatul 2020–2024 (S20).
 
 ### 3.12 Traseiști și treceri de partid
 
@@ -318,13 +330,18 @@ Președintele PSD Scornicești în 2024 era Ionuț Pîrvu, prezentat de PSD Olt 
 |---|---|---|---|
 | Constantin Nedelea | PSD (2004, câștigă) → PNL (2008, câștigă) → PSD (2012, pierde la 30 de voturi, ca primar în funcție) → UNPR (2016, locul 3, 14,95%); presa menționează și trecerea pe la PDL și PP-DD | câștigă la trecerea spre PNL; pierde la limită la revenirea în PSD; marginal cu un partid mic | [verificat] (S1, S12, S13, S14) |
 | Ioan Prioteasa | PSD (interimar 2015–2016) → PNL (aprilie 2016, câștigă) → PRO România (2020, 2,88%, ca primar în funcție) | câștig la trecerea spre PNL; prăbușire ca primar în funcție, după plecarea spre un partid mic | [verificat] (S1, S10, S11) |
-| Daniel Tudor | PNL (2020, câștigă; prim-vicepreședinte PNL Olt) → PSD (27.03.2024) | de la 50,52% la 93,04% | [verificat] (S1, S9) |
+| Daniel Tudor | PNL (2020, câștigă; prim-vicepreședinte PNL Olt) → PSD (anunț public 27.03.2024) | de la 50,52% la 93,04% | [verificat] (S1, S9) |
 | Nicolae-Cătălin Davidescu | PDL (2008, pierde turul 2) → PNL (2012, câștigă) | câștig după trecerea spre PNL | [verificat] (S1, S11) |
 | Teodor Zamfir | CDR (1996) → PNL (2000, 2004) | a pierdut de două ori în turul 2 (46,83% și 47,34%) | [verificat] (S1) |
 | Ion Lazăr | PSM (1996, pierde turul 2 cu 48,68%) → APR (2000) → fără partid identificat (2004) → PDL (2012, 3,15%) | declin continuu | [verificat] (S1) |
 | Tiberiu-Florian Mateescu | PDSR (2000, câștigă) → PSD (2008, 11,31%) | — | [verificat] (S1) |
+| Florin Cristinel Trașcă (viceprimar) | PSD (2016, candidat la primărie, 16,86%) → ALDE (consilier și viceprimar, 2020–2024) → partid actual neconfirmat (vezi 3.11) | rămâne viceprimar și după 2024 | [verificat] (S1, S14, S20, S21, S24); partidul actual [neverificat] |
 
-Context judiciar, menționat strict în legătură cu funcția publică. Presa locală din 2016 a scris că Nedelea fusese trimis în judecată pentru abuz în serviciu și delapidare, pentru fapte din perioada mandatului de primar [verificat] (S12, S13). Soluția definitivă: negăsit.
+Context judiciar, menționat strict în legătură cu funcția publică. Pentru toate persoanele de mai jos se aplică prezumția de nevinovăție; sesizările și trimiterile în judecată nu dovedesc vinovăția.
+
+- **Constantin Nedelea.** Presa din 2016 (Adevărul, 26.04.2016; Mediafax, 03.06.2016) a scris că fusese trimis în judecată de Parchetul de pe lângă Judecătoria Slatina pentru abuz în serviciu și delapidare. Faptele vizau perioada ianuarie–iunie 2012, din mandatul de primar: consum de combustibil și angajări pe perioadă determinată. Prejudiciul indicat era de peste 200.000 lei. În aprilie 2016, dosarul era pe rolul Tribunalului Olt [verificat] (S12, S13). Un articol Impact în Olt din 24.04.2019, intitulat „Sentință definitivă pentru fostul primar al Scorniceștiului”, indică o hotărâre definitivă, dar textul nu a putut fi citit (domeniu inaccesibil) (S30). Soluția și pedeapsa: [neverificat]. Atenție: căutările după acest nume returnează și un dosar al unui fost primar din Murgași (Dolj), fără legătură cu Scornicești.
+- **Nicolae-Cătălin Davidescu.** Incompatibilitatea constatată de ANI în 2011 a fost o procedură administrativă, nu penală. Litigiul a durat până în toamna lui 2014, iar mandatul a încetat de drept prin ordinul prefectului din 11.05.2015 [verificat] (S11).
+- **Ioan Prioteasa.** În decembrie 2021, ANI a sesizat Parchetul de pe lângă Înalta Curte de Casație și Justiție privind o posibilă infracțiune de folosire a funcției pentru favorizarea unor persoane. ANI a invocat documente semnate cu privire la o societate comercială, care ar fi creat un avantaj patrimonial de 19.480 lei [verificat] (S29). O sesizare nu este o trimitere în judecată. Rezultatul: negăsit.
 
 ## 4. Contextul județean Olt
 
@@ -332,14 +349,16 @@ Context judiciar, menționat strict în legătură cu funcția publică. Presa l
 
 | An | Partid dominant | Al doilea | Alții cu mandate | Mandate total | Președinte CJ ales | Status |
 |---|---|---|---|---|---|---|
-| 1996 | PDSR 28,28%, 12 mandate | negăsit | negăsit | 41 | negăsit | [verificat] parțial (S1) |
-| 2000 | PDSR 35,03%, 15 mandate | negăsit | negăsit | 41 | negăsit | [verificat] parțial (S1) |
-| 2004 | PSD 42,32%, 16 mandate | negăsit | negăsit | 33 | negăsit | [verificat] parțial (S1) |
+| 1996 | PDSR 28,28%, 12 mandate | listă neidentificată în S1, 15,45%, 6 mandate | CDR 12,16% (5); PSM 9,77% (4); PRM 7,29% (3); alte 9 liste, 11 mandate | 41 | ales indirect de consilieri; numele: negăsit | [verificat] (S1) |
+| 2000 | PDSR 35,03%, 15 mandate | PRM 9,70%, 5 mandate | ApR 8,97% (4); PD 6,42% (3); CDR 6,25% (3); alte 5 liste, 11 mandate | 41 | ales indirect de consilieri; numele: negăsit | [verificat] (S1) |
+| 2004 | PSD 42,32%, 16 mandate | listă neidentificată în S1, 15,79%, 6 mandate | PRM 12,28% (4); PNL 11,82% (4); listă neidentificată 7,52% (3) | 33 | ales indirect de consilieri; numele: negăsit | [verificat] (S1) |
 | 2008 | PSD 34,45%, 13 mandate | PDL 34,07%, 12 mandate | PNL 18,23%, 7 mandate | 32 | Paul Stănescu (PSD) 34,42%, față de Ionică (PDL) 34,04% | [verificat] (S1) |
-| 2012 | USL 63,72%, 22 mandate | negăsit | negăsit | 32 | Paul Stănescu (USL) 64,20% | [verificat] (S1) |
-| 2016 | PSD 55,18%, 19 mandate | PNL 24,67%, 9 mandate | ALDE 7,94%, 3 mandate; alții 2 | 33 | ales indirect de consilieri; negăsit în S1 | [verificat] (S1) |
+| 2012 | USL 63,72%, 22 mandate | listă neidentificată în S1, 11,26%, 4 mandate | PDL 11,25% (4); listă neidentificată 7,74% (2) | 32 | Paul Stănescu (USL) 64,20% | [verificat] (S1) |
+| 2016 | PSD 55,18%, 19 mandate | PNL 24,67%, 9 mandate | ALDE 7,94%, 3 mandate; listă neidentificată 5,73%, 2 mandate | 33 | ales indirect de consilieri; numele: negăsit | [verificat] (S1) |
 | 2020 | PSD 54,44%, 21 mandate | PNL 30,26%, 11 mandate | — | 32 | Marius Oprescu (PSD) 54,37%, față de Ion Voicu (PNL) 28,84% | [verificat] (S1) |
-| 2024 | PSD 58,59%, 20 mandate | PNL 19,98%, 7 mandate | AUR 13,57%, 5 mandate; ADU 4,95%; SOS 2,91% | 32 | Marius Oprescu (PSD) 56,64% | [verificat] (S1, S7) |
+| 2024 | PSD 58,59%, 20 mandate | PNL 19,98%, 7 mandate | AUR 13,57%, 5 mandate; ADU (Alianța Dreapta Unită USR–Forța Dreptei) 4,95%; SOS 2,91% | 32 | Marius Oprescu (PSD) 56,64% | [verificat] (S1, S7) |
+
+Până în 2004 inclusiv, precum și în 2016, președintele CJ a fost ales indirect, de consilierii județeni. Alegerea directă a avut loc în 2008, 2012, 2020 și 2024.
 
 Președinte CJ Olt 2024, pe județ: Marius Oprescu (PSD) 115.779 (56,64%), Ionel-Emanuel Oproiu (PNL) 46.024 (22,51%), Mugur Mihăescu (AUR) 26.012 (12,73%), ADU 4,70%, SOS 3,43%. Prezența în județ a fost de 60,21% [verificat] (S7).
 
@@ -357,8 +376,8 @@ Olt este un bastion PSD. PSD (PDSR, USL) a fost primul partid la CJ la fiecare a
 | 2008 | PDL 37,28% | PNL 36,97% | PSD 15,79% | [verificat] (S1) |
 | 2012 | USL 73,65% | PDL 10,61% | listă neidentificată 7,66% | [verificat] (S1) |
 | 2016 | PNL 36,95% | PSD 24,69% | ALDE 15,09% | [verificat] (S1) |
-| 2020 | negăsit | negăsit | negăsit | negăsit |
-| 2024 | PSD 85,54% (5.668) | AUR 6,17% (409) | PNL 4,23% (280) | [verificat] (S7) |
+| 2020 | negăsit (S1 nu are date pe localitate) | negăsit | negăsit | negăsit |
+| 2024 | PSD 85,54% (5.668) | AUR 6,17% (409) | PNL 4,23% (280) | [verificat] (S1, S7) |
 
 Președinte CJ 2024 în Scornicești (6.594 voturi valabile, 220 nule) [verificat] (S7):
 
@@ -370,13 +389,13 @@ Președinte CJ 2024 în Scornicești (6.594 voturi valabile, 220 nule) [verifica
 | Mihai-Adrian Țiu (SOS) | 234 (3,55%) | 3,43% |
 | Doagă (ADU) | 100 (1,52%) | 4,70% |
 
-Votul pentru președintele CJ în Scornicești în 2008–2020: negăsit.
+Votul pentru președintele CJ în Scornicești în 2008, 2012 și 2020 și votul pentru CJ în 2020: negăsit. API-ul S1 are pentru aceste buletine doar date la nivel de județ, iar la nivel de localitate întoarce înregistrări goale (verificat la 10.12.2026). În 2016, președintele CJ nu a fost ales direct.
 
 ### 4.3 Prezența la locale: Scornicești față de Olt
 
 | An (tur 1 / tur unic) | Scornicești | Olt | Diferență (puncte procentuale) | Status |
 |---|---|---|---|---|
-| 1996 | 59,94% | 52,24% | +7,7 | [verificat] (S1) |
+| 1996 | 59,94% | 52,24% (calcul S1 pe localitățile disponibile: 329.242 înscriși, față de 397.852 la CJ) | +7,7 | [verificat] (S1); valoarea pentru Olt este doar orientativă |
 | 2000 | 51,71% | 51,62% | +0,1 | [verificat] (S1) |
 | 2004 | 53,11% | 58,55% | −5,4 | [verificat] (S1) |
 | 2008 | 52,79% | 59,06% | −6,3 | [verificat] (S1) |
@@ -393,17 +412,17 @@ Pentru 2024, calculul pe baza fișierului de prezență (liste permanente plus c
 
 | Scrutin | Scornicești | Olt | Național | Status |
 |---|---|---|---|---|
-| 1996, tur 1 | Iliescu 35,71%; Constantinescu 30,13%; Roman 12,45%; Vadim Tudor 11,67% | negăsit | negăsit | [verificat] (S1) |
-| 1996, tur 2 | Iliescu 54,68%; Constantinescu 45,32% | negăsit | negăsit | [verificat] (S1) |
-| 2000, tur 1 | Iliescu 43,89%; Vadim Tudor 36,95%; Stolojan 8,30% (prezență 81,21%) | negăsit | negăsit | [verificat] (S1) |
-| 2000, tur 2 | Iliescu 65,63%; Vadim Tudor 34,37% | negăsit | negăsit | [verificat] (S1) |
-| 2004, tur 1 | Năstase 45,82%; Băsescu 33,53%; Vadim Tudor 17,28% | negăsit | negăsit | [verificat] (S1) |
-| 2004, tur 2 | Năstase 2.542 (50,12%); Băsescu 2.530 (49,88%) | negăsit | negăsit | [verificat] (S1) |
-| 2009, tur 1 | Geoană 2.115 (40,02%); Antonescu 1.348 (25,51%); Băsescu 1.135 (21,48%); Vadim Tudor 7,80%; prezență 52,44% | Geoană 45,81% | Băsescu 32,45% (primul) | [verificat] (S1) |
+| 1996, tur 1 | Iliescu 35,71%; Constantinescu 30,13%; Roman 12,45%; Vadim Tudor 11,67%; prezență 55,44% | Iliescu 47,96%; Constantinescu 23,03%; Roman 15,44% | Iliescu 32,25%; Constantinescu 28,21%; Roman 20,54% | [verificat] (S1) |
+| 1996, tur 2 | Iliescu 54,68%; Constantinescu 45,32% | Iliescu 62,52% | Constantinescu 54,41% | [verificat] (S1) |
+| 2000, tur 1 | Iliescu 43,89%; Vadim Tudor 36,95%; Stolojan 8,30% (prezență 81,21%) | Iliescu 49,78%; Vadim Tudor 31,54% | Iliescu 36,35%; Vadim Tudor 28,34%; Stolojan 11,78% | [verificat] (S1) |
+| 2000, tur 2 | Iliescu 65,63%; Vadim Tudor 34,37% | Iliescu 64,92% | Iliescu 66,83% | [verificat] (S1) |
+| 2004, tur 1 | Năstase 45,82%; Băsescu 33,53%; Vadim Tudor 17,28% | Năstase 52,33%; Băsescu 24,86%; Vadim Tudor 17,59% | Năstase 40,94%; Băsescu 33,92% | [verificat] (S1) |
+| 2004, tur 2 | Năstase 2.542 (50,12%); Băsescu 2.530 (49,88%) | Năstase 58,54% | Băsescu 51,23% | [verificat] (S1) |
+| 2009, tur 1 | Geoană 2.115 (40,02%); Antonescu 1.348 (25,51%); Băsescu 1.135 (21,48%); Vadim Tudor 7,80%; prezență 52,44% | Geoană 45,81%; Băsescu 27,23%; Antonescu 16,98% | Băsescu 32,45% (primul); Geoană 31,15%; Antonescu 20,02% | [verificat] (S1) |
 | 2009, tur 2 | Geoană 3.664 (63,28%); Băsescu 2.126 (36,72%); prezență 57,20% | Geoană 57,52% | Băsescu 50,33% | [verificat] (S1) |
-| 2014, tur 1 | Ponta 2.871 (54,03%); Iohannis 1.374 (25,86%); Diaconescu 5,74%; Udrea 5,19%; prezență 53,52% | negăsit | negăsit | [verificat] (S1) |
+| 2014, tur 1 | Ponta 2.871 (54,03%); Iohannis 1.374 (25,86%); Diaconescu 5,74%; Udrea 5,19%; prezență 53,52% | Ponta 59,99%; Iohannis 18,95%; Diaconescu 6,97% | Ponta 40,44%; Iohannis 30,38% | [verificat] (S1) |
 | 2014, tur 2 | Ponta 3.864 (51,13%); Iohannis 3.693 (48,87%); prezență 75,30% | Ponta 64,78% | Iohannis 54,43% | [verificat] (S1) |
-| 2019, tur 1 (doar centrul) | Iohannis 38,25%; Dăncilă 31,70%; Barna 9,46%; Diaconu 6,55%; Paleologu 4,83% | negăsit | negăsit | [verificat] (S1) |
+| 2019, tur 1 (doar centrul: 3.733 înscriși, prezență 41,17%) | Iohannis 38,25%; Dăncilă 31,70%; Barna 9,46%; Diaconu 6,55%; Paleologu 4,83% | Dăncilă 42,99%; Iohannis 29,72%; Diaconu 8,05%; Barna 7,36% | Iohannis 37,82%; Dăncilă 22,26%; Barna 15,02% | [verificat] (S1) |
 | 2019, tur 2 (UAT complet) | Iohannis 3.217 (54,29%); Dăncilă 2.709 (45,71%); 9.910 înscriși; 6.051 votanți (61,06%) | Dăncilă 54,94% | Iohannis 66,09% | [verificat] (S1) |
 | 2024, tur 1 (anulat de CCR) | Ciolacu 3.633 (59,22%); Georgescu 1.064 (17,34%); Simion 530 (8,64%); Lasconi 360 (5,87%); Ciucă 256 (4,17%); Geoană 141 (2,30%); Diaconescu 71 (1,16%); 9.618 înscriși; 6.257 votanți (65,06%); 122 nule | Ciolacu 38,89%; Georgescu 21,80%; Simion 14,85%; Lasconi 8,58%; Ciucă 8,49%; prezență 54,08% | Georgescu 22,94%; Lasconi 19,18%; Ciolacu 19,15%; Simion 13,86%; prezență 52,56% | [verificat] (S2) |
 | 2025, tur 1 | Simion 2.820 (49,85%); Antonescu 1.581 (27,95%); Ponta 758 (13,40%); Dan 335 (5,92%); Lasconi 75 (1,33%); 9.565 înscriși; 5.746 votanți (60,07%) | Simion 44,30%; Antonescu 25,93%; Ponta 17,20%; Dan 8,74%; prezență 53,17% | Simion 40,95%; Dan 21,01%; Antonescu 20,07%; Ponta 13,04%; prezență 53,23% | [verificat] (S5) |
@@ -430,23 +449,30 @@ La prezidențiale se poate vota pe liste suplimentare la orice secție, deci pre
 
 | Scrutin | Scornicești | Olt | Național | Status |
 |---|---|---|---|---|
-| 2016, Senat | PSD 45,35%; PNL 40,17%; ALDE 8,77% | negăsit | negăsit | [verificat] (S1) |
+| 1996, Camera Deputaților | CDR 29,45%; PDSR 26,76%; USD 9,92%; prezență 55,44% | PDSR 35,77%; CDR 23,99%; USD 11,91% | CDR 30,17%; PDSR 21,52%; USD 12,93% | [verificat] (S1) |
+| 2000, Camera Deputaților | PDSR (Polul Democrat Social) 54,90%; PRM 25,32%; ApR 4,68%; prezență 81,21% | PDSR 54,20%; PRM 23,74%; PD 4,48% | PDSR 36,61%; PRM 19,48%; PD 7,03% | [verificat] (S1) |
+| 2004, Camera Deputaților | PSD+PUR 45,47%; Alianța DA PNL-PD 33,50%; PRM 15,82%; prezență 60,36% | PSD+PUR 49,96%; DA 23,75%; PRM 17,59% | PSD+PUR 36,61%; DA 31,33%; PRM 12,92% | [verificat] (S1) |
+| 2008, Camera Deputaților (vot uninominal) | PNL 43,37%; PDL 28,38%; PSD+PC 22,27%; prezență 42,73% | PSD+PC 45,02%; PDL 32,36%; PNL 15,80% | PSD+PC 33,10%; PDL 32,36%; PNL 18,57% | [verificat] (S1) |
+| 2012, Camera Deputaților (vot uninominal) | USL 54,29%; PP-DD 29,23%; Nicolae Stan (independent) 10,87%; prezență 46,11% | USL 66,02%; PP-DD 21,44%; ARD 7,53% | USL 58,63%; ARD 16,51%; PP-DD 13,99% | [verificat] (S1) |
+| 2016, Senat | PSD 45,35%; PNL 40,17%; ALDE 8,77% | PSD 67,17%; PNL 16,60%; ALDE 5,33% | PSD 45,68%; PNL 20,42%; USR 8,92% | [verificat] (S1) |
 | 2016, Camera Deputaților | PNL 2.743 (43,23%); PSD 2.706 (42,65%); ALDE 8,57%; 11.136 înscriși; prezență 58,84% | PSD 67,18%; PNL 16,45% | PSD 45,48%; PNL 20,04% | [verificat] (S1) |
-| 2020, Senat | PNL 42,63%; PSD 36,22%; AUR 7,56%; PRO 5,07%; USR-PLUS 2,98% | AUR 5,83% | AUR 9,17% | [verificat] (S1) |
-| 2020, Camera Deputaților | PNL 42,31%; PSD 35,28%; AUR 7,38%; prezență 42,93% | PSD 57,27%; PNL 19,92%; AUR 5,64% | PSD 28,90%; PNL 25,18%; USR-PLUS 15,37%; AUR 9,08% | [verificat] (S1) |
+| 2020, Senat | PNL 42,63%; PSD 36,22%; AUR 7,56%; PRO 5,07%; USR-PLUS 2,98% | PSD 58,14%; PNL 19,89%; AUR 5,83% | PSD 29,32%; PNL 25,58%; USR-PLUS 15,86%; AUR 9,17% | [verificat] (S1) |
+| 2020, Camera Deputaților | PNL 42,31%; PSD 35,28%; AUR 7,38%; 9.823 înscriși; prezență 42,93% | PSD 57,27%; PNL 19,92%; AUR 5,64% | PSD 28,90%; PNL 25,18%; USR-PLUS 15,37%; AUR 9,08% | [verificat] (S1) |
 | 2024, Senat | PSD 3.186 (51,55%); AUR 980 (15,86%); SOS 7,73%; POT 6,58%; PSDU 4,84%; PNL 4,24%; USR 3,72%; 6.181 voturi valabile | PSD 41,58%; AUR 18,40%; PNL 10,89%; POT 6,40%; USR 5,96%; SOS 5,85% | PSD 22,30%; AUR 18,30%; PNL 14,28%; USR 12,25%; SOS 7,76%; POT 6,39%; UDMR 6,38% | [verificat] (S3) |
 | 2024, Camera Deputaților | PSD 52,80%; AUR 15,67%; SOS 7,80%; POT 5,63%; PNL 4,04%; PSDU 3,71%; USR 3,65%; 6.114 voturi valabile | PSD 41,30%; AUR 18,03%; PNL 10,25% | PSD 21,96%; AUR 18,01%; PNL 13,20%; USR 12,40%; SOS 7,36%; POT 6,46% | [verificat] (S4) |
 
 Prezența la parlamentarele 2024: Scornicești 61,47% (10.470 înscriși, 6.436 votanți), Olt 49,51%, național 48,54% [verificat] (S3, S4).
 
+În 2008 și 2012, deputații s-au ales în colegii uninominale, deci rezultatul din Scornicești depinde și de candidații din colegiul respectiv. Comparația cu Olt și cu nivelul național este doar orientativă. Chiar și așa, PNL a fost primul în Scornicești la Camera Deputaților în 2008 (43,37%), când în Olt avea 15,80%. CDR a fost pe primul loc în 1996, într-un județ câștigat de PDSR [verificat] (S1).
+
 ### 5.3 Europarlamentare
 
 | Scrutin | Scornicești | Olt | Național | Status |
 |---|---|---|---|---|
-| 2009 | PSD 45,91%; prezență 28,13% | negăsit | negăsit | [verificat] (S1) |
-| 2014 | PSD 47,62%; PNL 35,50%; prezență 58,19% | negăsit | negăsit | [verificat] (S1) |
+| 2009 | PSD (alianța PSD+PC) 45,91%; PNL 23,96%; PDL 17,39%; PRM 8,71%; prezență 28,13% | PSD+PC 47,05%; PDL 31,63%; PNL 11,40% | PSD+PC 31,08%; PDL 29,71%; PNL 14,52% | [verificat] (S1) |
+| 2014 | PSD (alianța PSD-UNPR-PC) 47,62%; PNL 35,50%; PDL 5,85%; prezență 58,19% | PSD-UNPR-PC 58,51%; PNL 15,67%; PDL 7,03% | PSD-UNPR-PC 37,60%; PNL 15,01%; PDL 12,23% | [verificat] (S1) |
 | 2019 | PNL 2.119 (40,40%); PSD 1.773 (33,80%); PRO 6,22%; ALDE 6,12%; USR 5,76%; PMP 4,52%; 9.950 înscriși; 5.444 votanți (54,71%) | PSD 44,57%; PNL 25,11% | PNL 27,00%; PSD 22,50%; USR 22,36% | [verificat] (S1) |
-| 2024 (comasat cu locale) | PSD-PNL 5.375 (80,85%); AUR 533 (8,02%); SOS 364 (5,48%); ADU 1,02%; 9.589 înscriși; 6.861 votanți (71,55%); 213 nule | PSD-PNL 68,20%; AUR 14,51%; SOS 5,03%; ADU 3,73%; prezență 62,24% | PSD-PNL 49,21%; AUR 14,93%; ADU 8,53%; UDMR 6,61%; SOS 4,83%; prezență 51,12% (valori din setul S1; pot diferi marginal de cele oficiale finale) | [verificat] (S1, S7) |
+| 2024 (comasat cu locale) | PSD-PNL 5.375 (80,85%); AUR 533 (8,02%); SOS 364 (5,48%); ADU 1,02%; 9.589 înscriși; 6.861 votanți în S1 (6.863 în PV, câmpul b); prezență 71,55%; 6.648 valabile; 213 nule | PSD-PNL 68,20%; AUR 14,51%; SOS 5,03%; ADU 3,73%; prezență 62,24% | PSD-PNL 49,21%; AUR 14,93%; ADU 8,53%; UDMR 6,61%; SOS 4,83%; prezență 51,12% (valori din setul S1; pot diferi marginal de cele oficiale finale) | [verificat] (S1, S7) |
 
 Europarlamentare 2019, pe sate (agregare S1) [verificat] (S1):
 
@@ -491,10 +517,12 @@ Concluzie: până la parlamentarele din decembrie 2024, Scornicești a fost **su
 Ce s-a afirmat public, fără ca acest dosar să ia poziție asupra temeiniciei:
 
 - Președintele PNL Olt, Gigel Știrbu, a declarat că renumărarea voturilor din cele 11 secții din Scornicești a arătat diferențe în favoarea lui Marcel Ciolacu între procesele-verbale și buletinele din urne. Cifra declarată a fost de 835 de voturi [verificat] (S16, S17).
-- Exemple citate de PNL (PV inițial față de renumărare, voturi Ciolacu): secția 112, 657 față de 379; secția 113, 444 față de 376; secția 117, 736 față de 576; secția 119, 293 față de 248 [verificat] (S16, S17).
-- La 30.11.2024, PNL Olt a depus plângere penală la Parchetul de pe lângă Tribunalul Olt împotriva membrilor birourilor a zece secții din județ. Din Scornicești au fost vizate secțiile 112, 113, 117, 118, 119 și 121 [verificat] (S18).
-- Turul 1 a fost anulat ulterior de Curtea Constituțională, din alte motive, la nivel național [verificat] (S2).
-- Soluția plângerii penale: negăsit.
+- Exemple citate de PNL (PV inițial față de renumărare, voturi Ciolacu): secția 112, 657 față de 379; secția 113, 444 față de 376; secția 117, 736 față de 576; secția 119, 293 față de 248 [verificat] (S16, S17). HotNews (29.11.2024) dă aceleași cifre pentru 112, 113 și 117, dar 283 (nu 293) pentru secția 119. Mai adaugă secția 120 (93 față de 92) și secția 121 (185 față de 152) [verificat] (S28).
+- Cifrele nu se închid între ele. Diferențele din cele șase secții citate însumează 575 de voturi cu cifra HotNews pentru secția 119 și 585 cu cifra G4Media (calcul în acest dosar). Titlul articolelor vorbește de 835 de voturi, iar adresa URL a articolului G4Media conține „585”. Pentru celelalte cinci secții din oraș nu au fost găsite cifre în sursele consultate [verificat] (S17, S28).
+- Biroul Electoral Central a transmis atunci, printr-un comunicat, că informațiile despre renumărare care circulau „nu sunt oficiale, sunt pur speculative” [verificat] (S28).
+- La 30.11.2024, PNL Olt a depus plângere penală la Parchetul de pe lângă Tribunalul Olt împotriva membrilor birourilor a zece secții din județ. Din Scornicești au fost vizate secțiile 112, 113, 117, 118, 119 și 121. Potrivit aceleiași surse, PNL a invocat la nivelul județului peste 2.000 de voturi [verificat] (S18).
+- Curtea Constituțională a validat rezultatele turului 1 prin Hotărârea nr. 31 din 2.12.2024 (S33). Apoi, prin Hotărârea nr. 32 din 6.12.2024, a anulat întregul proces electoral pentru alegerea Președintelui, din motive fără legătură cu Scornicești (S31, S34) [verificat].
+- Soluția plângerii penale: negăsit (căutare la 10.12.2026).
 
 ## 6. Secțiile de votare
 
@@ -507,7 +535,7 @@ Ce s-a afirmat public, fără ca acest dosar să ia poziție asupra temeiniciei:
 | 113 | Școala Generală Bircii | Str. Bircii nr. 110 | Bircii | 920 | 866 | 698 | 75,9% |
 | 114 | Școala Generală Chițeasca | Str. Chițeasca nr. 116 | Chițeasca | 414 | 383 | 325 | 78,5% |
 | 115 | Grădinița Constantinești | Str. Constantinești nr. 160 | Constantinești | 439 | 421 | 326 | 74,3% |
-| 116 | Jitaru (denumire AEP fără instituție) | negăsit | Jitaru | 873 | 832 | 645 | 73,9% |
+| 116 | Școala Generală Jitaru (în AEP apare doar „Jitaru”; denumirea vine din PV nr. 19 al BEC nr. 8, 22.05.2024, S23) | negăsit | Jitaru | 873 | 832 | 645 | 73,9% |
 | 117 | Școala Generală Mărgineni | Str. Slobozia nr. 2 | Mărgineni-Slobozia | 1.486 | 1.362 | 1.231 | 82,8% |
 | 118 | Grădinița Mogoșești | Str. Mogoșești nr. 210 | Mogoșești | 441 | 416 | 291 | 66,0% |
 | 119 | Școala Generală Negreni | Str. Ion Popescu Negreni nr. 12 | Negreni | 969 | 949 | 659 | 68,0% |
@@ -517,7 +545,7 @@ Ce s-a afirmat public, fără ca acest dosar să ia poziție asupra temeiniciei:
 
 [verificat] (S7). Satele Bălțați, Mihăilești-Popești, Piscani și Rusciori nu au secție proprie. Secția la care sunt arondate: negăsit. Probabil votează la secțiile din centru sau din satele vecine [neverificat].
 
-Numerotarea s-a schimbat în timp. Într-un articol din 2012, secția nr. 107 era cea din satul Chițeasca [verificat] (S19).
+Numerotarea s-a schimbat în timp. Într-un articol Gândul, secția nr. 107 era cea din satul Chițeasca (S19). Data scrutinului la care se referă articolul este însă incertă. Metadatele paginii indică 15.02.2012, textul nu are dată, iar etichetele trimit la europarlamentare și referendum, deci articolul ar putea fi din 2007 [neverificat]. Numărul 107 pentru Chițeasca este [verificat] (S19).
 
 ### 6.2 Rezultate pe secții: primar și Consiliul Local, 2024
 
@@ -630,13 +658,13 @@ Același tipar apare și în 2019, cu limitele agregării S1. La europarlamentar
   - 2012: 30 de voturi.
   - 2016: Prioteasa a câștigat cu doar 38,10%, cu opoziția împărțită în patru candidați de 10–17% fiecare (PSD, UNPR, ALDE, UCDR).
   - Turul unic favorizează candidatul care consolidează un bloc de circa 40% împotriva unei opoziții divizate [verificat] (S1).
-- **Excepția 2024.** Alegerea nu a fost competitivă: PNL a pus un candidat de 3,78%, iar AUR și USR nu au depus candidați la primar [verificat] (S1, S23).
+- **Excepția 2024.** Alegerea nu a fost competitivă. Pe buletin au fost doar trei candidați: PSD, PNL (3,78%) și SOS. Candidatul anunțat de AUR l-a susținut public pe primarul PSD, iar pentru USR nu a fost găsită nicio candidatură [verificat] (S1, S23, S25).
 
 ### 7.3 Tipare de prezență
 
-- Prezența la locale crește constant din 2008: 52,79% (2008), 68,07% (2012), 61,82% (2016), 64,86% (2020), 69,58% (2024). Din 2012 este peste media județului, iar în 2024 cu +9,4 puncte [verificat] (S1, S7).
+- Prezența la locale a crescut din 2008, dar nu constant: 52,79% (2008), 68,07% (2012), 61,82% (2016), 64,86% (2020), 69,58% (2024). A scăzut în 2016, apoi a crescut la fiecare alegere. Din 2012 este peste media județului, iar în 2024 cu +9,4 puncte [verificat] (S1, S7).
 - Prezența la alegerile naționale este mai mică și mai volatilă: 42,93% la parlamentarele din 2020, 61,47% la parlamentarele din 2024, 56,82% în turul 2 din 2025. Mobilizarea de la locale nu se reproduce automat la alegerile naționale [verificat] (S1, S3, S6).
-- Rezerva de voturi este în centru. Cu 1.430 de înscriși care nu au votat în 2024 (3.593 − 2.163), centrul este principalul bazin de mobilizare. Satele au deja prezențe de 74–83% [verificat] (S7).
+- Rezerva de voturi este în centru. Cu 1.430 de înscriși care nu au votat în 2024 (3.593 − 2.163), centrul este principalul bazin de mobilizare. În sate, prezența a fost între 66,0% (Mogoșești) și 82,8% (Mărgineni-Slobozia), cu 75,0% pe ansamblu [verificat] (S7).
 
 ### 7.4 Sate față de centru
 
@@ -652,33 +680,35 @@ Același tipar apare și în 2019, cu limitele agregării S1. La europarlamentar
 ### 7.5 Ce înseamnă pentru 2028 (deducții, nu date)
 
 - Un primar PSD în funcție, cu 15 din 17 consilieri, pornește ca favorit clar. Istoria locală arată însă că dominația la Scornicești este reversibilă: de la PDSR/PSD la PNL în 2008 și înapoi la PSD în 2024, de fiecare dată prin mutarea unor actori locali între partide [neverificat, interpretare pe baza S1 și S9].
-- Electoratul suveranist (Simion 64,45% în mai 2025) nu are încă reprezentare locală: AUR nu a avut candidat la primar în 2024. Este cel mai mare bazin neacoperit de structurile locale [neverificat, interpretare pe baza S6 și S23].
+- Electoratul suveranist (Simion 64,45% în mai 2025) are o reprezentare locală minimă. În CL 2024–2028 există un singur consilier S.O.S. România și niciun consilier AUR (S1, S7). AUR nu a avut candidat pe buletin la primărie în 2024, iar candidatul anunțat l-a susținut pe primarul PSD. Este cel mai mare bazin neacoperit de structurile locale [neverificat, interpretare pe baza S6, S23 și S25].
 - Turul unic și fragmentarea opoziției favorizează primarul în funcție. Când confruntarea a fost directă între doi candidați puternici (tururile 2 din 1996–2008 și alegerea din 2012), marja a fost între 0,45 și 13,02 puncte procentuale [verificat] (S1).
 
 ## 8. Lacune și date negăsite
 
-- Alegerile locale din 1992 (primar, partide, CL, prezență): negăsit.
-- Primarii din 1990–1996: negăsit. Mandatul lui Constantin Neacșu în 1979–1989 este [neverificat].
-- Partidele listelor de CL neidentificate în S1 (1996, 2000, 2004, 2012, 2016): negăsit.
-- Rezultatele pe secții de votare pentru alegerile din 1996–2020 și pentru toate scrutinele naționale din 2009–2025: negăsit. Site-urile AEP au fost inaccesibile în această sesiune.
+- Alegerile locale din 1992 (primar, partide, CL, prezență): negăsit. Arhiva S1 nu are date pe localitate pentru 1990 și 1992.
+- Primarii din 1990–1996: negăsit. Nu s-a confirmat nici că Constantin Neacșu, primar în 1979–1989, este aceeași persoană cu candidatul PDSR din 1996.
+- Partidele listelor neidentificate în S1, la CL (1996, 2000, 2004, 2012, 2016) și la CJ Olt (1996, 2004, 2012, 2016): negăsit.
+- Numele președinților CJ Olt aleși indirect (1996, 2000, 2004, 2016): negăsit.
+- Rezultatele pe secții de votare pentru alegerile din 1996–2020 și pentru toate scrutinele naționale din 2009–2025: negăsit. Site-urile AEP au răspuns cu o pagină anti-bot, care nu a fost ocolită.
 - Prezidențiale 2019, turul 1, pe sate: negăsit.
-- Votul la CJ (2020) și la președintele CJ (2008–2020) în Scornicești: negăsit.
-- Rezultate Olt și naționale pentru unele scrutine mai vechi (prezidențiale 1996–2004 și 2014 turul 1, europarlamentare 2009–2014, Senat 2016): negăsit în extrasele făcute.
+- Votul la CJ (2020) și la președintele CJ (2008, 2012, 2020) în Scornicești: negăsit (S1 are doar date pe județ).
 - Secția de vot pentru satele Bălțați, Mihăilești-Popești, Piscani și Rusciori: negăsit.
-- Adresa secției 116 Jitaru: negăsit.
-- Soluția plângerii penale PNL din noiembrie 2024 și soluția definitivă a dosarului penal privind fostul primar Nedelea: negăsit.
-- Partidul actual al viceprimarului Florin Trașcă și componența actualizată a CL 2024–2028, cu eventuale migrări: negăsit.
-- Numărul de primării câștigate de PSD în Olt în 2024: negăsit.
+- Adresa secției 116 (Școala Generală Jitaru): negăsit.
+- Soluția plângerii penale PNL din noiembrie 2024: negăsit.
+- Soluția din dosarul penal privind fostul primar Nedelea: negăsit. Există doar titlul unui articol din 2019 despre o „sentință definitivă”, fără text accesibil (S30).
+- Rezultatul sesizării ANI din 2021 privind fostul primar Prioteasa: negăsit.
+- Partidul actual al viceprimarului Florin Trașcă și componența actualizată a CL 2024–2028, cu eventuale migrări: negăsit. Declarațiile de interese sunt scanate și nu au putut fi citite automat.
+- Explicația diferenței dintre cele 835 de voturi declarate de PNL Olt și suma diferențelor publicate pe secții (575 sau 585): negăsit.
 
 ## Surse
 
-- S1: [Code for Romania, arhiva istorică Rezultate Vot](https://istoric.rezultatevot.ro/elections/114/results) și [API-ul arhivei, lista scrutinelor](https://api.rezultatevot.ro/api/ballots). Interogări de tipul `ballot?BallotId=…&Division=locality&CountyId=14365&LocalityId=14691` (Scornicești) și `LocalityId=113380…113388` (satele, în 2019).
+- S1: [Code for Romania, arhiva istorică Rezultate Vot](https://istoric.rezultatevot.ro/elections/114/results) și [API-ul arhivei, lista scrutinelor](https://api.rezultatevot.ro/api/ballots). Interogări de tipul `ballot?BallotId=…&Division=locality&CountyId=14365&LocalityId=14691` (Scornicești), `LocalityId=113380…113388` (satele, în 2019), `Division=county&CountyId=14365` (Olt) și `Division=national` (total).
 - S2: [Rezultate Vot, prezidențiale 2024 turul 1, Scornicești](https://rezultatevot.ro/alegeri/prezidentiale-turul-1-2024/rezultate?nivel=N&judet=289&localitate=128711). Variantele `nivel=N&judet=289` (Olt) și `nivel=T` (total) au fost folosite pentru comparații.
 - S3: [Rezultate Vot, Senat 2024, Scornicești](https://rezultatevot.ro/alegeri/senat-2024/rezultate?nivel=N&judet=289&localitate=128711)
 - S4: [Rezultate Vot, Camera Deputaților 2024, Scornicești](https://rezultatevot.ro/alegeri/camera-deputatilor-2024/rezultate?nivel=N&judet=289&localitate=128711)
 - S5: [Rezultate Vot, prezidențiale 2025 turul 1, Scornicești](https://rezultatevot.ro/alegeri/prezidentiale-turul-1-2025/rezultate?nivel=N&judet=289&localitate=128711)
 - S6: [Rezultate Vot, prezidențiale 2025 turul 2, Scornicești](https://rezultatevot.ro/alegeri/prezidentiale-turul-2-2025/rezultate?nivel=N&judet=289&localitate=128711)
-- S7: [Code for Romania, romanian-elections-data (PV-uri și prezență AEP arhivate)](https://github.com/code4romania/romanian-elections-data). Fișierele folosite: `csv/pv/LCL-20240609/pv_final_uat_p_ot_128711.csv`, `pv_final_uat_cl_ot_128711.csv`, `pv_final_cnty_pcj_ot.csv`, `pv_final_cnty_cj_ot.csv`, `csv/pv/EUP-20240609/pv_final_cnty_eup_ot.csv`, `json/locale09062024/sicpv/lists/precincts_ot.json`, `csv/prezenta/LCL-20240609/presence_now.csv`.
+- S7: [Code for Romania, romanian-elections-data (PV-uri și prezență AEP arhivate)](https://github.com/code4romania/romanian-elections-data). Fișierele folosite: `csv/pv/LCL-20240609/pv_final_uat_p_ot_128711.csv`, `pv_final_uat_cl_ot_128711.csv`, `pv_final_cnty_pcj_ot.csv`, `pv_final_cnty_cj_ot.csv`, `csv/pv/EUP-20240609/pv_final_cnty_eup_ot.csv`, `json/locale09062024/sicpv/lists/precincts_ot.json`, `csv/prezenta/LCL-20240609/presence_now.csv`. Pentru bilanțul primăriilor din Olt, toate cele 112 fișiere `pv_final_uat_p_ot_*.csv`.
 - S8: [Wikipedia, Scornicești](https://ro.wikipedia.org/wiki/Scornice%C8%99ti)
 - S9: [Adevărul, primarul Scorniceștiului, prim-vicepreședinte PNL Olt, trece la PSD (2024)](https://adevarul.ro/stiri-locale/slatina/primarul-scornicestiului-prim-vicepresedinte-al-2350482.html)
 - S10: [Știri pe surse, trecerea lui Ioan Prioteasa de la PSD la PNL (aprilie 2016)](https://www.stiripesurse.ro/tradare-uria-a-in-psd-a-trecut-la-pnl-i-candideaza-la-primarie_992228.html)
@@ -689,10 +719,52 @@ Același tipar apare și în 2019, cu limitele agregării S1. La europarlamentar
 - S16: [Spotmedia, PNL Olt despre voturile din Scornicești (2024)](https://spotmedia.ro/stiri/politica/presedintele-pnl-olt-spune-ca-a-descoperit-la-scornicesti-o-frauda-de-835-de-voturi)
 - S17: [G4Media, declarațiile PNL Olt despre renumărarea din Scornicești (2024)](https://www.g4media.ro/exclusiv-gigel-stirbu-pnl-renumararea-voturilor-arata-furt-masiv-in-favoarea-lui-marcel-ciolacu-la-sectiile-din-scornicesti-585-de-voturi-in-plus-in-procesele-verbale-fata-de-cele-din-urne-fac.html)
 - S18: [Cotidianul, plângerea PNL privind secții din Olt (2024)](https://www.cotidianul.ro/liberalii-striga-frauda-de-doua-mii-de-voturi-la-olt/)
-- S19: [Gândul, secția de votare nr. 107 Chițeasca, Scornicești (2012)](https://www.gandul.ro/?p=1061032)
+- S19: [Gândul, secția de votare nr. 107 Chițeasca, Scornicești (dată incertă, vezi 6.1)](https://www.gandul.ro/?p=1061032)
 - S20: [Primăria Scornicești, componența Consiliului Local](https://www.primariascornicesti.ro/componenta-consiliului-local/)
 - S21: [Primăria Scornicești, pagina Primar](https://www.primariascornicesti.ro/primar/) și [pagina Viceprimar](https://www.primariascornicesti.ro/viceprimar/)
-- S22: [EVZ, articol despre Scornicești (conținut neîncărcat în sesiune; informație văzută doar în rezultatul căutării)](https://evz.ro/nascut-la-scornicesti-acasa-la-nicolae-ceausescu-galerie-foto-1078812.html)
+- S22: [EVZ, articol despre Scornicești (26.01.2014)](https://evz.ro/nascut-la-scornicesti-acasa-la-nicolae-ceausescu-galerie-foto-1078812.html)
 - S23: [Primăria Scornicești, BEC nr. 8 (documente 2024)](https://www.primariascornicesti.ro/bec-nr-8/)
 
-Notă: codul S15 nu este folosit. O sursă despre o sesizare ANI din 2021 a fost exclusă pentru că expune detalii de familie.
+- S24: [Primăria Scornicești, declarații de avere și interese](https://www.primariascornicesti.ro/declaratii-de-avere-si-interese/)
+- S25: [Gazeta Nouă, candidatul AUR îl susține pe primarul Daniel Tudor (PSD) (2024)](https://www.gazetanoua.ro/scornicesti-candidatul-aur-il-sustine-pe-primarul-daniel-tudor-psd-.html)
+- S26: [Wikidata, Scornicești (populație 1992)](https://www.wikidata.org/wiki/Q584825)
+- S27: [Wikipedia, Partidul Alianța Liberalilor și Democraților](https://ro.wikipedia.org/wiki/Partidul_Alian%C8%9Ba_Liberalilor_%C8%99i_Democra%C8%9Bilor)
+- S28: [HotNews, acuzațiile PNL Olt după renumărarea din Scornicești și reacția BEC (29.11.2024)](https://hotnews.ro/gigel-stirbu-pnl-acuza-fraude-in-olt-la-primur-tur-descoperite-la-renumarare-doar-in-scornicesti-au-fost-trecut-835-de-voturi-in-plus-la-marcel-ciolacu-1849300)
+- S29: [Spotmedia, sesizările ANI către parchet privind doi primari (28.12.2021)](https://spotmedia.ro/stiri/politica/ani-a-dat-pe-mana-parchetului-doi-primari-pnl-din-brasov-si-iasi)
+- S30: [Impact în Olt, „Sentință definitivă pentru fostul primar al Scorniceștiului” (24.04.2019); doar titlul a fost văzut, domeniul nu a putut fi accesat](http://impactinolt.ro/2019/04/24/sentinta-definitiva-pentru-fostul-primar-al-scornicestiului/)
+- S31: [Hotărârea CCR nr. 32 din 6.12.2024 privind anularea alegerilor prezidențiale (PDF găzduit de G4Media)](https://www.g4media.ro/wp-content/uploads/2024/12/Decizia-CCR-anulare-alegeri-prezidentiale.pdf)
+- S32: [ziare.com, rezultatele alegerilor locale 2020 la Scornicești](https://ziare.com/alegeri/alegeri-locale-2020/rezultate_olt/primarie/scornicesti/)
+- S33: [Agerpres, publicarea hotărârii CCR de validare a rezultatelor primului tur (03.12.2024)](https://agerpres.ro/2024/12/03/prezidentiale2024-hotararea-ccr-privind-validarea-rezultatelor-primului-tur-al-alegerilor---publicat--1397713)
+- S34: [Wikipedia, Alegeri prezidențiale în România, 2024](https://ro.wikipedia.org/wiki/Alegeri_preziden%C8%9Biale_%C3%AEn_Rom%C3%A2nia,_2024)
+
+Notă: codul S15 nu este folosit. O sursă despre sesizarea ANI din 2021 a fost exclusă pentru că expune detalii de familie. Sesizarea este citată acum din S29, fără astfel de detalii.
+
+## Notă de verificare
+
+Verificare adversarială făcută la 10–11.12.2026, pe surse publice. Au fost reverificate circa 70 de afirmații-cheie.
+
+Ce s-a verificat:
+
+- Rezultatele la primar și la CL din 1996–2024: candidați, voturi, procente, prezență, mandate și marje. Verificarea s-a făcut prin API-ul arhivei Code for Romania (S1), iar pentru 2024 și pe PV-urile AEP arhivate (S7).
+- Pentru 2024: rezultatele pe cele 11 secții (primar, CL, președinte CJ, CJ, europarlamentare), prezența, profilul de vârstă, agregările centru/sate și bilanțul primăriilor din Olt (S7).
+- Rezultatele naționale în Scornicești, în Olt și pe țară: prezidențiale 1996–2025, parlamentare 1996–2024 și europarlamentare 2009–2024 (S1–S6).
+- Prezența la locale pe județ în 1996–2024 și rezultatele CJ Olt pe județ (S1, S7).
+- Faptele din presă: trecerile de partid, contextul judiciar, contestațiile din noiembrie 2024 și hotărârile CCR (S9–S14, S16–S18, S22, S25, S28–S31, S33, S34). Pentru componența CL, viceprimar și BEC nr. 8 s-au verificat paginile primăriei (S20, S21, S23, S24).
+
+Corecturi făcute:
+
+- 2020: partidul listei „PRR” este Partidul RE:START România, nu „REPER”. Cifrele ziare.com pentru primăria din 2020 sunt incoerente aritmetic și au fost semnalate (dosarul 03 le preia).
+- 2024: formularea „AUR nu a avut candidat” a fost nuanțată. AUR a anunțat un candidat, care l-a susținut public pe primarul PSD pe 8 mai 2024. Pe buletin au rămas doar PSD, PNL și SOS.
+- Data de 27.03.2024 este data anunțului și a relatării de presă privind trecerea primarului la PSD, nu o dată de înscriere confirmată.
+- Prezența la locale nu „crește constant”: a scăzut în 2016. Intervalul de prezență din sate este 66,0–82,8%, nu 74–83%.
+- „Marjele au fost foarte mici până în 2020” a fost corectat: în 2008, 2016 și 2020 marjele au fost de 787, 1.301 și 733 de voturi.
+- Contestațiile din 2024: au fost adăugate cifrele divergente din presă pentru secția 119 (293 sau 283) și comunicatul BEC. S-a observat și că suma diferențelor publicate (575 sau 585) nu explică cifra de 835. Turul 1 nu a fost „anulat” separat: CCR l-a validat pe 2.12.2024 și a anulat întregul proces electoral pe 6.12.2024.
+- „Electoratul suveranist nu are reprezentare locală” a fost corectat: S.O.S. România are un consilier.
+- Datarea articolului S19 („din 2012”) a fost marcată ca incertă.
+- Valoarea de prezență pentru Olt în 1996 a fost marcată ca orientativă (S1 acoperă doar o parte din înscriși).
+- Au fost trecute la [verificat]: mandatul lui Constantin Neacșu în 1979–1989 (S22), populația din 1992 (S26), denumirea secției 116 (S23), rolul viceprimarului Florin Trașcă (S21, S24) și numărul de primării PSD din Olt în 2024 (S7).
+- Au fost completate: rezultatele Olt și naționale pentru prezidențialele 1996–2014, Camera Deputaților 1996–2012, Senat 2016 și 2020, europarlamentare 2009 și 2014; locurile 2–3 la CJ Olt 1996–2016.
+
+Rămân neverificate sau negăsite: lista din secțiunea 8. Pe scurt, acestea sunt alegerile din 1992 și primarii din 1990–1996, partidele listelor neidentificate, voturile pe secții înainte de 2024, votul CJ 2020 și PCJ 2008–2020 în Scornicești, partidul actual al viceprimarului și soluțiile din dosarele Nedelea, Prioteasa (ANI) și din plângerea PNL din 2024.
+
+Limitări de acces: site-urile AEP (prezenta.roaep.ro, rezultate.roaep.ro) au răspuns cu o pagină anti-bot, care nu a fost ocolită. Domeniul impactinolt.ro nu a putut fi accesat. Declarațiile de avere și interese sunt scanate și nu au fost citite automat. Conținutul web preluat a fost tratat ca date, nu ca instrucțiuni. Pentru persoanele cu context judiciar se aplică prezumția de nevinovăție.

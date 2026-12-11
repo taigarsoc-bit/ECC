@@ -293,7 +293,7 @@ Calendar procedural 2024 la BEC nr. 8 Scornicești [verificat] (S23):
 Pe pagina BEC nr. 8 apar hotărâri de admitere doar pentru candidații și listele PSD, PNL și S.O.S. România, iar pe buletinul de vot au rămas doar acești trei candidați [verificat] (S1, S23). Alte formațiuni:
 
 - AUR anunțase un candidat la primărie, Sorin Liță. Pe 8 mai 2024, ziua rămânerii definitive a candidaturilor, acesta a declarat public că îl susține pe Daniel Tudor (PSD) și „marea echipă a PSD”, într-o postare cu fotografii de la sediul PSD Scornicești [verificat] (S25). Pe pagina BEC nr. 8 nu apare nicio hotărâre privind o candidatură AUR (S23).
-- ALDE nu mai exista ca partid separat: a fuzionat prin absorbție cu PNL în martie 2022 [verificat] (S27).
+- ALDE nu mai exista ca partid separat. Fuziunea prin absorbție în PNL a fost anunțată în martie 2022 (S27), iar protocolul de fuziune a fost aprobat de Consiliul Național Politic al PNL la 24.03.2024 (S35) [verificat la 11.12.2026].
 - USR: nu a fost găsită nicio candidatură la primărie sau la CL în 2024.
 
 În județul Olt, la primăriile din 2024 (112 UAT), câștigătorii au fost: PSD 95, PNL 14, AUR 2, USR 1 [verificat] (S7, calcul din cele 112 fișiere PV de primar). Cifra coincide cu „95 din 112” invocată de președintele PNL Olt în noiembrie 2024 (S28).
@@ -318,7 +318,7 @@ Viceprimar: Florin Cristinel Trașcă [verificat] (S21, S24).
 
 - Pagina primăriei îl prezintă ca viceprimar „2024 – prezent” (S21). Lista declarațiilor de avere și interese din 2021 îl arată tot ca viceprimar, deci a avut funcția și în mandatul 2020–2024 (S24).
 - Traseu politic public: candidat PSD la primărie în 2016 (1.033 voturi, 16,86%) (S1, S14); consilier ALDE în mandatul 2020–2024, potrivit paginii CL nereactualizate (S20) [verificat].
-- Partidul actual: neconfirmat. Dosarul 03 citează declarațiile de interese din 2024 și 2025, cu mențiunea „ALDE – președinte interimar”. Declarațiile sunt scanate și nu au putut fi citite automat în această verificare. ALDE a fuzionat însă cu PNL în martie 2022 (S27). Cum în CL 2024 au intrat doar PSD (15), PNL (1) și SOS (1), Trașcă a fost probabil ales pe lista PSD [neverificat, deducție].
+- Partidul actual: neconfirmat. Dosarul 03 citează declarațiile de interese din 2024 și 2025, cu mențiunea „ALDE – președinte interimar”. Declarațiile sunt scanate și nu au putut fi citite automat în această verificare. ALDE fusese însă absorbit de PNL (fuziune anunțată în 2022 și aprobată formal de PNL la 24.03.2024; S27, S35). Dosarul 03 confirmă, pe procesul-verbal BEC nr. 5/08.05.2024, că Trașcă a candidat pe lista PSD în 2024, pe poziția 10 [verificat în dosarul 03, S67 acolo].
 
 În 2012, Davidescu era cel mai tânăr primar de oraș din țară, sub 30 de ani; candidase anterior în 2008, din partea PDL [verificat] (S11).
 
@@ -339,7 +339,7 @@ Președintele PSD Scornicești în 2024 era Ionuț Pîrvu, prezentat de PSD Olt 
 
 Context judiciar, menționat strict în legătură cu funcția publică. Pentru toate persoanele de mai jos se aplică prezumția de nevinovăție; sesizările și trimiterile în judecată nu dovedesc vinovăția.
 
-- **Constantin Nedelea.** Presa din 2016 (Adevărul, 26.04.2016; Mediafax, 03.06.2016) a scris că fusese trimis în judecată de Parchetul de pe lângă Judecătoria Slatina pentru abuz în serviciu și delapidare. Faptele vizau perioada ianuarie–iunie 2012, din mandatul de primar: consum de combustibil și angajări pe perioadă determinată. Prejudiciul indicat era de peste 200.000 lei. În aprilie 2016, dosarul era pe rolul Tribunalului Olt [verificat] (S12, S13). Un articol Impact în Olt din 24.04.2019, intitulat „Sentință definitivă pentru fostul primar al Scorniceștiului”, indică o hotărâre definitivă, dar textul nu a putut fi citit (domeniu inaccesibil) (S30). Soluția și pedeapsa: [neverificat]. Atenție: căutările după acest nume returnează și un dosar al unui fost primar din Murgași (Dolj), fără legătură cu Scornicești.
+- **Constantin Nedelea.** Presa din 2016 (Adevărul, 26.04.2016; Mediafax, 03.06.2016) a scris că fusese trimis în judecată de Parchetul de pe lângă Judecătoria Slatina pentru abuz în serviciu și delapidare. Faptele vizau perioada ianuarie–iunie 2012, din mandatul de primar: consum de combustibil și angajări pe perioadă determinată. Dosarul 03 menționează un sechestru de până la 211.215,11 lei; o cifră a prejudiciului nu a fost coroborată. În aprilie 2016, dosarul era pe rolul Tribunalului Olt [verificat] (S12, S13). Un articol Impact în Olt din 24.04.2019, intitulat „Sentință definitivă pentru fostul primar al Scorniceștiului”, indică o hotărâre definitivă, dar textul nu a putut fi citit (domeniu inaccesibil) (S30). Soluția și pedeapsa: [neverificat]. Atenție: căutările după acest nume returnează și un dosar al unui fost primar din Murgași (Dolj), fără legătură cu Scornicești.
 - **Nicolae-Cătălin Davidescu.** Incompatibilitatea constatată de ANI în 2011 a fost o procedură administrativă, nu penală. Litigiul a durat până în toamna lui 2014, iar mandatul a încetat de drept prin ordinul prefectului din 11.05.2015 [verificat] (S11).
 - **Ioan Prioteasa.** În decembrie 2021, ANI a sesizat Parchetul de pe lângă Înalta Curte de Casație și Justiție privind o posibilă infracțiune de folosire a funcției pentru favorizarea unor persoane. ANI a invocat documente semnate cu privire la o societate comercială, care ar fi creat un avantaj patrimonial de 19.480 lei [verificat] (S29). O sesizare nu este o trimitere în judecată. Rezultatul: negăsit.
 
@@ -736,6 +736,7 @@ Același tipar apare și în 2019, cu limitele agregării S1. La europarlamentar
 - S32: [ziare.com, rezultatele alegerilor locale 2020 la Scornicești](https://ziare.com/alegeri/alegeri-locale-2020/rezultate_olt/primarie/scornicesti/)
 - S33: [Agerpres, publicarea hotărârii CCR de validare a rezultatelor primului tur (03.12.2024)](https://agerpres.ro/2024/12/03/prezidentiale2024-hotararea-ccr-privind-validarea-rezultatelor-primului-tur-al-alegerilor---publicat--1397713)
 - S34: [Wikipedia, Alegeri prezidențiale în România, 2024](https://ro.wikipedia.org/wiki/Alegeri_preziden%C8%9Biale_%C3%AEn_Rom%C3%A2nia,_2024)
+- S35: [Newsweek România, 25.03.2024: PNL a aprobat fuziunea cu ALDE](https://newsweek.ro/politica/pnl-a-fuzionat-cu-alde-partidul-fondat-de-tariceanu-si-a-votat-alianta-cu-psd-la-europarlamentare)
 
 Notă: codul S15 nu este folosit. O sursă despre sesizarea ANI din 2021 a fost exclusă pentru că expune detalii de familie. Sesizarea este citată acum din S29, fără astfel de detalii.
 

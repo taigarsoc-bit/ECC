@@ -21,7 +21,7 @@
 
 - Primarul **Daniel Tudor** (al doilea mandat, 2024–2028) a fost ales în 2020 din partea PNL, cu 3.187 voturi (50,52%). A trecut la PSD în martie 2024, la mai puțin de două luni după ce devenise prim-vicepreședinte PNL Olt. La 09.06.2024 a fost reales cu 6.173 voturi, adică 93,04% din voturile valabile [verificat] (S65, S23, S24).
 - Consiliul local 2024–2028 are 15 consilieri PSD, 1 PNL și 1 SOS România [verificat] (S65). Pe lista PSD din 2024 au candidat și viceprimarul Trașcă (ALDE în 2020–2024) și foști consilieri PNL [verificat] (S2, S67). Bugetul 2026 s-a adoptat cu 17 din 17 voturi: practic nu există opoziție în consiliu [verificat] (S5).
-- Viceprimarul **Florin Cristinel Trașcă** a fost candidatul PSD la primărie în 2016, consilier ALDE în 2020–2024 și candidat pe lista PSD în 2024. În declarațiile de interese din 2024 și 2025 apare încă funcția „ALDE – Președinte interimar”, deși ALDE a fuzionat prin absorbție cu PNL în martie 2024 [verificat] (S8, S9, S65, S67, S71).
+- Viceprimarul **Florin Cristinel Trașcă** a fost candidatul PSD la primărie în 2016, consilier ALDE în 2020–2024 și candidat pe lista PSD în 2024. În declarațiile de interese din 2024 și 2025 apare încă funcția „ALDE – Președinte interimar”, deși fuziunea prin absorbție a ALDE în PNL, anunțată în 2022, a fost aprobată formal de PNL la 24.03.2024 [verificat] (S8, S9, S65, S67, S71).
 - Toți primarii identificați de după 2004 au schimbat cel puțin o dată partidul. Trei foști primari au fost vizați de proceduri publice: o trimitere în judecată, o incompatibilitate constatată de ANI și o sesizare ANI către parchet. Niciuna nu îl privește pe primarul actual [verificat; deznodământul penal: neverificat] (S43–S50, S65, S69).
 - Nu a fost identificată nicio trimitere în judecată sau condamnare a primarului actual. Există întrebări de presă despre achiziții publice, din surse locale în parte polemice, neverificate în SEAP (S36–S39). Constatările Curții de Conturi pentru anul 2022 sunt cunoscute doar din presă, iar raportul oficial nu a putut fi deschis din mediul de lucru [neverificat] (S36, S73).
 - Rețeaua județeană este aliniată [verificat] (S5, S19, S59, S61, S72):
@@ -383,7 +383,7 @@ Etichete: ✅ documentat și utilizabil; ⚠️ necesită verificare sau context
 #### Vulnerabilități documentate public
 
 - ✅ Traseu: candidat PSD la primărie în 2016, consilier ALDE în 2020–2024, candidat pe lista PSD în 2024 (S65, S2, S67).
-- ✅ În 2025 încă declară funcția de președinte interimar ALDE, deși ALDE a fuzionat cu PNL în martie 2024 (S8, S71).
+- ✅ În 2025 încă declară funcția de președinte interimar ALDE, deși PNL a aprobat fuziunea cu ALDE la 24.03.2024 (S8, S71).
 - ⚠️ A prezidat comisia de evaluare a licitației pentru Blocul 5, potrivit presei (S39). Trebuie verificat în SEAP.
 
 #### Linii probabile de atac împotriva unui contracandidat
@@ -580,7 +580,7 @@ Verificare adversarială efectuată la 10–11.12.2026, cu prioritate pe surse p
 2. Alegerile din 2024: Tudor a obținut 6.173 voturi (93,04%), la o prezență de 69,58%. Prezența „de peste 75%” relatată de presă (S19) este eronată.
 3. Distribuția consiliului (15/1/1) este acum confirmată din sursa primară S65, nu doar din Wikipedia.
 4. Voiculescu s-a înscris în PSD la 11.03.2024, înaintea lui Tudor; formularea „în același val” a fost corectată.
-5. ALDE a fuzionat cu PNL în martie 2024, nu în 2022.
+5. ALDE: fuziunea cu PNL a fost anunțată în martie 2022 (Wikipedia), iar protocolul de fuziune a fost aprobat de Consiliul Național Politic al PNL la 24.03.2024 (S71). Reverificat la 11.12.2026; ambele date sunt corecte pentru etape diferite.
 6. Trașcă a fost candidatul PSD la primărie în 2016 și a candidat pe lista PSD în 2024. „Contradicția de clarificat” din versiunea anterioară a fost rezolvată pe baza documentelor BEC.
 7. Deducția privind trecerea foștilor consilieri PNL la PSD este acum confirmată documentar pentru Troană, Niță, Lixandra și Albastroiu. Bălan nu apare ca consilieră PNL în 2020–2024 pe pagina S2, așa că a fost scoasă din această enumerare.
 8. Declarațiile primarului și ale viceprimarului se află pe paginile S8 și S9, nu pe S6 și S7, care privesc aparatul primăriei.
@@ -629,4 +629,4 @@ Verificare adversarială efectuată la 10–11.12.2026, cu prioritate pe surse p
 
 **Surse blocate:** impactinolt.ro nu este permis de politica de rețea a mediului de lucru. Site-ul Curții de Conturi a răspuns cu o protecție anti-bot, care nu a fost ocolită. SEAP nu a putut fi accesat. Nu au fost folosite antete falsificate sau alte metode de ocolire.
 
-**Discrepanță față de celelalte fișiere:** 01-istoric-electoral.md datează fuziunea ALDE–PNL în martie 2022, dar sursa S71 indică 24.03.2024. Data trebuie corectată în fișierul 01. Cifrele din 2020 sunt acum concordante cu observațiile din fișierele 01 și 02.
+**Concordanța cu celelalte fișiere** (11.12.2026): datarea fuziunii ALDE–PNL a fost armonizată în 01 și 03 (anunț în 2022, aprobare formală PNL la 24.03.2024). Cifrele din 2020 sunt concordante cu fișierele 01 și 02.

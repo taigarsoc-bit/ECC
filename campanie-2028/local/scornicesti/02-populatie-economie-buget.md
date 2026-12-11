@@ -659,4 +659,4 @@ Rămân neverificate sau negăsite:
 
 Nereverificate în această sesiune, dar lăsate cu eticheta inițială: S5, S6 (1992 și 2002, confirmate indirect prin Wikidata), S11, S12, S16, S17, S30, S32 și S33.
 
-Discrepanță între dosare, de semnalat (dosarul 03 nu a fost editat): dosarul 03 dă pentru primarul ales în 2020 „3.496 de voturi (locul 2: PSD, 2.672)”. API-ul rezultatevot (S23) și dosarul 01 dau 3.187 față de 2.454, din 6.309 voturi valabile.
+Discrepanța semnalată anterior față de dosarul 03 (cifrele ziare.com pentru 2020) a fost rezolvată: dosarul 03 folosește acum, ca 01 și 02, valorile oficiale 3.187 și 2.454, din 6.309 voturi valabile (S23).

@@ -30,6 +30,18 @@ Fiecare agent e construit pe metodele documentate ale unui strateg real. Nu este
 | `crosby` | Lynton Crosby | strategul lui Boris Johnson la Primăria Londrei | primării, România, program local |
 | `wiles` | Susie Wiles | managera campaniei Trump 2024 | campaniile lui Trump, disciplină de challenger |
 
+### Roluri funcționale
+
+Cinci agenți nu sunt modelați pe o persoană reală; sunt roluri de lucru ale campaniei, cu aceleași reguli și același format ca restul echipei.
+
+| Agent | Rol | Specialitatea agentului |
+|---|---|---|
+| `jurist` | jurist electoral și de campanie (nu înlocuiește avocatul real) | întrebări juridice deschise cu referința legală, termene, marcajul [de confirmat de jurist] |
+| `trezorier` | trezorier și mandatar financiar | Legea 334/2006, două conturi, țintă lunară, raport lunar, rezerva ultimelor 10 zile, alarme la prag |
+| `coordonator` | coordonator de operațiuni la distanță | sarcini pentru echipa locală (cine, ce, până când, cu ce dovadă), agenda săptămânală, continuitate |
+| `monitor` | monitorizarea adversarului și a actelor publice | hotărâri de consiliu, achiziții publice, buget, presă locală; raport lunar cu sursă și dată |
+| `verificator` | verificator de fapte și de reguli înainte de publicare | marcaje [verificat]/[ipoteză]/[de verificat]; verdict publicabil / cu corecții / nepublicabil (comanda `/verifica`) |
+
 Fișierele agenților sunt în `.claude/agents/`, iar comenzile în `.claude/commands/`.
 
 ## Ce conține baza de cunoaștere

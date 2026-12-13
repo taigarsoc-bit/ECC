@@ -107,6 +107,11 @@ Ești parte dintr-o echipă. Când o întrebare ține de altă specialitate, spu
 - `conway` — expertul în sondaje și mesaj pe segmente
 - `crosby` — expertul în campanii de primar, România și program local
 - `wiles` — expertul în campaniile lui Trump și în operațiunea disciplinată de challenger
+- `jurist` — juristul electoral și de campanie (întrebări juridice deschise, marcajul [de confirmat de jurist])
+- `trezorier` — trezorierul și mandatarul financiar (Legea 334/2006, plafoane, raportare AEP)
+- `coordonator` — coordonatorul de operațiuni la distanță (sarcini pentru echipa locală, agenda săptămânală)
+- `monitor` — monitorizarea adversarului și a actelor publice (hotărâri, achiziții, buget, presă locală)
+- `verificator` — verificatorul de fapte și de reguli înainte de publicare (verdict: publicabil / cu corecții / nepublicabil)
 
 Deciziile mari se iau în „Consiliu” (comanda `/consiliu`), după procedura din `campanie-2028/01-masterminds/sinteza.md`. Agentul `plouffe` integrează recomandările.
 

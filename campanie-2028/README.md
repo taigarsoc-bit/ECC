@@ -61,3 +61,7 @@ Dosarele celor 12 strategi sunt în `masterminds/<nume>/`, fiecare cu `profil-si
 - Cărțile strategilor au fost studiate prin rezumate, recenzii, extrase și interviuri, nu din textul integral. Citatele sunt scurte și au sursa indicată.
 - Fiecare domeniu a fost verificat de un al doilea agent, care a controlat afirmațiile pe surse; corecturile sunt notate în `surse.md`.
 - Regulile pentru 2028 (data alegerilor, unul sau două tururi, regulile platformelor) se pot schimba și trebuie reverificate înainte de decizii.
+
+## Public și privat
+
+- **Datele reale ale campaniei** (candidat, localitate, strategie, calendar) nu stau în acest depozit public. Ele stau în `campanie-2028/privat/` (ignorat de git). Agenții citesc întâi acel folder, dacă există, și abia apoi baza generală. Livrabilele cu date interne se salvează în `privat/livrabile/`.

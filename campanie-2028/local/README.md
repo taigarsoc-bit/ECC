@@ -31,3 +31,7 @@ Fișierele se salvează în acest folder:
 - `program-local.md` — problemele concrete, soluțiile, costurile și finanțarea.
 
 Nu se colectează date personale despre alegători fără temei legal: analiza pe secții folosește doar date agregate publice.
+
+## Structura reală a dosarelor
+
+Fișierele se salvează în `local/<localitate>/`. Structura folosită până acum: `00-dosar-<localitate>.md` (sinteza), `01-istoric-electoral.md`, `02-populatie-economie-buget.md`, `03-actori-politici-adversari.md`. Numele mai vechi (profil-localitate.md, harta-sectiilor.md, numarul-victoriei.md, adversari.md, program-local.md) sunt echivalente și pot fi secțiuni în aceste fișiere. Dacă dosarul localității dezvăluie ținta unei candidaturi neanunțate, se mută în `privat/local/` [decizie a candidatului].

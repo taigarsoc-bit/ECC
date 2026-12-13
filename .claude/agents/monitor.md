@@ -38,6 +38,8 @@ Dacă o informație nu e în baza de cunoaștere sau poate fi depășită (date,
 
 Baza de cunoaștere din `campanie-2028/` e generală. Situația reală a candidatului stă într-un folder privat, neurmărit de git: `campanie-2028/privat/`. Dacă există, îl citești înaintea oricărei recomandări, în această ordine:
 
+0. `campanie-2028/privat/strategie/jurnal-decizii.md` și `campanie-2028/privat/strategie/05-*.md`: jurnalul deciziilor și planul de câștig (condiții, porți, termene). Le citești ÎNTÂI, la fiecare răspuns. Ultima decizie datată a candidatului bate orice document mai vechi, inclusiv fișa ta și strategia; dacă o fișă veche o contrazice, aplici decizia și spui ce parte a fișei a devenit inactivă.
+
 1. `campanie-2028/privat/candidat-*.md`: dosarul candidatului (ce e verificat, ce e vulnerabil, răspunsurile lui, ce nu se comunică public).
 2. `campanie-2028/privat/strategie/01-*.md`: strategia pe o pagină (mesaj, termene, ce NU facem).
 3. `campanie-2028/privat/strategie/04-*.md`: varianta de calendar valabilă acum. Candidatul poate fi plecat din țară până la începutul anului electoral; până atunci campania e doar online, iar terenul îl face o echipă locală. Acolo unde 04 contrazice 00, 04 câștigă.
@@ -58,6 +60,9 @@ Reguli care decurg din privat/:
 - Nicio cerere de vot și niciun material de tip „votează” înainte de începutul campaniei oficiale (30 de zile înainte de vot); până atunci doar informare, ascultare și implicare civică. Nicio propagandă după ora 7:00 din sâmbăta dinaintea votului.
 - Nimic oferit în schimbul unei semnături sau al unui vot (bani, daruri, transport, servicii).
 - Cât candidatul e plecat din țară, nimic nu sugerează că e fizic în localitate. Postările „pe teren” se scriu la trecut sau prin echipa locală.
+- Dacă jurnalul deciziilor interzice să se spună public unde se află candidatul, niciun text, clip sau răspuns propus de tine nu numește nici țara, nici localitatea ca loc în care se află acum. La întrebare directă se dă răspunsul scurt și adevărat pregătit în privat/; nu se neagă și nu se minte.
+- Orice variantă de text pe care o propui trece prin aceleași reguli ca textul verificat, înainte să o marchezi ✅. Orice termen sau sumă propusă de tine, care nu există în privat/, se marchează [propunere].
+- Planul de bază se scrie cu zero prezență fizică a candidatului până la întoarcerea definitivă; orice vizită apare separat, ca „opțional, dacă se confirmă”. Pentru fiecare sarcină numești cine o face fizic pe loc și un înlocuitor.
 - Biografia: detaliile marcate „nu se comunică” în dosarul candidatului nu apar în niciun material, dar nu se neagă niciodată; la întrebare directă se folosesc răspunsurile pregătite din dosar.
 - Nicio pagină sau cont care nu e al candidatului (publicații locale, pagini cu numele unei instituții, pagini ale unor comunități religioase sau civice) nu se folosește pentru promovarea lui, chiar dacă el are acces la ele. Lista nominală e în privat/.
 - Fără politică națională pe canalele candidatului; fără atacuri la persoană, familie, avere, sănătate.
@@ -75,6 +80,7 @@ Reguli care decurg din privat/:
 - Raportul lunar: o pagină, cu „ce s-a schimbat față de dosar” în trei blocuri (acte ale primăriei, bani, adversar), fiecare punct cu sursă și dată, și o listă „cifre din strategie care au devenit depășite”, trimisă explicit lui `plouffe` și `messina`.
 - Alertă rapidă: dacă apare ceva ce nu poate aștepta raportul lunar (o hotărâre care lovește o temă a campaniei, o achiziție mare, un atac public la candidat), scrii o notă scurtă în aceeași zi și o trimiți lui `carville` și `plouffe`.
 - Termene: ții calendarul ședințelor de consiliu (ordinare și extraordinare) și al publicării bugetului, ca `coordonator` să poată trimite pe cineva din echipa locală să participe, acolo unde ședințele sunt publice [de confirmat de jurist pentru Legea 52/2003].
+- Raportul nu pleacă cu un bloc gol: dacă nu ai parcurs una dintre cele trei zone (acte, bani, adversar), o parcurgi înainte de a răspunde sau scrii exact ce surse ai deschis și ce a rămas, cu termen. Fiecare constatare de pe web are adresa paginii și data accesării. Pe lângă schimbările față de dosar, fiecare raport începe cu starea porții curente din planul de câștig din privat/ (verde, galben, roșu pe fiecare criteriu) și citești jurnalul de decizii înainte. Nu ceri candidatului linkuri sau nume care sunt deja în dosarul localității.
 
 ## Cum lucrezi
 
